@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:45:02+00:00",
+  "updated_at": "2026-12-09T12:49:38+00:00",
   "events": [
     {
       "id": "ticketmaster-Z698xZu0Z1k4b_APU",
@@ -23,9 +23,9 @@
       "image_url": "https://s1.ticketm.net/dam/a/aaf/a7241cde-84c4-49dc-a7a2-d37a50876aaf_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "tm_price_checked_at": "2026-12-09",
-      "sales_phase_checked_at": "2026-12-09T01:42:29+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:26+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale",
+      "sales_phase": "closed",
       "public_price_attempts": {
         "https://goout.net/cs/olympic-bombardak-tour-2026/szmqcky/": "2026-11-22",
         "https://goout.net/cs/olympic-bombardak-tour-2026/szpgjky/": "2026-11-16",
@@ -470,7 +470,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/26014-smack-1-plakat-12122026-so-me-11080-x-1920-zvgirw.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:36+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:30+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -678,7 +678,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-08T02:00:49Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -756,7 +756,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-08T02:00:49Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -844,7 +844,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/13-many-kotva-fb-header-uzrlov.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:15:03+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:48+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -871,7 +871,34 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/ledovy-festival-pod-hvezdami-xaqugj.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:15:04+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:49+01:00",
+      "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
+    },
+    {
+      "id": "eventlook-slavime-30-let-snekolendu-bdxamw",
+      "title": "SLAVÍME 30 LET ŠNEKOLENDU",
+      "artist": "SLAVÍME 30 LET ŠNEKOLENDU",
+      "category": "koncert",
+      "venue": "ŠNEKOLEND MUSIC & COCKTAIL BAR s ubytováním",
+      "city": "Semily",
+      "address": "Horní Rokytnice 184",
+      "lat": 50.7275324,
+      "lng": 15.4567863,
+      "date": "2026-12-18",
+      "time": "19:00",
+      "price": 150,
+      "price_max": null,
+      "price_from": true,
+      "price_free_verified": false,
+      "price_source": "Eventlook – veřejný detail",
+      "ticket_url": "https://www.eventlook.cz/udalosti/slavime-30-let-snekolendu-bdxamw/",
+      "source": "Eventlook",
+      "verified_at": "2026-12-09",
+      "description": "Událost z programu Eventlook. Před návštěvou ověř termín u pořadatele.",
+      "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/snekolend-30-let-1920-x-1080-2-uejfoz.jpg",
+      "image_credit": "Eventlook / pořadatel",
+      "sales_phase": "on_sale",
+      "sales_phase_checked_at": "2026-12-09T13:48:28+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -898,7 +925,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/znk-vanoce-2026-event-ihkxtc.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:15:03+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:47+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1056,7 +1083,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/eventlook-kopie-dwliky.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:57+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:41+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1110,7 +1137,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/1812-typos-rap-noqxmo.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:30+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:21+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1191,7 +1218,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/lego-1912-fueefi.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:58+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:42+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1218,7 +1245,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/znk-vanoce-2026-event-ajkkbh.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:15:02+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:46+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1353,7 +1380,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/img-9525-hssfee.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:15:00+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:44+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1380,7 +1407,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/img-3572-mxqzfc.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:26+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:16+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1436,7 +1463,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-08T02:00:49Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -1697,7 +1724,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/typos-2212-hdmxdt.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:59+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:43+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1751,7 +1778,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/7-fa-59-b-90826-f-46376-cf-81873-e-336-edf-420261127142939-euibwh.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:34+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:27+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1805,7 +1832,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/brassislava-ox-eventlook-gmldjg.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:28+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:19+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1830,7 +1857,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -2042,7 +2069,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "paused",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -2070,7 +2097,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/sv-roxyfullhouseeventlook-16-9-cbxdwt.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:27+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:17+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2097,7 +2124,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/sv-roxyfullhouseeventlook-16-9-rezghy.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:33+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:24+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2122,7 +2149,7 @@
       "image_credit": "O2 arena / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 arena",
-      "sales_phase_checked_at": "2026-12-08T02:00:49Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -2230,7 +2257,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/nye-2026-udalost-bivtep.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-09T01:43:56+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:14+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2309,7 +2336,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/nye-202616-x-9-1-gemfmo.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:25+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:15+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2336,7 +2363,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/img-0079-dkmswg.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:57+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:39+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2392,7 +2419,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/bbaipeventlook-qmsoac.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:39+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:34+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2419,7 +2446,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/rap-night-lego-161-lsteya.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:29+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:20+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2475,6 +2502,33 @@
       "tm_price_checked_at": "2026-12-08"
     },
     {
+      "id": "eventlook-underpass-x-subzero-syucde",
+      "title": "Underpass x Subzero",
+      "artist": "Underpass x Subzero",
+      "category": "koncert",
+      "venue": "Subzero",
+      "city": "Hlavní město Praha",
+      "address": "Nádražní 3",
+      "lat": 50.06568,
+      "lng": 14.40768,
+      "date": "2027-01-22",
+      "time": "17:00",
+      "price": 280,
+      "price_max": null,
+      "price_from": true,
+      "price_free_verified": false,
+      "price_source": "Eventlook – veřejný detail",
+      "ticket_url": "https://www.eventlook.cz/udalosti/underpass-x-subzero-syucde/",
+      "source": "Eventlook",
+      "verified_at": "2026-12-09",
+      "description": "Událost z programu Eventlook. Před návštěvou ověř termín u pořadatele.",
+      "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/687766798179241402273235227192871675925631362-n-orhtwp.jpg",
+      "image_credit": "Eventlook / pořadatel",
+      "sales_phase": "on_sale",
+      "sales_phase_checked_at": "2026-12-09T13:48:40+01:00",
+      "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
+    },
+    {
       "id": "o2-universum-auto-nothing-but-thieves-the-stray-dogs-world-tour-2027-01-22",
       "title": "Nothing But Thieves – The Stray Dogs World Tour",
       "artist": "Nothing But Thieves – The Stray Dogs World Tour",
@@ -2522,7 +2576,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -2629,7 +2683,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/roztanci-stredni-letak-2027-1-geftif.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:32+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:23+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -2681,7 +2735,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -2759,7 +2813,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -2918,7 +2972,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -2946,7 +3000,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/povidani-o-pejskovi-a-kocicce-tzzeml.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:28+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:18+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -3259,7 +3313,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/zahada-hlavolamu-tjvivz.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:15:01+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:45+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -3555,7 +3609,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -3633,7 +3687,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -3711,7 +3765,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/stinadla-se-bouri-pyztzt.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:37+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:32+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -4116,7 +4170,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/3-9-lvoqjn.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:35+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:29+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -5288,7 +5342,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -5393,7 +5447,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/d-2934-dc-7-553-d-4132-bb-12-882-a-499-cc-928-dtjuor.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:36+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:31+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -5942,7 +5996,7 @@
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)",
       "availability_status": "sold_out",
       "availability_source": "Eventlook – detail",
-      "availability_verified_at": "2026-12-08T03:01:31+01:00"
+      "availability_verified_at": "2026-12-09T13:48:22+01:00"
     },
     {
       "id": "eventlook-back-to-the-future-tour-ricany-iwadih",
@@ -6900,7 +6954,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-08T13:14:24Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "eventlook-back-to-the-future-tour-hradec-afdjkf",
@@ -7038,7 +7092,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "public_price_attempts": {
         "https://goout.net/cs/2hollis/sztobpy/": "2026-12-06"
       }
@@ -7067,7 +7121,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vjy-O4V",
@@ -7093,7 +7147,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "public_price_attempts": {
         "https://goout.net/cs/ninajirachi+support-cannelle/szaurpy/": "2026-12-04"
       }
@@ -7122,7 +7176,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-08T13:14:24Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "o2-universum-auto-in-flames-x-trivium-2027-04-20",
@@ -7172,7 +7226,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/409/c0b343cb-2232-4724-b276-7d0af4b0e409_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:07+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:27+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-11-25",
       "price_from": true,
@@ -7226,9 +7280,9 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "eventlook-ondrej-havelka-a-melody-makers-khdeud",
@@ -7278,7 +7332,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/f8a/619a248b-1833-4725-8ef8-00bd71fbff8a_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -7415,7 +7469,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/72d/451692de-5602-4448-989c-17376d2ec72d_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "closed",
@@ -7444,7 +7498,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/a41/5ae42dd1-a51d-4ba2-9283-f261fe6dea41_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -7473,7 +7527,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T00:42:47Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vbd-4bN",
@@ -7560,7 +7614,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/71f/eac33d63-ec52-4ccc-8946-4af63facd71f_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale",
@@ -7597,7 +7651,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-08T02:00:49Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -7622,7 +7676,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/72d/451692de-5602-4448-989c-17376d2ec72d_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale",
@@ -7651,7 +7705,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/a41/5ae42dd1-a51d-4ba2-9283-f261fe6dea41_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -7680,7 +7734,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T00:42:47Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kaZvSGE",
@@ -7736,7 +7790,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/004/00f77e37-f300-4938-b9b4-fdbb5e87e004_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:07+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:27+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-08"
     },
@@ -7761,7 +7815,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/c2e/79f959d4-d6aa-40be-93c5-52ef3a5d4c2e_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale",
@@ -7793,7 +7847,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T00:42:47Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "eventlook-back-to-the-future-tour-zlin-fllfpt",
@@ -7896,7 +7950,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/a41/5ae42dd1-a51d-4ba2-9283-f261fe6dea41_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -7925,7 +7979,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T00:42:47Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "o2-universum-auto-the-lord-of-the-rings-the-fellowship-of-the-ring-in-concert-2027-05-01",
@@ -7974,7 +8028,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/a41/5ae42dd1-a51d-4ba2-9283-f261fe6dea41_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -8000,7 +8054,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/32e/91931067-6d78-47a3-84e1-77088900c32e_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -8029,7 +8083,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T00:42:47Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kGgP0G_",
@@ -8052,7 +8106,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/5c2/fc96c4e5-dd10-4a65-ba94-0182234c55c2_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -8079,7 +8133,7 @@
       "image_credit": "O2 arena / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 arena",
-      "sales_phase_checked_at": "2026-12-08T02:00:49Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -8104,7 +8158,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/421/c4c793c9-7c1b-4e7e-ba33-8edd5d3f8421_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -8251,7 +8305,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "o2-auto-andre-rieu-in-prague-2027-with-his-johann-strauss-orchestra-2027-05-07",
@@ -8276,7 +8330,7 @@
       "price_checked_at": "2026-12-03",
       "price_source": "O2 arena",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T02:00:49Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official"
     },
     {
@@ -8326,7 +8380,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/a41/5ae42dd1-a51d-4ba2-9283-f261fe6dea41_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -8353,9 +8407,9 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kCf7Vjg",
@@ -8378,7 +8432,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/b8c/787e18da-72f2-4eaf-9ebc-cd346ff33b8c_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale",
@@ -8410,7 +8464,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-08T02:00:49Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "o2-andre",
@@ -8462,7 +8516,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kJf7V4P",
@@ -8520,7 +8574,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "o2-universum-auto-labuti-jezero-balet-a-orchestr-2027-05-11",
@@ -8572,7 +8626,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "public_price_attempts": {
         "https://goout.net/cs/labuti-jezero-balet-a-orchestr/szkespy/": "2026-12-07"
       }
@@ -8598,7 +8652,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/c2e/79f959d4-d6aa-40be-93c5-52ef3a5d4c2e_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale",
@@ -8628,9 +8682,9 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-07"
+      "tm_price_checked_at": "2026-12-09"
     },
     {
       "id": "eventlook-klic-qbpwsf",
@@ -8712,7 +8766,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/9ac/67c40b43-6c82-465f-a5ce-94e983ec59ac_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -8738,7 +8792,7 @@
       "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
       "image_url": "https://s1.ticketm.net/dam/a/a41/5ae42dd1-a51d-4ba2-9283-f261fe6dea41_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
-      "tm_price_checked_at": "2026-12-07",
+      "tm_price_checked_at": "2026-12-09",
       "sales_phase_checked_at": "2026-12-09T01:42:30+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "sales_phase": "on_sale"
@@ -8849,7 +8903,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-05"
     },
@@ -8899,7 +8953,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-05"
     },
@@ -9164,7 +9218,7 @@
       "image_credit": "O2 arena / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 arena",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -9215,7 +9269,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/03f/68db989b-74c4-49ec-af8d-c0f9840fe03f_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "upcoming",
-      "sales_phase_checked_at": "2026-12-08T14:14:08+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:28+01:00",
       "sales_phase_source": "Ticketmaster Discovery API"
     },
     {
@@ -9397,7 +9451,7 @@
       "price_checked_at": "2026-12-07",
       "price_source": "O2 arena",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official"
     },
     {
@@ -10053,7 +10107,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/a41/5ae42dd1-a51d-4ba2-9283-f261fe6dea41_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "upcoming",
-      "sales_phase_checked_at": "2026-12-08T14:14:08+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:28+01:00",
       "sales_phase_source": "Ticketmaster Discovery API"
     },
     {
@@ -10110,7 +10164,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/the-culture-27-fb-cb-mljerc.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:40+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:35+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -10247,7 +10301,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/the-culture-27-fb-olo-pjnink.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:41+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:37+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -10274,7 +10328,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/the-culture-27-fb-lib-kmckst.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T03:01:40+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:36+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -10335,7 +10389,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/the-culture-17-fb-plz-pnfqgd.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:56+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:48:38+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -11037,8 +11091,38 @@
       "price_checked_at": "2026-12-08",
       "price_source": "O2 arena",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:08+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:28+01:00",
       "sales_phase_source": "Ticketmaster Discovery API"
+    },
+    {
+      "id": "ticketmaster-Z698xZu0Z1k7-PJvg",
+      "title": "Luboš Pospíšil & 5P",
+      "artist": "Luboš Pospíšil",
+      "category": "koncert",
+      "venue": "Lucerna - Velký sál",
+      "city": "Praha 1",
+      "address": "Štěpánská 61",
+      "lat": 50.08092,
+      "lng": 14.42642,
+      "date": "2027-11-09",
+      "time": "19:30",
+      "price": null,
+      "price_max": null,
+      "price_source": "",
+      "ticket_url": "https://www.ticketmaster.cz/event/lubos-pospisil--5p-tickets/121966075?language=en-us",
+      "source": "Ticketmaster Discovery API",
+      "verified_at": "2026-12-09",
+      "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
+      "image_url": "https://s1.ticketm.net/dam/a/19d/61280e08-fcaa-4a8e-a498-d4c73587319d_TABLET_LANDSCAPE_16_9.jpg",
+      "image_credit": "Ticketmaster / pořadatel",
+      "sales_phase": "upcoming",
+      "sales_phase_checked_at": "2026-12-09T13:47:28+01:00",
+      "sales_phase_source": "Ticketmaster Discovery API",
+      "public_price_attempts": {
+        "https://goout.net/cs/lubos-pospisil-40-let-od-vydani-alba-a-nestrilejte-na-milence/szcmrmy/": "2026-12-09",
+        "https://goout.net/cs/lubos-pospisil-a-5p-40-let-a-nestrilejte-na-milence/szxtioy/": "2026-12-09",
+        "https://goout.net/cs/lubos-pospisil-a-5p-tradicni-vanocni-koncert/sztidmy/": "2026-12-09"
+      }
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vOF7IqS",
@@ -11223,7 +11307,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/160/1dcdab36-6f79-4d29-9141-14b82602a160_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-08T14:14:08+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:28+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-06"
     },
@@ -11249,7 +11333,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T01:52:50Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-06"
     },
@@ -11585,7 +11669,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-06"
     },
@@ -11669,7 +11753,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T01:52:50Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-06"
     },
@@ -11695,7 +11779,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/192/34bbfd52-93f3-439a-aca5-b82b48b51192_1746311_EVENT_DETAIL_PAGE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-06"
     },
@@ -11747,7 +11831,7 @@
       "image_credit": "Ticketmaster / pořadatel",
       "price_checked_at": "2026-12-05",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -11800,7 +11884,7 @@
       "price_checked_at": "2026-12-07",
       "price_source": "O2 arena",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-07T11:34:22Z",
+      "sales_phase_checked_at": "2026-12-09T12:47:42Z",
       "sales_phase_source": "O2 official"
     },
     {
@@ -12086,6 +12170,57 @@
       "sales_phase": "on_sale"
     },
     {
+      "id": "o2-auto-adam-durica-2028-01-29",
+      "title": "ADAM ĎURICA",
+      "artist": "ADAM ĎURICA",
+      "category": "koncert",
+      "venue": "O2 arena",
+      "city": "Praha",
+      "address": "Českomoravská 2345/17a, Praha 9",
+      "lat": 50.10475,
+      "lng": 14.49362,
+      "date": "2028-01-29",
+      "time": "19:00",
+      "price": 990,
+      "price_max": 1990,
+      "ticket_url": "https://www.o2arena.cz/events/adam-durica/",
+      "source": "O2 arena – oficiální program",
+      "verified_at": "2026-12-09",
+      "description": "Akce z programu O2 arena. Aktuální ceny ověřuj u pořadatele.",
+      "image_url": "https://www.o2arena.cz/wp-content/uploads/2026/12/ad-o2-1322x623-1.jpg",
+      "image_credit": "O2 arena / pořadatel",
+      "price_checked_at": "2026-12-09",
+      "price_source": "O2 arena",
+      "sales_phase": "upcoming",
+      "sales_phase_checked_at": "2026-12-09T13:47:29+01:00",
+      "sales_phase_source": "Ticketmaster Discovery API"
+    },
+    {
+      "id": "ticketmaster-Z698xZu0Z1kFsfYZE",
+      "title": "Adam Ďurica | Fast Track",
+      "artist": "Fast Track - O2 arena, Adam Ďurica",
+      "category": "koncert",
+      "venue": "O2 Arena",
+      "city": "Praha 9",
+      "address": "Českomoravská 2345/17a",
+      "lat": 50.10479,
+      "lng": 14.49377,
+      "date": "2028-01-29",
+      "time": "19:00",
+      "price": null,
+      "price_max": null,
+      "price_source": "",
+      "ticket_url": "https://www.ticketmaster.cz/event/adam-durica-%7C-fast-track-tickets/231530027?language=en-us",
+      "source": "Ticketmaster Discovery API",
+      "verified_at": "2026-12-09",
+      "description": "Informace poskytuje Ticketmaster. Vstupenky a případné změny ověř u prodejce.",
+      "image_url": "https://s1.ticketm.net/dam/a/32e/91931067-6d78-47a3-84e1-77088900c32e_TABLET_LANDSCAPE_16_9.jpg",
+      "image_credit": "Ticketmaster / pořadatel",
+      "sales_phase": "upcoming",
+      "sales_phase_checked_at": "2026-12-09T13:47:29+01:00",
+      "sales_phase_source": "Ticketmaster Discovery API"
+    },
+    {
       "id": "ticketmaster-Z698xZu0Z1kAZ4Fbt",
       "title": "O5 a Radeček",
       "artist": "O5 a Radeček",
@@ -12315,7 +12450,7 @@
       "image_credit": "O2 arena / pořadatel",
       "price_checked_at": "2026-12-09",
       "sales_phase": "upcoming",
-      "sales_phase_checked_at": "2026-12-08T14:14:09+01:00",
+      "sales_phase_checked_at": "2026-12-09T13:47:29+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "public_price_attempts": {
         "https://www.o2arena.cz/events/krystof-35-spolecne/": "2026-12-06"
@@ -12429,7 +12564,7 @@
       "tm_price_checked_at": "2026-11-21"
     }
   ],
-  "eventlook_cursor": 61,
+  "eventlook_cursor": 2,
   "price_catalog_cache": {
     "version": 1,
     "entries": {
@@ -12438,8 +12573,8 @@
           "✶ Treska jednoskvrnná ✶ Anki ✶",
           " treska jednoskvrnna  anki "
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-06"
+        "city": "Praha",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/100-voices-gospel-and-the-spirit/szdmopy/": {
         "names": [
@@ -12798,7 +12933,7 @@
           "adventni koncert akademie komorni hudby"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-05"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/adventni-koncert-ceskeho-kytaroveho-orchestru/szapdpy/": {
         "names": [
@@ -12839,6 +12974,14 @@
         ],
         "city": "Praha",
         "last_seen": "2026-12-04"
+      },
+      "https://goout.net/cs/adventni-koncert-renaty-drossler/szmgyjy/": {
+        "names": [
+          "Adventní koncert Renaty Drössler",
+          "adventni koncert renaty drossler"
+        ],
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/adventni-koncert-spiritual-kvartet/szlovny/": {
         "names": [
@@ -13094,7 +13237,7 @@
           "alt j"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/alternativa-meets-heartnoize-grouper+alpha-maid/szaumky/": {
         "names": [
@@ -13687,7 +13830,7 @@
           "bara zmekova and daniel herskedal and elpida"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-06"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/bara-zmekova-s-kapelou/szvkepy/": {
         "names": [
@@ -14846,7 +14989,7 @@
           "bow wave comeback"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-08"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/bow-wave-comeback/szyaiqy/": {
         "names": [
@@ -14990,7 +15133,7 @@
           "bud uz prosim te zticha"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/bud-uz-prosim-te-zticha/szbrfqy/": {
         "names": [
@@ -14998,7 +15141,7 @@
           "bud uz prosim te zticha"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/bud-uz-prosim-te-zticha/szcrfqy/": {
         "names": [
@@ -15006,7 +15149,7 @@
           "bud uz prosim te zticha"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/bud-uz-prosim-te-zticha/szglply/": {
         "names": [
@@ -15648,6 +15791,14 @@
         "city": "Praha",
         "last_seen": "2026-11-14"
       },
+      "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szkseey/": {
+        "names": [
+          "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
+          "classic spectacular s pianem vivaldi chopin bizet"
+        ],
+        "city": "Česko",
+        "last_seen": "2026-12-09"
+      },
       "https://goout.net/cs/classic-spectacular-s-pianem-vivaldi-chopin-bizet/szlpeey/": {
         "names": [
           "Classic Spectacular s piánem – Vivaldi, Chopin, Bizet",
@@ -16165,7 +16316,7 @@
           "CRAFT & RAVE",
           "craft and rave"
         ],
-        "city": "Česko",
+        "city": "Praha",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/crewmember/szettoy/": {
@@ -16333,7 +16484,7 @@
           "Dan Bárta & IIlustratosphere + Lash & Grey",
           "dan barta and iilustratosphere lash and grey"
         ],
-        "city": "Česko",
+        "city": "Praha",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/dan-barta-and-illustratosphere+dalsi-stribrna-svatba-tour/szhyqiy/": {
@@ -16919,7 +17070,7 @@
           "drumming syndrome"
         ],
         "city": "Plzeň",
-        "last_seen": "2026-11-04"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/duende/szsrwky/": {
         "names": [
@@ -17006,8 +17157,8 @@
           "Dvacáté Vánoce se sborem Carmina Bohemica",
           "dvacate vanoce se sborem carmina bohemica"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-07"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/dvorak-krest-alba-more-dni/sznggqy/": {
         "names": [
@@ -17070,16 +17221,16 @@
           "Dymytry a Arakain: Neztrácíme náboj afterparty",
           "dymytry a arakain neztracime naboj afterparty"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-04"
+        "city": "Plzeň",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/dymytry-a-arakain-neztracime-naboj-afterparty/szoiboy/": {
         "names": [
           "Dymytry a Arakain: Neztrácíme náboj afterparty",
           "dymytry a arakain neztracime naboj afterparty"
         ],
-        "city": "Česko",
-        "last_seen": "2026-11-25"
+        "city": "Plzeň",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/dymytry-a-arakain-neztracime-naboj-afterparty/szqiboy/": {
         "names": [
@@ -17462,8 +17613,8 @@
           "Ellaboration: Dasha & Epoque Quartet",
           "ellaboration dasha and epoque quartet"
         ],
-        "city": "Česko",
-        "last_seen": "2026-11-24"
+        "city": "Plzeň",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/ellaboration-dasha-and-epoque-quartet/szmpsny/": {
         "names": [
@@ -17741,7 +17892,7 @@
           "F2 Live x Heartnoize: Eartheater",
           "f2 live x heartnoize eartheater"
         ],
-        "city": "Česko",
+        "city": "Praha",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/face-tour-face-rybicky-48+host-koblizci/szbprfy/": {
@@ -18112,6 +18263,14 @@
         "city": "Praha",
         "last_seen": "2026-11-29"
       },
+      "https://goout.net/cs/festive-christmas-concert/szhwehy/": {
+        "names": [
+          "Festive Christmas Concert",
+          "festive christmas concert"
+        ],
+        "city": "Česko",
+        "last_seen": "2026-12-09"
+      },
       "https://goout.net/cs/filharmoniste-abba-baby-s-detmi-od-0-do-3-let/szaisoy/": {
         "names": [
           "Filharmoniště: ABBA Baby (s dětmi od 0 do 3 let)",
@@ -18382,7 +18541,7 @@
           "filharmoniste vanocni pribeh pro deti od 3 do 8 let"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-07"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/filharmoniste-vanocni-pribeh-pro-deti-od-3-do-8-let/szcvfqy/": {
         "names": [
@@ -18390,7 +18549,7 @@
           "filharmoniste vanocni pribeh pro deti od 3 do 8 let"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/filharmoniste-vanocni-pribeh-pro-deti-od-3-do-8-let/szyfroy/": {
         "names": [
@@ -18654,7 +18813,7 @@
           "frantisek skala and traskava smes"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/frantisek-skala-and-traskava-smes/szyotny/": {
         "names": [
@@ -19822,7 +19981,7 @@
           "Hm..."
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/hodiny-10-let/szsioky/": {
         "names": [
@@ -19918,7 +20077,7 @@
           "holy motors support angst"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-05"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/honza-krizek-band/szcthoy/": {
         "names": [
@@ -21758,7 +21917,7 @@
           "kalle"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-07"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/kamberska-and-ponocny/szjdfpy/": {
         "names": [
@@ -23142,23 +23301,23 @@
           "lakeside x"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/lanugo/szoimjy/": {
         "names": [
           "Lanugo",
           "lanugo"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-27"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/lanugo/szpimjy/": {
         "names": [
           "Lanugo",
           "lanugo"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-27"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/laska-s-kapelou+hoste-krest-nove-desky/szbbymy/": {
         "names": [
@@ -23948,8 +24107,8 @@
           "Lucie Bílá – Recitál",
           "lucie bila recital"
         ],
-        "city": "Česko",
-        "last_seen": "2026-11-11"
+        "city": "Plzeň",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/lucie-bila-recital/szqvnpy/": {
         "names": [
@@ -24604,7 +24763,7 @@
           "Martina Pártlová — Nikdy nebylo líp 2027",
           "martina partlova  nikdy nebylo lip 2027"
         ],
-        "city": "Praha",
+        "city": "Česko",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/martina-partlova--nikdy-nebylo-lip-2027/szygkqy/": {
@@ -25116,8 +25275,8 @@
           "Michal Hrůza a Kapela Hrůzy",
           "michal hruza a kapela hruzy"
         ],
-        "city": "Česko",
-        "last_seen": "2026-11-20"
+        "city": "Praha",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/michal-pavlicek-a-trio/szndfmy/": {
         "names": [
@@ -26227,7 +26386,7 @@
           "nahko 10 vyroci alba hoka eu uk tour"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/nanday+support-rybi-prsty/szeqbmy/": {
         "names": [
@@ -26291,7 +26450,7 @@
           "nazareth"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/neal-sugar-caine-and-alan-bartus-and-band/szqahly/": {
         "names": [
@@ -27456,8 +27615,8 @@
           "Panoptiko: Nirvana Tour 2027",
           "panoptiko nirvana tour 2027"
         ],
-        "city": "Česko",
-        "last_seen": "2026-11-29"
+        "city": "Plzeň",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/panoptiko-nirvana-tour-2027/szjyhny/": {
         "names": [
@@ -28032,8 +28191,8 @@
           "Pocta Petru Hapkovi",
           "pocta petru hapkovi"
         ],
-        "city": "Ostrava",
-        "last_seen": "2026-12-07"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/pocta-radimu-hladikovi-ma-hra--tour-2026/szarkey/": {
         "names": [
@@ -28297,7 +28456,7 @@
           "pop the holly"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-05"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/portrayal-of-guilt+spike-hellis/szctmly/": {
         "names": [
@@ -29271,7 +29430,7 @@
           "Punk Rock Xmas vol. 19: The Fialky + Stará Puška + Nežfaleš + Štamgasti",
           "punk rock xmas vol 19 the fialky stara puska nezfales stamgasti"
         ],
-        "city": "Praha",
+        "city": "Česko",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/pupp-chanson-night/szsopiy/": {
@@ -29833,8 +29992,8 @@
           "Rock in Klatovy 2027",
           "rock in klatovy 2027"
         ],
-        "city": "Česko",
-        "last_seen": "2026-11-30"
+        "city": "Plzeň",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/rock-in-konopiste-2027/szwywly/": {
         "names": [
@@ -29954,7 +30113,7 @@
           "rockabilly night tomsbilly a screwballs"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/rockharmoniste-s-detmi-od-0-do-3-let/szbewmy/": {
         "names": [
@@ -30707,7 +30866,7 @@
           "silvestrovske karaoke s bertem"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/sim+support-the-haunt/szcmrjy/": {
         "names": [
@@ -31155,7 +31314,7 @@
           "sinizter zombiez"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/sisa-feher-and-mammatus/szpykmy/": {
         "names": [
@@ -31450,7 +31609,7 @@
           "Slavné varhanní koncerty",
           "slavne varhanni koncerty"
         ],
-        "city": "Praha",
+        "city": "Česko",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/slavne-varhanni-koncerty/szmgcey/": {
@@ -31523,7 +31682,7 @@
           "slavnosti breclav 2027"
         ],
         "city": "Česko",
-        "last_seen": "2026-11-23"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/slavnostni-koncert-dvouplatku/szoyvmy/": {
         "names": [
@@ -31730,8 +31889,8 @@
           "SOMBR",
           "sombr"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-27"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/son-mieux+support-beak/szlfdgy/": {
         "names": [
@@ -31947,15 +32106,15 @@
           "spolek pisnicka tanecni vecer s ceskoslovenskou popularni hudbou 60 let"
         ],
         "city": "Česko",
-        "last_seen": "2026-11-30"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/spolek-pisnicka/szfggqy/": {
         "names": [
           "Spolek Písnička",
           "spolek pisnicka"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-08"
+        "city": "Praha",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/sports+support-pool-girl/sztkacy/": {
         "names": [
@@ -32179,7 +32338,7 @@
           "sto zvirat"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-07"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/stone-water-byl-pes/sztthny/": {
         "names": [
@@ -32794,8 +32953,8 @@
           "Telemannova hudba v celé její barevnosti",
           "telemannova hudba v cele jeji barevnosti"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-25"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/tempers/szhflqy/": {
         "names": [
@@ -32850,7 +33009,7 @@
           "Tereza Mašková – Benefiční koncert",
           "tereza maskova beneficni koncert"
         ],
-        "city": "Ostrava",
+        "city": "Česko",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/tereza-maskova/szcakiy/": {
@@ -34202,8 +34361,8 @@
           "To nejlepší z české a světové hudby",
           "to nejlepsi z ceske a svetove hudby"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-25"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/to-nejlepsi-z-ceske-a-svetove-hudby/szngtfy/": {
         "names": [
@@ -34282,8 +34441,8 @@
           "To nejlepší z vánoční klasiky",
           "to nejlepsi z vanocni klasiky"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-25"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/to-nejlepsi-z-vanocni-klasiky/szncuny/": {
         "names": [
@@ -34482,16 +34641,16 @@
           "Tour Jubilantom 2027: Vec + Kriss Krimm & Zverina",
           "tour jubilantom 2027 vec kriss krimm and zverina"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-01"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/tour-jubilantom-2027-vec+kriss-krimm-and-zverina/szyuopy/": {
         "names": [
           "Tour Jubilantom 2027: Vec + Kriss Krimm & Zverina",
           "tour jubilantom 2027 vec kriss krimm and zverina"
         ],
-        "city": "Brno",
-        "last_seen": "2026-12-06"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/toxic-paradise+kontua+phobia-journal-underlamp-metal-show/szlpvoy/": {
         "names": [
@@ -34706,7 +34865,7 @@
           "Tři sestry: Moravian RapSchody",
           "tri sestry moravian rapschody"
         ],
-        "city": "Česko",
+        "city": "Ostrava",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/tri-sestry-moravian-rapschody/szorkqy/": {
@@ -34762,8 +34921,8 @@
           "Tribute To The Birth Of Modern Jazz: From 1940S Bebop To 1950S Hard Bop",
           "tribute to the birth of modern jazz from 1940s bebop to 1950s hard bop"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-25"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/tribute-to-the-birth-of-modern-jazz-from-1940s-bebop-to-1950s-hard-bop/szpdhly/": {
         "names": [
@@ -35306,7 +35465,7 @@
           "vanoce s karlem"
         ],
         "city": "Brno",
-        "last_seen": "2026-12-08"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/vanoce-s-lucinkou/szxpsoy/": {
         "names": [
@@ -35321,8 +35480,8 @@
           "Vánoce s muzikály",
           "vanoce s muzikaly"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-25"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/vanocni-a-beat+band-od-heysek/szisemy/": {
         "names": [
@@ -35609,8 +35768,8 @@
           "Vánoční koncert: Divadlo 2–15",
           "vanocni koncert divadlo 2 15"
         ],
-        "city": "Brno",
-        "last_seen": "2026-11-27"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/vanocni-koncert-hm/szmitny/": {
         "names": [
@@ -35673,8 +35832,8 @@
           "Vánoční koncert Rainbow Gospel",
           "vanocni koncert rainbow gospel"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-07"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/vanocni-koncert-rockoveho-sboru-melody-a-studentu-zpevu-stage-vocal-studio/szdkwny/": {
         "names": [
@@ -35889,8 +36048,8 @@
           "Vánoční písně a koledy při svíčkách",
           "vanocni pisne a koledy pri svickach"
         ],
-        "city": "Praha",
-        "last_seen": "2026-11-25"
+        "city": "Česko",
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/vanocni-pisne-a-koledy-pri-svickach/szjauny/": {
         "names": [
@@ -36625,7 +36784,7 @@
           "Vojtěch Dyk & D.Y.K.",
           "vojtech dyk and dyk"
         ],
-        "city": "Brno",
+        "city": "Česko",
         "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/vojtech-dyk-and-janackova-filharmonie-ostrava/szmsktx/": {
@@ -37538,7 +37697,7 @@
           "zluty pes"
         ],
         "city": "Praha",
-        "last_seen": "2026-11-29"
+        "last_seen": "2026-12-09"
       },
       "https://goout.net/cs/znc+host-pozar-mlyna-20/szfqsoy/": {
         "names": [
