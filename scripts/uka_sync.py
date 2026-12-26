@@ -1014,8 +1014,15 @@ def _build_importer():
         if not isinstance(old_events, list):
             raise RuntimeError("Invalid events.json")
         # Remove past events and obvious non-music entries previously inserted by O2 auto importer.
+        def not_finished(e):
+            if e.get("date", "") >= today:
+                return True
+            try:
+                return datetime.fromisoformat(e.get("end_at", "")) > now
+            except (TypeError, ValueError):
+                return False
         events = [copy.deepcopy(e) for e in old_events
-                  if isinstance(e, dict) and e.get("date", "") >= today
+                  if isinstance(e, dict) and not_finished(e)
                   and not (str(e.get("id", "")).startswith("o2-auto-")
                            and NON_MUSIC_RX.search(str(e.get("title", ""))))]
         past_count = len(old_events) - len(events)
@@ -2753,12 +2760,19 @@ def main():
     p.add_argument('--offline-cleanup', action='store_true', help='Bez internetu: jen vyčistit staré akce')
     p.add_argument('--eventlook-seed-only', action='store_true', help='Jen ověřené Eventlook akce, bez síťových požadavků a dalších importů')
     p.add_argument('--eventlook-dry-run', action='store_true', help='Test Eventlook importu bez zápisu')
+    p.add_argument('--local-events-only', action='store_true', help='Aktualizovat místní hudební programy bez cenových importů')
     args=p.parse_args()
     if args.check:
         return _check_local_project()
+    if args.local_events_only:
+        from discover_events import run
+        return 0 if run(dry_run=args.dry_run) else 1
     if args.eventlook_seed_only:
         _build_eventlook()(dry_run=args.eventlook_dry_run, no_web=True)
         return 0
+    if not args.offline_cleanup:
+        from discover_events import run
+        run(dry_run=args.dry_run)
     print('UKA CENY V6: spousti se sjednoceny skript scripts/uka_sync.py')
     importer=_build_importer()
     old_argv=sys.argv

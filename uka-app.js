@@ -102,7 +102,19 @@
     return /\bkiss (?:or |and )?slap\b/.test(searchNormalize(event.title)) && event.category!=='klub'
       ? {...event,category:'klub'} : event;
   }
-  function getEvents(){const today=daysFromNow(0);return allMergedEvents().filter(e=>e.date>=today).map(correctEventCategory).sort((a,b)=>a.date.localeCompare(b.date));}
+  function stillRunning(e){
+    return !!e.end_at && Date.parse(e.end_at)>Date.now();
+  }
+  function eveningMatch(e,today,tomorrow,clock){
+    if(!e.time || (e.end_at && !stillRunning(e)))return false;
+    if(e.date<today)return stillRunning(e);
+    if(e.date===tomorrow)return clock>='05:00' && e.time<'05:00';
+    if(e.date!==today)return false;
+    if(stillRunning(e) && e.time<=clock)return true;
+    if(clock<'05:00')return e.time>=clock && e.time<'05:00';
+    return e.time>='17:00' && e.time>=clock;
+  }
+  function getEvents(){const today=daysFromNow(0);return allMergedEvents().filter(e=>e.date>=today||stillRunning(e)).map(correctEventCategory).sort((a,b)=>a.date.localeCompare(b.date));}
   // Administrační opravy jsou nyní součástí events.json.
   async function refreshEvents(){
     // On file:// the embedded data are used; a standalone HTML cannot itself run an hourly crawler.
@@ -237,8 +249,10 @@
     const daysToSaturday=weekday===6?0:weekday===0?0:6-weekday;
     const weekendStart=daysFromNow(daysToSaturday);
     const weekendEnd=daysFromNow(weekday===0?0:daysToSaturday+1);
+    const clock=dt.toTimeString().slice(0,5);
     const eligible=getEvents().filter(e=>{
-      if(e.date<now||(favoritesOnly&&!favorites.has(e.id))||(cat&&e.category!==cat)||(cityFilter&&e.city!==cityFilter))return false;
+      if((e.date<now&&period!=='evening')||(favoritesOnly&&!favorites.has(e.id))||(cat&&e.category!==cat)||(cityFilter&&e.city!==cityFilter))return false;
+      if(period==='evening'&&!eveningMatch(e,now,tomorrow,clock))return false;
       if(period==='today'&&e.date!==now)return false;
       if(period==='tomorrow'&&e.date!==tomorrow)return false;
       if(period==='weekend'&&(e.date<weekendStart||e.date>weekendEnd))return false;
@@ -252,6 +266,10 @@
       if(loc&&maxRadius>0){if(!hasVerifiedCoords(e)||distance(loc,[Number(e.lat),Number(e.lng)])>maxRadius)return false;}
       return true;
     });
+    if(period==='evening'&&!query.trim()){
+      const km=e=>loc?distance(loc,[Number(e.lat),Number(e.lng)]):0;
+      return eligible.sort((a,b)=>km(a)-km(b)||a.date.localeCompare(b.date)||a.time.localeCompare(b.time));
+    }
     return searchRankedEvents(eligible,query).map(row=>row.event);
   }
   function homeFilterArgs(query=search){
@@ -261,6 +279,7 @@
   function homeFilterCount(){return [category,city||homeRadius,when!=='all',homeFreeOnly,onlyAvailable].filter(Boolean).length;}
   function eventCities(){return [...new Set(getEvents().map(e=>String(e.city||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'cs'));}
   function dateFilterText(){
+    if(when==='evening')return 'Dnes večer';
     if(when==='today')return 'Dnes';
     if(when==='tomorrow')return 'Zítra';
     if(when==='weekend')return 'Tento víkend';
@@ -295,7 +314,7 @@ function card(e){
     <div class="card-body">
       <div class="card-top"><span class="category">${esc(CAT_LABELS[e.category]||'Akce')}</span><span class="card-price">${priceLabel(e)}</span></div>
       <h3>${esc(e.title)}</h3>
-      <div class="card-place">${icon('pin','sm')}<span>${esc(e.venue)} · ${esc(e.city)}</span></div>
+      <div class="card-place">${icon('pin','sm')}<span>${esc(e.venue)} · ${esc(e.city)}${homeRadius&&userCoords&&hasVerifiedCoords(e)?' · '+distance(userCoords,[Number(e.lat),Number(e.lng)]).toFixed(1).replace('.',',')+' km':''}</span></div>
       ${state?`<div class="availability-row">${state}</div>`:''}
       <div class="card-foot"><span>${e.time?icon('clock','sm')+' '+esc(e.time):fmtDate(e.date,'short')}</span><button type="button" class="text-link" data-detail="${esc(e.id)}" aria-label="Detail akce ${esc(e.title)}">Detail ${icon('arrow','sm')}</button></div>
     </div>
@@ -306,7 +325,7 @@ function pageHome(){
   const filterCount=homeFilterCount();
   const cities=eventCities();
   const today=daysFromNow(0);
-  const quickDate=[['today','Dnes'],['tomorrow','Zítra'],['weekend','Víkend'],['week','7 dní'],['month30','30 dní']];
+  const quickDate=[['evening','Dnes večer'],['today','Dnes'],['tomorrow','Zítra'],['weekend','Víkend'],['week','7 dní'],['month30','30 dní']];
   return `
     ${favoriteOnly?'':`<section class="hero"><div class="container hero-wrap"><div class="hero-copy">
       <div class="eyebrow">UKA / HUDBA KOLEM TEBE</div>
@@ -322,6 +341,7 @@ function pageHome(){
           <button type="button" id="toggleHomeFilters" class="uka-filter-toggle ${homeFiltersOpen?'is-open':''} ${filterCount?'has-active':''}" aria-expanded="${homeFiltersOpen?'true':'false'}"><span aria-hidden="true">☷</span> Filtry${filterCount?`<b>${filterCount}</b>`:''}</button>
         </div>
         <div class="uka-quick-filter-row" aria-label="Rychlé filtry">
+          <button type="button" class="uka-quick-chip ${when==='evening'&&homeRadius===5?'active':''}" id="eveningNearby">${icon('locate','sm')} Večer do 5 km</button>
           ${quickDate.map(([value,label])=>`<button type="button" class="uka-quick-chip ${when===value?'active':''}" data-home-date="${value}">${label}</button>`).join('')}
           <span class="uka-quick-divider" aria-hidden="true"></span>
           ${[5,10,25].map(n=>`<button type="button" class="uka-quick-chip ${homeRadius===n?'active':''}" data-home-radius="${n}">${icon('locate','sm')} ${n} km</button>`).join('')}
@@ -793,6 +813,13 @@ function showDetails(id){
     const jump=e.target.closest('[data-jump]');if(jump){el(jump.dataset.jump)?.scrollIntoView({behavior:'smooth'});return;}
     if(e.target.closest('#clearFilters, #clearFiltersEmpty')){search='';city='';when='all';dateFrom='';dateTo='';homeRadius=0;homeFreeOnly=false;category='';onlyAvailable=false;rerenderList();return;}
     if(e.target.closest('#toggleHomeFilters')){homeFiltersOpen=!homeFiltersOpen;rerenderList();return;}
+    if(e.target.closest('#eveningNearby')){
+      if(when==='evening'&&homeRadius===5){when='all';homeRadius=0;rerenderList();return;}
+      when='evening';dateFrom='';dateTo='';homeRadius=0;
+      rerenderList();
+      locateHome(5);
+      return;
+    }
     const hd=e.target.closest('[data-home-date]');if(hd){const value=hd.dataset.homeDate||'all';when=when===value&&value!=='all'?'all':value;dateFrom='';dateTo='';homeFiltersOpen=homeFiltersOpen||value==='month';rerenderList();return;}
     const hr=e.target.closest('[data-home-radius]');if(hr){const km=Number(hr.dataset.homeRadius)||0;if(km===0||homeRadius===km){homeRadius=0;rerenderList();return;}city='';if(userCoords){homeRadius=km;homeFiltersOpen=true;rerenderList();}else locateHome(km);return;}
     if(e.target.closest('#locateMe')){locate();return;}

@@ -11,8 +11,9 @@ OUT = ROOT / "dist"
 
 PUBLIC_EVENT_FIELDS = frozenset({
     "id", "title", "artist", "category", "venue", "city", "address",
-    "lat", "lng", "date", "time", "price", "price_max", "price_from",
+    "lat", "lng", "date", "time", "end_at", "price", "price_max", "price_from",
     "price_note", "source", "ticket_url", "image_url", "image_credit",
+    "ticket_status", "ticket_status_verified_at", "ticket_status_source",
     "description", "verified_at", "sales_phase", "availability_status",
     "price_free_verified", "sale_cta_verified", "price_url",
 })
@@ -35,7 +36,7 @@ def public_event(event):
     if not isinstance(event, dict):
         return {}
     clean = {k: v for k, v in event.items() if k in PUBLIC_EVENT_FIELDS}
-    for k in ("ticket_url", "image_url", "price_url"):
+    for k in ("ticket_url", "image_url", "price_url", "ticket_status_source"):
         if k in clean:
             clean[k] = safe_url(clean[k])
     return clean
