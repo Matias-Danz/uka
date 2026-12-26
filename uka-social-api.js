@@ -437,10 +437,14 @@
     const user=await requireUser();
     if(typeof handler!=='function')throw new Error('Chybí obsluha zpráv.');
     const client=db();
-    const deliver=payload=>{const row=payload?.new;if(row)handler(row);};
+    // The participants-only SELECT policy on direct_messages also applies to
+    // Realtime. A single subscription avoids the two fragile column filters.
+    const deliver=payload=>{
+      const row=payload?.new;
+      if(row && (row.sender_id===user.id || row.recipient_id===user.id))handler(row);
+    };
     const channel=client.channel(`uka-direct-${user.id}-${Date.now()}`)
-      .on('postgres_changes',{event:'INSERT',schema:'public',table:'direct_messages',filter:`recipient_id=eq.${user.id}`},deliver)
-      .on('postgres_changes',{event:'INSERT',schema:'public',table:'direct_messages',filter:`sender_id=eq.${user.id}`},deliver)
+      .on('postgres_changes',{event:'INSERT',schema:'public',table:'direct_messages'},deliver)
       .subscribe(status=>{if(typeof statusHandler==='function')statusHandler(status);});
     return channel;
   }

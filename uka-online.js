@@ -7,7 +7,7 @@
     messages:[],loading:false,chatLoading:false,sending:false,error:'',editing:false,avatarBusy:false,
     removeCandidate:null,shareEvent:null,shareMessage:'',shareSent:new Set(),themeDialog:false,
     followStats:{followers:0,following:0,is_following:false},chatTheme:'default',chatDraft:'',emojiPicker:false,reactionPicker:null,
-    realtime:null,reactionRealtime:null,realtimeUserId:null,realtimeReady:false,pollTimer:null
+    realtime:null,reactionRealtime:null,realtimeUserId:null,realtimeReady:false,reactionsReady:false,pollTimer:null
   };
   let authSubscribed=false,backgroundStarted=false;
 
@@ -330,7 +330,10 @@
   async function refreshOverview(render=true){
     if(!state.user||!window.UKASocial)return;
     try{
-      state.overview=await window.UKASocial.getMessageOverview();updateGlobalBadge();
+      const owner=state.user.id;
+      const overview=await window.UKASocial.getMessageOverview();
+      if(state.user?.id!==owner)return;
+      state.overview=overview;updateGlobalBadge();
       if(render&&state.route.section==='messages'&&!state.route.friendId)renderApp();
     }catch(error){console.warn('UKA message overview failed',error);}
   }
@@ -339,53 +342,104 @@
     const friendId=state.route.section==='messages'?state.route.friendId:null;
     if(!friendId||!state.user||!friendRow(friendId))return;
     try{
+      const owner=state.user.id,lastId=state.messages.at(-1)?.id;
       const next=await window.UKASocial.getConversation(friendId);
+      if(!chatVisible()||state.route.friendId!==friendId||state.user?.id!==owner)return;
+      // Do not overwrite an insert received while the snapshot was loading.
+      if(lastId!==state.messages.at(-1)?.id)return;
       if(!sameMessages(state.messages,next)){
         const had=state.messages.length;state.messages=next;renderChatMessagesOnly(next.length>had);
       }
-      await window.UKASocial.markConversationSeen(friendId);
+      if(next.some(row=>row.recipient_id===owner && !row.seen_at)){
+        await window.UKASocial.markConversationSeen(friendId);
+        if(state.user?.id!==owner||!chatVisible()||state.route.friendId!==friendId)return;
+      }
       const overview=overviewFor(friendId);if(overview)overview.unread=0;
       updateGlobalBadge();
     }catch(error){console.warn('UKA chat sync failed',error);}
   }
 
-  function startPolling(){
-    if(state.pollTimer){clearInterval(state.pollTimer);state.pollTimer=null;}
-    if(!state.user||state.route.section!=='messages')return;
-    state.pollTimer=setInterval(async()=>{
-      if(document.hidden)return;
-      if(state.route.friendId)await syncConversation();
-      await refreshOverview(!state.route.friendId);
-    },1200);
+  let syncBusy=false,channelVersion=0;
+  function chatVisible(){
+    return !!state.user && !document.hidden && state.route.section==='messages'
+      && location.hash.split('/')[0]==='#messages' && parseRoute().friendId===state.route.friendId;
   }
+  function startPolling(immediate=false){
+    clearTimeout(state.pollTimer);
+    state.pollTimer=null;
+    if(!chatVisible()||syncBusy)return;
+    const healthy=state.realtimeReady && state.reactionsReady;
+    state.pollTimer=setTimeout(async()=>{
+      if(!chatVisible()||syncBusy)return;
+      syncBusy=true;
+      try{
+        if(state.route.friendId)await syncConversation();
+        if(chatVisible())await refreshOverview(!state.route.friendId);
+      }finally{
+        syncBusy=false;
+        startPolling();
+      }
+    },immediate?0:healthy?30000:5000);
+  }
+  document.addEventListener('visibilitychange',()=>startPolling(true));
+  window.addEventListener('online',()=>startPolling(true));
+  window.addEventListener('hashchange',()=>startPolling());
 
   async function handleRealtimeMessage(message){
     if(!message||!state.user)return;
     const friendId=message.sender_id===state.user.id?message.recipient_id:message.sender_id;
     if(!friendId)return;
-    if(state.route.section==='messages'&&state.route.friendId===friendId){
-      if(!state.messages.some(row=>row.id===message.id)){
-        state.messages.push({...message,reactions:message.reactions||[]});renderChatMessagesOnly(true);
-      }
+    if(chatVisible()&&state.route.friendId===friendId){
+      if(state.messages.some(row=>row.id===message.id))return;
+      state.messages.push({...message,reactions:message.reactions||[]});renderChatMessagesOnly(true);
       if(message.recipient_id===state.user.id)window.UKASocial.markConversationSeen(friendId).catch(()=>{});
     }
     await refreshOverview(state.route.section==='messages'&&!state.route.friendId);
   }
 
   async function handleRealtimeReaction(){
-    if(state.route.section==='messages'&&state.route.friendId)await syncConversation();
+    if(chatVisible()&&state.route.friendId)await syncConversation();
+  }
+
+  function stopRealtime(){
+    channelVersion++;
+    const api=window.UKASocial;
+    const channels=[state.realtime,state.reactionRealtime].filter(Boolean);
+    state.realtime=null;state.reactionRealtime=null;state.realtimeUserId=null;
+    state.realtimeReady=false;state.reactionsReady=false;
+    clearTimeout(state.pollTimer);state.pollTimer=null;
+    for(const channel of channels)api.unsubscribeChannel(channel);
   }
 
   async function ensureRealtime(){
-    const api=window.UKASocial;if(!api||!state.user)return;
-    if(state.realtime&&state.reactionRealtime&&state.realtimeUserId===state.user.id)return;
-    if(state.realtime){await api.unsubscribeChannel(state.realtime);state.realtime=null;state.realtimeReady=false;}
-    if(state.reactionRealtime){await api.unsubscribeChannel(state.reactionRealtime);state.reactionRealtime=null;}
+    const api=window.UKASocial,owner=state.user?.id;
+    if(!api||!owner||state.realtimeUserId===owner)return;
+    stopRealtime();
+    const version=channelVersion;
+    state.realtimeUserId=owner;
+    const active=()=>version===channelVersion && state.user?.id===owner;
+    const statusFor=key=>status=>{
+      if(!active())return;
+      const ready=status==='SUBSCRIBED';
+      if(state[key]===ready)return;
+      state[key]=ready;
+      startPolling(ready && state.realtimeReady && state.reactionsReady);
+    };
     try{
-      state.realtimeUserId=state.user.id;
-      state.realtime=await api.subscribeDirectMessages(handleRealtimeMessage,status=>{state.realtimeReady=status==='SUBSCRIBED';});
-      state.reactionRealtime=await api.subscribeMessageReactions(handleRealtimeReaction);
-    }catch(error){console.warn('UKA realtime chat failed',error);}
+      const messages=await api.subscribeDirectMessages(row=>{
+        if(active())return handleRealtimeMessage(row);
+      },statusFor('realtimeReady'));
+      if(!active())return api.unsubscribeChannel(messages);
+      state.realtime=messages;
+      const reactions=await api.subscribeMessageReactions(()=>{
+        if(active())return handleRealtimeReaction();
+      },statusFor('reactionsReady'));
+      if(!active())return api.unsubscribeChannel(reactions);
+      state.reactionRealtime=reactions;
+    }catch(error){
+      if(active()){stopRealtime();startPolling();}
+      console.warn('UKA realtime chat failed',error);
+    }
   }
 
   async function loadRouteData(){
@@ -399,10 +453,13 @@
       state.messages=[];state.chatLoading=false;state.emojiPicker=false;state.reactionPicker=null;
     }else if(state.route.friendId){
       state.viewedProfile=null;state.viewedFavorites=[];state.chatLoading=true;state.emojiPicker=false;state.reactionPicker=null;renderApp();
-      if(friendRow(state.route.friendId)){
+      const friendId=state.route.friendId,owner=state.user.id;
+      if(friendRow(friendId)){
         const [messages,theme]=await Promise.all([api.getConversation(state.route.friendId),api.getChatPreference(state.route.friendId)]);
+        if(state.user?.id!==owner||state.route.friendId!==friendId||parseRoute().friendId!==friendId)return;
         state.messages=messages;state.chatTheme=theme||'default';
-        await api.markConversationSeen(state.route.friendId);
+        if(chatVisible() && messages.some(row=>row.recipient_id===owner&&!row.seen_at))await api.markConversationSeen(friendId);
+        if(!chatVisible()||state.route.friendId!==friendId||state.user?.id!==owner){state.chatLoading=false;return;}
         const overview=overviewFor(state.route.friendId);if(overview)overview.unread=0;
       }else state.messages=[];
       state.chatLoading=false;
@@ -418,9 +475,7 @@
     try{
       const nextUser=await api.currentUser();
       if(state.user?.id&&nextUser?.id!==state.user.id){
-        if(state.realtime)await api.unsubscribeChannel(state.realtime);
-        if(state.reactionRealtime)await api.unsubscribeChannel(state.reactionRealtime);
-        state.realtime=null;state.reactionRealtime=null;state.realtimeUserId=null;
+        stopRealtime();state.messages=[];state.chatDraft='';
       }
       state.user=nextUser;
       if(!state.user){state.profile=null;state.friends=[];state.incoming=[];state.outgoing=[];state.overview=[];state.viewedProfile=null;state.viewedFavorites=[];return;}
@@ -476,8 +531,12 @@
   async function backgroundInit(){
     const api=window.UKASocial;if(!api)return;
     try{
-      const user=await api.currentUser();state.user=user;
-      if(!user){state.overview=[];updateGlobalBadge();return;}
+      const user=await api.currentUser();
+      if(user?.id!==state.user?.id){
+        stopRealtime();state.messages=[];state.chatDraft='';state.friends=[];state.overview=[];
+      }
+      state.user=user;
+      if(!user){state.overview=[];updateGlobalBadge();renderApp();return;}
       state.overview=await api.getMessageOverview();updateGlobalBadge();await ensureRealtime();
       if(['social','messages','online'].includes((location.hash||'').slice(1).split('/')[0]))await load();
     }catch(error){console.warn('UKA social background init failed',error);}
@@ -574,8 +633,11 @@
     if(event.target.id==='ukaChatForm'){
       event.preventDefault();const friendId=state.route.friendId;if(state.sending||!friendId)return;
       const input=document.getElementById('ukaChatInput'),text=String(input?.value||'').trim();if(!text)return;
-      state.sending=true;if(input)input.disabled=true;
+      const owner=state.user?.id;state.sending=true;if(input)input.disabled=true;
       window.UKASocial.sendDirectMessage(friendId,text,null).then(message=>{
+        if(state.user?.id!==owner||state.route.friendId!==friendId||parseRoute().friendId!==friendId){
+          state.sending=false;if(input)input.disabled=false;return;
+        }
         if(message&&!state.messages.some(row=>row.id===message.id))state.messages.push({...message,reactions:[]});
         state.chatDraft='';state.emojiPicker=false;
         if(input){input.value='';input.style.height='auto';input.disabled=false;input.focus();}
