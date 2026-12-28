@@ -166,6 +166,11 @@ def parse_vanoce(html):
         events.append(record('brnenskevanoce', url+day+match[0], title, day, match[0], venue, 'Brno', url,
                              source='Brněnské Vánoce – TIC BRNO'))
     if not dated_cards:
+        fallbacks = soup.select('.dce-posts-container .dce-posts-fallback')
+        if ('kulturniprogramnavanocnichtrzich' in norm(text(soup))
+                and any(norm(text(node)) == 'nenalezenyzadnevysledky' for node in fallbacks)
+                and not soup.select_one('.dce-posts-container a[href*="/program/"]')):
+            return [], set()
         raise ValueError('Christmas programme layout changed or not published')
     pages = {a['href'] for a in soup.select('a[href]') if re.fullmatch(r'https://brnenskevanoce.cz/kulturni-program/page/\d+/', a['href'])}
     return events, pages
@@ -261,6 +266,14 @@ def parse_jsonld(html, source, base, default_venue, city, music_only=False):
     return events
 
 
+def friends_free_entry(html):
+    description = BeautifulSoup(html, 'html.parser').select_one('.event-description-body')
+    # Only an unqualified price line on the event itself counts.
+    pattern = (r'(?:(?:Každé pondělí od \d{1,2}:\d{2}|'
+               r'Pondělí \d{1,2}\. \d{1,2}\. \d{4} · \d{1,2}:\d{2}–\d{1,2}:\d{2}) · )?Vstup zdarma[.!]?')
+    return any(re.fullmatch(pattern, ' '.join(line.split()), re.I) for line in text(description).splitlines())
+
+
 def collect_friends(today):
     base = 'https://friendsclub.cz/program/'
     soup = BeautifulSoup(fetch(base), 'html.parser')
@@ -273,6 +286,8 @@ def collect_friends(today):
             batch = parse_jsonld(html, 'friends', url, 'Friends Club & Bar', 'Praha')
             if not batch:
                 raise ValueError('Missing dated Friends detail')
+            if len(batch)==1 and batch[0].get('price') is None and friends_free_entry(html):
+                batch[0].update(price=0, price_free_verified=True, price_url=url)
             events.extend(batch)
     return events
 
@@ -399,6 +414,28 @@ CLUBS = {
 }
 
 
+def club_price(key, soup):
+    if key == 'fleda':
+        field = next((dt for dt in soup.select('dt') if norm(text(dt)) == 'predprodej'), None)
+        value = text(field.find_next_sibling('dd')) if field else ''
+    elif key == 'melodka':
+        value = next((text(p).split(':',1)[1] for p in soup.select('p')
+                      if re.match(r'^CENA:', text(p), re.I)), '')
+    else:
+        return {}
+    # Do not interpret voluntary admission, missing prices or time limits as zero.
+    match = re.fullmatch(r'\s*([1-9]\d{0,4})\s*Kč(?:\s*/\s*([1-9]\d{0,4})\s*Kč)?\s*', value, re.I)
+    if not match:
+        return {}
+    prices = [int(x) for x in match.groups() if x]
+    result = {'price': min(prices)}
+    if len(set(prices)) > 1:
+        result.update(price_max=max(prices), price_from=True)
+    elif key=='fleda':
+        result['price_note']='předprodej'
+    return result
+
+
 def parse_club(key, url, html):
     _, _, venue, lat, lng = CLUBS[key]
     soup = BeautifulSoup(html, 'html.parser')
@@ -426,7 +463,10 @@ def parse_club(key, url, html):
         raise ValueError('Missing local club start time')
     dd, mm, yyyy, clock = match.groups()
     day = date(int(yyyy), int(mm), int(dd)).isoformat()
-    return [record(key, url, title, day, clock.zfill(5), venue, 'Brno', url, source=venue, **coordinates(lat, lng))]
+    price = club_price(key, soup)
+    if price:
+        price['price_url'] = url
+    return [record(key, url, title, day, clock.zfill(5), venue, 'Brno', url, source=venue, **coordinates(lat, lng), **price)]
 
 
 def collect_club(key, today):
@@ -601,7 +641,7 @@ def reconcile(original, snapshots, today):
                 if match.get(field) in (None, '') and item.get(field) not in (None, ''):
                     match[field] = item[field]
             if match.get('price') is None and item.get('price') is not None:
-                for field in ('price','price_max','price_from','price_free_verified'):
+                for field in ('price','price_max','price_from','price_free_verified','price_note','price_url'):
                     if field in item:
                         match[field] = item[field]
             continue
@@ -609,6 +649,22 @@ def reconcile(original, snapshots, today):
         if old:
             item['id'] = old['id']
         events.append(item)
+    # A separate pricing pass enriches events after the calendar refresh.
+    # Preserve that evidence only for the same occurrence, after all current
+    # calendar feeds have had a chance to provide a newer price.
+    by_id = {e['id']:e for e in previous}
+    for item in events:
+        old = by_id.get(item['id'])
+        if not old or not same_event(old, item):
+            continue
+        if old.get('public_price_attempts'):
+            item['public_price_attempts'] = old['public_price_attempts']
+        if (item.get('price') is None and old.get('price') is not None
+                and old.get('price_source') and old.get('price_checked_at')):
+            for field in ('price','price_max','price_from','price_free_verified','price_note',
+                          'price_source','price_checked_at','price_url'):
+                if field in old:
+                    item[field] = old[field]
     return sorted(events, key=lambda e:(e['date'],e.get('time') or '',e['title']))
 
 

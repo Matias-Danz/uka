@@ -371,8 +371,9 @@
   }
 
 
-  async function sendDirectMessage(recipientId,body='',eventId=null){
-    await requireUser();
+  async function sendDirectMessage(recipientId,body='',eventId=null,expectedOwner=null){
+    const user=await requireUser();
+    if(expectedOwner&&user.id!==expectedOwner)throw new Error('Účet se změnil. Zpráva nebyla odeslána.');
     if(typeof recipientId!=='string'||!recipientId)throw new Error('Neplatný příjemce.');
     const text=String(body||'').trim();
     const event=eventId==null?null:String(eventId||'').trim();

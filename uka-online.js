@@ -1,14 +1,16 @@
 (() => {
   'use strict';
 
-  const state={
+  const freshState=()=>({
     user:null,profile:null,friends:[],incoming:[],outgoing:[],search:[],query:'',overview:[],
     route:{section:'social',profileId:null,friendId:null},viewedProfile:null,viewedFavorites:[],
     messages:[],loading:false,chatLoading:false,sending:false,error:'',editing:false,avatarBusy:false,
     removeCandidate:null,shareEvent:null,shareMessage:'',shareSent:new Set(),themeDialog:false,
     followStats:{followers:0,following:0,is_following:false},chatTheme:'default',chatDraft:'',emojiPicker:false,reactionPicker:null,
     realtime:null,reactionRealtime:null,realtimeUserId:null,realtimeReady:false,reactionsReady:false,pollTimer:null
-  };
+  });
+  const state=freshState();
+  let accountVersion=0,loadVersion=0,chatVersion=0;
   let authSubscribed=false,backgroundStarted=false;
 
   const esc=value=>String(value??'').replace(/[&<>'"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));
@@ -330,21 +332,26 @@
   async function refreshOverview(render=true){
     if(!state.user||!window.UKASocial)return;
     try{
-      const owner=state.user.id;
+      const version=accountVersion;
       const overview=await window.UKASocial.getMessageOverview();
-      if(state.user?.id!==owner)return;
+      if(version!==accountVersion)return;
       state.overview=overview;updateGlobalBadge();
       if(render&&state.route.section==='messages'&&!state.route.friendId)renderApp();
     }catch(error){console.warn('UKA message overview failed',error);}
+  }
+
+  function inConversation(row,owner,friend){
+    return !!owner&&!!friend&&((row?.sender_id===owner&&row.recipient_id===friend)||
+      (row?.sender_id===friend&&row.recipient_id===owner));
   }
 
   async function syncConversation(){
     const friendId=state.route.section==='messages'?state.route.friendId:null;
     if(!friendId||!state.user||!friendRow(friendId))return;
     try{
-      const owner=state.user.id,lastId=state.messages.at(-1)?.id;
-      const next=await window.UKASocial.getConversation(friendId);
-      if(!chatVisible()||state.route.friendId!==friendId||state.user?.id!==owner)return;
+      const version=chatVersion,owner=state.user.id,lastId=state.messages.at(-1)?.id;
+      const next=(await window.UKASocial.getConversation(friendId)).filter(row=>inConversation(row,owner,friendId));
+      if(version!==chatVersion||!chatVisible()||state.route.friendId!==friendId||state.user?.id!==owner)return;
       // Do not overwrite an insert received while the snapshot was loading.
       if(lastId!==state.messages.at(-1)?.id)return;
       if(!sameMessages(state.messages,next)){
@@ -352,7 +359,7 @@
       }
       if(next.some(row=>row.recipient_id===owner && !row.seen_at)){
         await window.UKASocial.markConversationSeen(friendId);
-        if(state.user?.id!==owner||!chatVisible()||state.route.friendId!==friendId)return;
+        if(version!==chatVersion||state.user?.id!==owner||!chatVisible()||state.route.friendId!==friendId)return;
       }
       const overview=overviewFor(friendId);if(overview)overview.unread=0;
       updateGlobalBadge();
@@ -388,7 +395,7 @@
   async function handleRealtimeMessage(message){
     if(!message||!state.user)return;
     const friendId=message.sender_id===state.user.id?message.recipient_id:message.sender_id;
-    if(!friendId)return;
+    if(!inConversation(message,state.user.id,friendId))return;
     if(chatVisible()&&state.route.friendId===friendId){
       if(state.messages.some(row=>row.id===message.id))return;
       state.messages.push({...message,reactions:message.reactions||[]});renderChatMessagesOnly(true);
@@ -442,55 +449,84 @@
     }
   }
 
-  async function loadRouteData(){
-    const api=window.UKASocial;if(!api||!state.user)return;
-    state.route=parseRoute();
-    if(state.route.section==='social'){
-      const targetId=state.route.profileId||state.user.id;
-      state.viewedProfile=targetId===state.user.id?state.profile:await api.getProfile(targetId);
-      const [favorites,followStats]=state.viewedProfile?await Promise.all([api.getPublicFavorites(targetId),api.getFollowStats(targetId)]):[[],{followers:0,following:0,is_following:false}];
-      state.viewedFavorites=favorites;state.followStats=followStats;
-      state.messages=[];state.chatLoading=false;state.emojiPicker=false;state.reactionPicker=null;
-    }else if(state.route.friendId){
-      state.viewedProfile=null;state.viewedFavorites=[];state.chatLoading=true;state.emojiPicker=false;state.reactionPicker=null;renderApp();
-      const friendId=state.route.friendId,owner=state.user.id;
-      if(friendRow(friendId)){
-        const [messages,theme]=await Promise.all([api.getConversation(state.route.friendId),api.getChatPreference(state.route.friendId)]);
-        if(state.user?.id!==owner||state.route.friendId!==friendId||parseRoute().friendId!==friendId)return;
-        state.messages=messages;state.chatTheme=theme||'default';
-        if(chatVisible() && messages.some(row=>row.recipient_id===owner&&!row.seen_at))await api.markConversationSeen(friendId);
-        if(!chatVisible()||state.route.friendId!==friendId||state.user?.id!==owner){state.chatLoading=false;return;}
-        const overview=overviewFor(state.route.friendId);if(overview)overview.unread=0;
-      }else state.messages=[];
-      state.chatLoading=false;
-    }else{
-      state.viewedProfile=null;state.viewedFavorites=[];state.messages=[];state.chatLoading=false;
+  function switchAccount(user,force=false){
+    if(!force&&state.user?.id===user?.id){state.user=user||null;return;}
+    accountVersion++;loadVersion++;chatVersion++;
+    stopRealtime();
+    Object.assign(state,freshState(),{user:user||null,route:parseRoute()});
+    // A share dialog lives outside the route and can survive a sign-out.
+    if(document.getElementById('ukaSocialPortal'))renderPortal();
+    updateGlobalBadge();
+    renderApp();
+  }
+
+  function changeRoute(){
+    const next=parseRoute();
+    if(next.friendId!==state.route.friendId){
+      chatVersion++;
+      Object.assign(state,{messages:[],chatDraft:'',chatTheme:'default',sending:false,
+        chatLoading:!!next.friendId,emojiPicker:false,reactionPicker:null});
+      if(state.themeDialog)closeDialogs();
     }
+    state.route=next;
+  }
+
+  async function loadRouteData(version){
+    const api=window.UKASocial;
+    const {section,profileId,friendId}=state.route,owner=state.user.id;
+    if(section==='social'){
+      const targetId=profileId||owner;
+      const profile=targetId===owner?state.profile:await api.getProfile(targetId);
+      if(version!==loadVersion)return;
+      const [favorites,followStats]=profile?await Promise.all([api.getPublicFavorites(targetId),api.getFollowStats(targetId)]):[[],{followers:0,following:0,is_following:false}];
+      if(version!==loadVersion)return;
+      state.viewedProfile=profile;state.viewedFavorites=favorites;state.followStats=followStats;
+    }else if(friendId&&friendRow(friendId)){
+      state.chatLoading=true;renderApp();
+      const [messages,theme]=await Promise.all([api.getConversation(friendId),api.getChatPreference(friendId)]);
+      if(version!==loadVersion||parseRoute().friendId!==friendId)return;
+      state.messages=messages.filter(row=>inConversation(row,owner,friendId));state.chatTheme=theme||'default';
+      if(chatVisible()&&state.messages.some(row=>row.recipient_id===owner&&!row.seen_at))await api.markConversationSeen(friendId);
+      if(version!==loadVersion||!chatVisible())return;
+      const overview=overviewFor(friendId);if(overview)overview.unread=0;
+    }else state.messages=[];
   }
 
   async function load(){
-    const api=window.UKASocial;state.error='';state.route=parseRoute();
-    if(!api){state.user=null;state.loading=false;state.error='Sociální funkce se nenačetly.';renderApp();return;}
-    state.loading=true;renderApp();
+    const api=window.UKASocial;
+    if(!api){switchAccount(null);state.loading=false;state.error='Sociální funkce se nenačetly.';renderApp();return;}
+    changeRoute();
+    let version=++loadVersion;
+    state.error='';state.loading=true;renderApp();
     try{
       const nextUser=await api.currentUser();
-      if(state.user?.id&&nextUser?.id!==state.user.id){
-        stopRealtime();state.messages=[];state.chatDraft='';
-      }
-      state.user=nextUser;
-      if(!state.user){state.profile=null;state.friends=[];state.incoming=[];state.outgoing=[];state.overview=[];state.viewedProfile=null;state.viewedFavorites=[];return;}
+      if(version!==loadVersion)return;
+      switchAccount(nextUser);
+      version=loadVersion;
+      if(!nextUser)return;
       const [profile,friends,requests,overview]=await Promise.all([api.getMyProfile(),api.getFriends(),api.getFriendRequests(),api.getMessageOverview()]);
+      if(version!==loadVersion)return;
       state.profile=profile;state.friends=friends;state.incoming=requests.incoming||[];state.outgoing=requests.outgoing||[];state.overview=overview||[];
-      updateGlobalBadge();await ensureRealtime();await loadRouteData();
-    }catch(error){console.warn('UKA social load failed',error);state.error=error?.message||'Sociální část se nepodařilo načíst.';}
-    finally{state.loading=false;renderApp();startPolling();}
+      updateGlobalBadge();await ensureRealtime();
+      if(version===loadVersion)await loadRouteData(version);
+    }catch(error){
+      if(version===loadVersion)state.error=error?.message||'Sociální část se nepodařilo načíst.';
+    }finally{
+      if(version===loadVersion){state.loading=false;state.chatLoading=false;renderApp();startPolling();}
+    }
   }
 
   async function run(action,success,{reload=true}={}){
+    const version=accountVersion;
     try{
-      state.error='';const result=await action();if(success)notify(success);
+      state.error='';const result=await action();
+      if(version!==accountVersion)return null;
+      if(success)notify(success);
       if(reload)await load();else renderApp();return result;
-    }catch(error){console.warn('UKA social action failed',error);state.error=error?.message||'Akce se nepovedla.';renderApp();return null;}
+    }catch(error){
+      if(version!==accountVersion)return null;
+      state.error=error?.message||'Akce se nepovedla.';renderApp();return null;
+    }
   }
 
   function focusSection(id){
@@ -525,20 +561,24 @@
 
   function subscribeAuth(){
     if(authSubscribed||!window.ukaSupabaseClient)return;authSubscribed=true;
-    window.ukaSupabaseClient.auth.onAuthStateChange(()=>setTimeout(backgroundInit,0));
+    window.ukaSupabaseClient.auth.onAuthStateChange((_event,session)=>{
+      // Invalidate pending work immediately, before asking Supabase for more data.
+      switchAccount(session?.user,_event==='SIGNED_OUT');
+      const version=accountVersion;
+      setTimeout(()=>{if(version===accountVersion)return backgroundInit();},0);
+    });
   }
 
   async function backgroundInit(){
     const api=window.UKASocial;if(!api)return;
+    const version=accountVersion;
     try{
       const user=await api.currentUser();
-      if(user?.id!==state.user?.id){
-        stopRealtime();state.messages=[];state.chatDraft='';state.friends=[];state.overview=[];
-      }
-      state.user=user;
-      if(!user){state.overview=[];updateGlobalBadge();renderApp();return;}
-      state.overview=await api.getMessageOverview();updateGlobalBadge();await ensureRealtime();
-      if(['social','messages','online'].includes((location.hash||'').slice(1).split('/')[0]))await load();
+      if(version!==accountVersion)return;
+      switchAccount(user);
+      if(!user){updateGlobalBadge();renderApp();return;}
+      if(['social','messages','online'].includes((location.hash||'').slice(1).split('/')[0]))return await load();
+      await refreshOverview(false);await ensureRealtime();
     }catch(error){console.warn('UKA social background init failed',error);}
   }
 
@@ -546,11 +586,17 @@
 
   async function openShare(eventItem){
     const api=window.UKASocial;if(!api)return notify('Sociální funkce se nenačetly.');
+    const version=accountVersion;
     try{
-      const user=state.user||await api.currentUser();if(!user){document.getElementById('ukaAuthButton')?.click();return;}
-      state.user=user;if(!state.friends.length)state.friends=await api.getFriends();
-      state.shareEvent={...eventItem};state.shareMessage='';state.shareSent=new Set();renderPortal();
-    }catch(error){notify(error?.message||'Akci se nepodařilo připravit k odeslání.');}
+      const user=await api.currentUser();
+      if(version!==accountVersion)return;
+      switchAccount(user);
+      if(!user){document.getElementById('ukaAuthButton')?.click();return;}
+      const owner=accountVersion;
+      const friends=state.friends.length?state.friends:await api.getFriends();
+      if(owner!==accountVersion)return;
+      state.friends=friends;state.shareEvent={...eventItem};state.shareMessage='';state.shareSent=new Set();renderPortal();
+    }catch(error){if(version===accountVersion)notify('Akci se nepodařilo připravit k odeslání.');}
   }
 
   document.addEventListener('click',event=>{
@@ -582,7 +628,7 @@
     if(action==='react-message'){setReaction(button.dataset.messageId,button.dataset.emoji||'❤️');return;}
     const api=window.UKASocial;if(!api)return;
     if(action==='set-chat-theme'){
-      const theme=button.dataset.themeValue||'default';api.setChatPreference(state.route.friendId,theme).then(()=>{state.chatTheme=theme;state.themeDialog=false;renderPortal();renderApp();}).catch(error=>notify(error?.message||'Pozadí se nepodařilo uložit.'));return;
+      const version=chatVersion,theme=button.dataset.themeValue||'default';api.setChatPreference(state.route.friendId,theme).then(()=>{if(version!==chatVersion)return;state.chatTheme=theme;state.themeDialog=false;renderPortal();renderApp();}).catch(error=>notify(error?.message||'Pozadí se nepodařilo uložit.'));return;
     }
     if(action==='follow'){run(()=>api.followUser(button.dataset.userId),'Teď tohoto uživatele sleduješ.');return;}
     if(action==='unfollow'){run(()=>api.unfollowUser(button.dataset.userId),'Už tohoto uživatele nesleduješ.');return;}
@@ -596,7 +642,8 @@
     }
     if(action==='share-send'){
       const recipientId=button.dataset.userId;if(!state.shareEvent||state.shareSent.has(recipientId))return;button.disabled=true;
-      api.sendDirectMessage(recipientId,state.shareMessage,state.shareEvent.id).then(()=>{state.shareSent.add(recipientId);notify('Akce odeslána.');renderPortal();refreshOverview(false);}).catch(error=>{button.disabled=false;notify(error?.message||'Akci se nepodařilo poslat.');});
+      const share=state.shareEvent;
+      api.sendDirectMessage(recipientId,state.shareMessage,share.id,state.user.id).then(()=>{if(state.shareEvent!==share)return;state.shareSent.add(recipientId);notify('Akce odeslána.');renderPortal();refreshOverview(false);}).catch(error=>{button.disabled=false;notify(error?.message||'Akci se nepodařilo poslat.');});
     }
   });
 
@@ -628,21 +675,28 @@
     if(event.target.id==='ukaOnlineSearchForm'){
       event.preventDefault();const data=new FormData(event.target);state.query=String(data.get('q')||'').trim();
       if(state.query.length<2){state.search=[];renderApp();return;}
-      (async()=>{try{state.search=await window.UKASocial.searchUsers(state.query);state.error='';}catch(error){state.search=[];state.error=error?.message||'Hledání selhalo.';}renderApp();})();return;
+      (async()=>{const version=accountVersion,query=state.query;try{
+        const rows=await window.UKASocial.searchUsers(query);
+        if(version!==accountVersion||query!==state.query)return;
+        state.search=rows;state.error='';
+      }catch(error){if(version!==accountVersion)return;state.search=[];state.error=error?.message||'Hledání selhalo.';}renderApp();})();return;
     }
     if(event.target.id==='ukaChatForm'){
       event.preventDefault();const friendId=state.route.friendId;if(state.sending||!friendId)return;
       const input=document.getElementById('ukaChatInput'),text=String(input?.value||'').trim();if(!text)return;
-      const owner=state.user?.id;state.sending=true;if(input)input.disabled=true;
-      window.UKASocial.sendDirectMessage(friendId,text,null).then(message=>{
+      const owner=state.user?.id,version=chatVersion;
+      if(!owner||parseRoute().friendId!==friendId||!friendRow(friendId))return;
+      state.sending=true;if(input)input.disabled=true;
+      window.UKASocial.sendDirectMessage(friendId,text,null,owner).then(message=>{
+        if(version!==chatVersion)return;
         if(state.user?.id!==owner||state.route.friendId!==friendId||parseRoute().friendId!==friendId){
           state.sending=false;if(input)input.disabled=false;return;
         }
-        if(message&&!state.messages.some(row=>row.id===message.id))state.messages.push({...message,reactions:[]});
+        if(inConversation(message,owner,friendId)&&!state.messages.some(row=>row.id===message.id))state.messages.push({...message,reactions:[]});
         state.chatDraft='';state.emojiPicker=false;
         if(input){input.value='';input.style.height='auto';input.disabled=false;input.focus();}
         state.sending=false;renderChatMessagesOnly(true);refreshOverview(false);
-      }).catch(error=>{state.sending=false;if(input)input.disabled=false;notify(error?.message||'Zprávu se nepodařilo odeslat.');});
+      }).catch(error=>{if(version!==chatVersion)return;state.sending=false;if(input)input.disabled=false;notify(error?.message||'Zprávu se nepodařilo odeslat.');});
     }
   });
 

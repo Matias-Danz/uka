@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:11:28+00:00",
+  "updated_at": "2026-12-28T19:04:20+01:00",
   "events": [
     {
       "id": "discover-mestohudby-296fc98ddaaee0f9a9ab",
@@ -289,11 +289,13 @@
       "venue": "Friends Club & Bar",
       "city": "Praha",
       "category": "koncert",
-      "price": null,
+      "price": 0,
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2026-12-28-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2026-12-29T06:00:00+01:00",
+      "price_free_verified": true,
+      "price_url": "https://friendsclub.cz/program/2026-12-28-pop-paradise-vodka-edition",
       "verified_at": "2026-12-28",
       "lat": 50.0832,
       "lng": 14.4172
@@ -1697,11 +1699,13 @@
       "venue": "Friends Club & Bar",
       "city": "Praha",
       "category": "koncert",
-      "price": null,
+      "price": 0,
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-05T06:00:00+01:00",
+      "price_free_verified": true,
+      "price_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
       "verified_at": "2026-12-28",
       "lat": 50.0832,
       "lng": 14.4172
@@ -1963,11 +1967,12 @@
       "venue": "Melodka",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 300,
       "source": "Melodka",
       "ticket_url": "https://www.melodka.cz/program/akce/07-01-2027-sfregio-301-grand-prix",
       "lat": 49.19269,
       "lng": 16.56484,
+      "price_url": "https://www.melodka.cz/program/akce/07-01-2027-sfregio-301-grand-prix",
       "verified_at": "2026-12-28"
     },
     {
@@ -2078,11 +2083,12 @@
       "venue": "Melodka",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 300,
       "source": "Melodka",
       "ticket_url": "https://www.melodka.cz/program/akce/08-01-2027-kill-the-night-trigonum-mortis-phylactery",
       "lat": 49.19269,
       "lng": 16.56484,
+      "price_url": "https://www.melodka.cz/program/akce/08-01-2027-kill-the-night-trigonum-mortis-phylactery",
       "verified_at": "2026-12-28"
     },
     {
@@ -2093,11 +2099,13 @@
       "venue": "Fléda",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 299,
       "source": "Fléda",
       "ticket_url": "https://www.fleda.cz/program/dive-1-ve-fraktalu-lelee-si-beach-bum-cz-tba",
       "lat": 49.20987,
       "lng": 16.60327,
+      "price_note": "předprodej",
+      "price_url": "https://www.fleda.cz/program/dive-1-ve-fraktalu-lelee-si-beach-bum-cz-tba",
       "verified_at": "2026-12-28"
     },
     {
@@ -2167,9 +2175,9 @@
         "https://goout.net/cs/willam-valerian-and-nadnarodni-divadlo+vagus-dynasty/sznoiqy/": "2026-12-28"
       },
       "price_max": 300,
+      "price_from": true,
       "price_source": "Veřejná stránka goout.net",
       "price_checked_at": "2026-12-28",
-      "price_from": true,
       "price_url": "https://goout.net/cs/willam-valerian-and-nadnarodni-divadlo+vagus-dynasty/sznoiqy/"
     },
     {
@@ -2263,11 +2271,14 @@
       "venue": "Melodka",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 250,
       "source": "Melodka",
       "ticket_url": "https://www.melodka.cz/program/akce/09-01-2027-laments-and-whispers-insinistra-inverne",
       "lat": 49.19269,
       "lng": 16.56484,
+      "price_max": 300,
+      "price_from": true,
+      "price_url": "https://www.melodka.cz/program/akce/09-01-2027-laments-and-whispers-insinistra-inverne",
       "verified_at": "2026-12-28"
     },
     {
@@ -2304,9 +2315,9 @@
         "https://goout.net/cs/voodoo-garden+zemetras+stoner-toad/szjepqy/": "2026-12-28"
       },
       "price_max": 250,
+      "price_from": true,
       "price_source": "Veřejná stránka goout.net",
       "price_checked_at": "2026-12-28",
-      "price_from": true,
       "price_url": "https://goout.net/cs/voodoo-garden+zemetras+stoner-toad/szjepqy/"
     },
     {
@@ -2523,11 +2534,13 @@
       "venue": "Friends Club & Bar",
       "city": "Praha",
       "category": "koncert",
-      "price": null,
+      "price": 0,
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-12T06:00:00+01:00",
+      "price_free_verified": true,
+      "price_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
       "verified_at": "2026-12-28",
       "lat": 50.0832,
       "lng": 14.4172
@@ -2667,9 +2680,9 @@
         "https://goout.net/cs/fru-fru-krest-alba/szoyfqy/": "2026-12-28"
       },
       "price_max": 300,
+      "price_from": false,
       "price_source": "Veřejná stránka goout.net",
       "price_checked_at": "2026-12-28",
-      "price_from": false,
       "price_url": "https://goout.net/cs/fru-fru-krest-alba/szoyfqy/"
     },
     {
@@ -3210,11 +3223,14 @@
       "venue": "Melodka",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 300,
       "source": "Melodka",
       "ticket_url": "https://www.melodka.cz/program/akce/16-01-2027-galavecer-brnenskych-muzikantu-2027",
       "lat": 49.19269,
       "lng": 16.56484,
+      "price_max": 350,
+      "price_from": true,
+      "price_url": "https://www.melodka.cz/program/akce/16-01-2027-galavecer-brnenskych-muzikantu-2027",
       "verified_at": "2026-12-28"
     },
     {
@@ -3436,11 +3452,13 @@
       "venue": "Friends Club & Bar",
       "city": "Praha",
       "category": "koncert",
-      "price": null,
+      "price": 0,
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-19T06:00:00+01:00",
+      "price_free_verified": true,
+      "price_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
       "verified_at": "2026-12-28",
       "lat": 50.0832,
       "lng": 14.4172
@@ -3586,11 +3604,14 @@
       "venue": "Melodka",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 250,
       "source": "Melodka",
       "ticket_url": "https://www.melodka.cz/program/akce/20-01-2027-symposion-i-hlavni-host-tomas-vrtek",
       "lat": 49.19269,
       "lng": 16.56484,
+      "price_max": 300,
+      "price_from": true,
+      "price_url": "https://www.melodka.cz/program/akce/20-01-2027-symposion-i-hlavni-host-tomas-vrtek",
       "verified_at": "2026-12-28"
     },
     {
@@ -4267,11 +4288,13 @@
       "venue": "Fléda",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 450,
       "source": "Fléda",
       "ticket_url": "https://www.fleda.cz/program/insania-krest-alba-zputnik",
       "lat": 49.20987,
       "lng": 16.60327,
+      "price_note": "předprodej",
+      "price_url": "https://www.fleda.cz/program/insania-krest-alba-zputnik",
       "verified_at": "2026-12-28"
     },
     {
@@ -4465,11 +4488,13 @@
       "venue": "Friends Club & Bar",
       "city": "Praha",
       "category": "koncert",
-      "price": null,
+      "price": 0,
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-26T06:00:00+01:00",
+      "price_free_verified": true,
+      "price_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
       "verified_at": "2026-12-28",
       "lat": 50.0832,
       "lng": 14.4172
@@ -5934,11 +5959,13 @@
       "venue": "Fléda",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 890,
       "source": "Fléda",
       "ticket_url": "https://www.fleda.cz/program/2490-campaign-for-musical-destruction-2027-napalm-death-mise",
       "lat": 49.20987,
       "lng": 16.60327,
+      "price_note": "předprodej",
+      "price_url": "https://www.fleda.cz/program/2490-campaign-for-musical-destruction-2027-napalm-death-mise",
       "verified_at": "2026-12-28"
     },
     {
@@ -6041,11 +6068,13 @@
       "venue": "Fléda",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 290,
       "source": "Fléda",
       "ticket_url": "https://www.fleda.cz/program/maniak",
       "lat": 49.20987,
       "lng": 16.60327,
+      "price_note": "předprodej",
+      "price_url": "https://www.fleda.cz/program/maniak",
       "verified_at": "2026-12-28"
     },
     {
@@ -6553,11 +6582,13 @@
       "venue": "Fléda",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 490,
       "source": "Fléda",
       "ticket_url": "https://www.fleda.cz/program/2336-vltava-sto-let-s-vami",
       "lat": 49.20987,
       "lng": 16.60327,
+      "price_note": "předprodej",
+      "price_url": "https://www.fleda.cz/program/2336-vltava-sto-let-s-vami",
       "verified_at": "2026-12-28"
     },
     {
@@ -8310,11 +8341,13 @@
       "venue": "Friends Club & Bar",
       "city": "Praha",
       "category": "koncert",
-      "price": null,
+      "price": 0,
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-23T06:00:00+01:00",
+      "price_free_verified": true,
+      "price_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
       "verified_at": "2026-12-28",
       "lat": 50.0832,
       "lng": 14.4172
@@ -8481,11 +8514,13 @@
       "venue": "Fléda",
       "city": "Brno",
       "category": "koncert",
-      "price": null,
+      "price": 390,
       "source": "Fléda",
       "ticket_url": "https://www.fleda.cz/program/nezhasneme-or-beneficni-vecer-pro-ukrajinu",
       "lat": 49.20987,
       "lng": 16.60327,
+      "price_note": "předprodej",
+      "price_url": "https://www.fleda.cz/program/nezhasneme-or-beneficni-vecer-pro-ukrajinu",
       "verified_at": "2026-12-28"
     },
     {
@@ -43888,10 +43923,8 @@
     "brnenskevanoce": {
       "events": [],
       "venues": {},
-      "checked_at": "2026-12-26T22:50:24+01:00",
-      "status": "error",
-      "last_attempt": "2026-12-28T09:07:20+01:00",
-      "error": "Christmas programme layout changed or not published"
+      "checked_at": "2026-12-28T19:04:20+01:00",
+      "status": "ok"
     },
     "brnofestivaly": {
       "events": [
@@ -46503,11 +46536,13 @@
           "venue": "Fléda",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 216,
           "source": "Fléda",
           "ticket_url": "https://www.fleda.cz/program/lajfr",
           "lat": 49.20987,
           "lng": 16.60327,
+          "price_note": "předprodej",
+          "price_url": "https://www.fleda.cz/program/lajfr",
           "verified_at": "2026-12-28"
         },
         {
@@ -46518,11 +46553,13 @@
           "venue": "Fléda",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 290,
           "source": "Fléda",
           "ticket_url": "https://www.fleda.cz/program/maniak",
           "lat": 49.20987,
           "lng": 16.60327,
+          "price_note": "předprodej",
+          "price_url": "https://www.fleda.cz/program/maniak",
           "verified_at": "2026-12-28"
         },
         {
@@ -46533,11 +46570,13 @@
           "venue": "Fléda",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 490,
           "source": "Fléda",
           "ticket_url": "https://www.fleda.cz/program/2336-vltava-sto-let-s-vami",
           "lat": 49.20987,
           "lng": 16.60327,
+          "price_note": "předprodej",
+          "price_url": "https://www.fleda.cz/program/2336-vltava-sto-let-s-vami",
           "verified_at": "2026-12-28"
         },
         {
@@ -46548,11 +46587,13 @@
           "venue": "Fléda",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 299,
           "source": "Fléda",
           "ticket_url": "https://www.fleda.cz/program/dive-1-ve-fraktalu-lelee-si-beach-bum-cz-tba",
           "lat": 49.20987,
           "lng": 16.60327,
+          "price_note": "předprodej",
+          "price_url": "https://www.fleda.cz/program/dive-1-ve-fraktalu-lelee-si-beach-bum-cz-tba",
           "verified_at": "2026-12-28"
         },
         {
@@ -46563,11 +46604,13 @@
           "venue": "Fléda",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 450,
           "source": "Fléda",
           "ticket_url": "https://www.fleda.cz/program/insania-krest-alba-zputnik",
           "lat": 49.20987,
           "lng": 16.60327,
+          "price_note": "předprodej",
+          "price_url": "https://www.fleda.cz/program/insania-krest-alba-zputnik",
           "verified_at": "2026-12-28"
         },
         {
@@ -46578,11 +46621,13 @@
           "venue": "Fléda",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 890,
           "source": "Fléda",
           "ticket_url": "https://www.fleda.cz/program/2490-campaign-for-musical-destruction-2027-napalm-death-mise",
           "lat": 49.20987,
           "lng": 16.60327,
+          "price_note": "předprodej",
+          "price_url": "https://www.fleda.cz/program/2490-campaign-for-musical-destruction-2027-napalm-death-mise",
           "verified_at": "2026-12-28"
         },
         {
@@ -46608,11 +46653,13 @@
           "venue": "Fléda",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 390,
           "source": "Fléda",
           "ticket_url": "https://www.fleda.cz/program/nezhasneme-or-beneficni-vecer-pro-ukrajinu",
           "lat": 49.20987,
           "lng": 16.60327,
+          "price_note": "předprodej",
+          "price_url": "https://www.fleda.cz/program/nezhasneme-or-beneficni-vecer-pro-ukrajinu",
           "verified_at": "2026-12-28"
         }
       ],
@@ -46622,7 +46669,7 @@
           "lng": 16.60327
         }
       },
-      "checked_at": "2026-12-28T09:07:20+01:00",
+      "checked_at": "2026-12-28T19:04:20+01:00",
       "status": "ok"
     },
     "friends": {
@@ -46635,11 +46682,13 @@
           "venue": "Friends Club & Bar",
           "city": "Praha",
           "category": "koncert",
-          "price": null,
+          "price": 0,
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2026-12-28-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2026-12-29T06:00:00+01:00",
+          "price_free_verified": true,
+          "price_url": "https://friendsclub.cz/program/2026-12-28-pop-paradise-vodka-edition",
           "verified_at": "2026-12-28"
         },
         {
@@ -46740,11 +46789,13 @@
           "venue": "Friends Club & Bar",
           "city": "Praha",
           "category": "koncert",
-          "price": null,
+          "price": 0,
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-05T06:00:00+01:00",
+          "price_free_verified": true,
+          "price_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
           "verified_at": "2026-12-28"
         },
         {
@@ -46845,11 +46896,13 @@
           "venue": "Friends Club & Bar",
           "city": "Praha",
           "category": "koncert",
-          "price": null,
+          "price": 0,
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-12T06:00:00+01:00",
+          "price_free_verified": true,
+          "price_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
           "verified_at": "2026-12-28"
         },
         {
@@ -46950,11 +47003,13 @@
           "venue": "Friends Club & Bar",
           "city": "Praha",
           "category": "koncert",
-          "price": null,
+          "price": 0,
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-19T06:00:00+01:00",
+          "price_free_verified": true,
+          "price_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
           "verified_at": "2026-12-28"
         },
         {
@@ -47055,11 +47110,13 @@
           "venue": "Friends Club & Bar",
           "city": "Praha",
           "category": "koncert",
-          "price": null,
+          "price": 0,
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-26T06:00:00+01:00",
+          "price_free_verified": true,
+          "price_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
           "verified_at": "2026-12-28"
         },
         {
@@ -47325,11 +47382,13 @@
           "venue": "Friends Club & Bar",
           "city": "Praha",
           "category": "koncert",
-          "price": null,
+          "price": 0,
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-23T06:00:00+01:00",
+          "price_free_verified": true,
+          "price_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
           "verified_at": "2026-12-28"
         },
         {
@@ -47409,7 +47468,7 @@
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-28T09:07:20+01:00",
+      "checked_at": "2026-12-28T19:04:20+01:00",
       "status": "ok"
     },
     "gabby": {
@@ -48884,11 +48943,14 @@
           "venue": "Melodka",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 250,
           "source": "Melodka",
           "ticket_url": "https://www.melodka.cz/program/akce/09-01-2027-laments-and-whispers-insinistra-inverne",
           "lat": 49.19269,
           "lng": 16.56484,
+          "price_max": 300,
+          "price_from": true,
+          "price_url": "https://www.melodka.cz/program/akce/09-01-2027-laments-and-whispers-insinistra-inverne",
           "verified_at": "2026-12-28"
         },
         {
@@ -48914,11 +48976,12 @@
           "venue": "Melodka",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 300,
           "source": "Melodka",
           "ticket_url": "https://www.melodka.cz/program/akce/07-01-2027-sfregio-301-grand-prix",
           "lat": 49.19269,
           "lng": 16.56484,
+          "price_url": "https://www.melodka.cz/program/akce/07-01-2027-sfregio-301-grand-prix",
           "verified_at": "2026-12-28"
         },
         {
@@ -48959,11 +49022,12 @@
           "venue": "Melodka",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 300,
           "source": "Melodka",
           "ticket_url": "https://www.melodka.cz/program/akce/08-01-2027-kill-the-night-trigonum-mortis-phylactery",
           "lat": 49.19269,
           "lng": 16.56484,
+          "price_url": "https://www.melodka.cz/program/akce/08-01-2027-kill-the-night-trigonum-mortis-phylactery",
           "verified_at": "2026-12-28"
         },
         {
@@ -48974,11 +49038,14 @@
           "venue": "Melodka",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 250,
           "source": "Melodka",
           "ticket_url": "https://www.melodka.cz/program/akce/20-01-2027-symposion-i-hlavni-host-tomas-vrtek",
           "lat": 49.19269,
           "lng": 16.56484,
+          "price_max": 300,
+          "price_from": true,
+          "price_url": "https://www.melodka.cz/program/akce/20-01-2027-symposion-i-hlavni-host-tomas-vrtek",
           "verified_at": "2026-12-28"
         },
         {
@@ -48989,11 +49056,14 @@
           "venue": "Melodka",
           "city": "Brno",
           "category": "koncert",
-          "price": null,
+          "price": 300,
           "source": "Melodka",
           "ticket_url": "https://www.melodka.cz/program/akce/16-01-2027-galavecer-brnenskych-muzikantu-2027",
           "lat": 49.19269,
           "lng": 16.56484,
+          "price_max": 350,
+          "price_from": true,
+          "price_url": "https://www.melodka.cz/program/akce/16-01-2027-galavecer-brnenskych-muzikantu-2027",
           "verified_at": "2026-12-28"
         }
       ],
@@ -49003,7 +49073,7 @@
           "lng": 16.56484
         }
       },
-      "checked_at": "2026-12-28T09:07:20+01:00",
+      "checked_at": "2026-12-28T19:04:20+01:00",
       "status": "ok"
     },
     "mestohudby": {

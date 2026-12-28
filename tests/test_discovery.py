@@ -73,3 +73,37 @@ class DiscoveryTests(unittest.TestCase):
         results = d.reconcile([], {'a':{'events':[first,other]}},date(2026,12,2))
         self.assertEqual(len(results),1)
         self.assertEqual(results[0]['ticket_status'],'sold_out')
+
+    def test_calendar_refresh_keeps_ticket_evidence_for_same_show_only(self):
+        item = self.event()
+        old = dict(item, price=220, price_max=300, price_from=True, price_checked_at='2026-12-01',
+                   price_source='Ticket seller', price_url='https://example.org/ticket',
+                   public_price_attempts={'https://example.org/ticket':'2026-12-01'})
+        def refresh(event):
+            return d.reconcile([old], {'sample':{'events':[event]}}, date(2026,12,2))[0]
+        self.assertEqual(refresh(item),old)
+        self.assertEqual(refresh(dict(item,price=270))['price'],270)
+        later = refresh(dict(item,time='21:00'))
+        self.assertIsNone(later['price'])
+        self.assertNotIn('public_price_attempts',later)
+
+    def test_only_explicit_empty_christmas_calendar_is_accepted(self):
+        html = """<h1>Kulturní program na vánočních trzích</h1><div class="dce-posts-container">
+        <p class="dce-posts-fallback">Nenalezeno</p>
+        <p class="dce-posts-fallback">Nenalezeny žádné výsledky.</p></div>"""
+        self.assertEqual(d.parse_vanoce(html),([],set()))
+        with self.assertRaises(ValueError):
+            d.parse_vanoce('<html>Chyba</html>')
+
+    def test_explicit_venue_prices_only(self):
+        def price(key, html):
+            return d.club_price(key,d.BeautifulSoup(html,'html.parser'))
+        self.assertEqual(price('melodka','<p>CENA: 250 Kč/ 300 Kč</p>'),
+                         {'price':250,'price_max':300,'price_from':True})
+        self.assertEqual(price('melodka','<p>CENA: dobrovolné</p>'),{})
+        self.assertEqual(price('fleda','<dt>Předprodej</dt><dd>450 Kč</dd>')['price'],450)
+        self.assertEqual(price('fleda','<dt>VIP</dt><dd>900 Kč</dd>'),{})
+        desc = '<div class="event-description-body">{}</div>'
+        self.assertTrue(d.friends_free_entry(desc.format('Každé pondělí od 21:00 · Vstup zdarma')))
+        self.assertFalse(d.friends_free_entry(desc.format('Vstup zdarma do 22:00')))
+        self.assertFalse(d.friends_free_entry(desc.format('VIP · Vstup zdarma')))
