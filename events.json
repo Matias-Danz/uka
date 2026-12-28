@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:04:20+01:00",
+  "updated_at": "2026-12-28T19:52:13+01:00",
   "events": [
     {
       "id": "discover-mestohudby-296fc98ddaaee0f9a9ab",
@@ -6173,9 +6173,9 @@
       "lng": 14.40828,
       "date": "2027-02-07",
       "time": "20:00",
-      "price": null,
+      "price": 600,
       "price_max": null,
-      "price_source": "",
+      "price_source": "MeetFactory – předprodej bez poplatků",
       "ticket_url": "https://www.ticketmaster.cz/event/iceage-tickets/1679293160?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -6188,7 +6188,12 @@
       "sales_phase": "on_sale",
       "public_price_attempts": {
         "https://goout.net/cs/iceage/sziqtky/": "2026-12-26"
-      }
+      },
+      "meet_checked_at": "2026-12-28",
+      "price_from": false,
+      "price_note": "předprodej + poplatky",
+      "price_url": "https://www.meetfactory.cz/cs/program/detail/live-nation-iceage",
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "discover-friends-da1fa7e72e9471f1c526",
@@ -6759,9 +6764,9 @@
       "lng": 14.40828,
       "date": "2027-02-12",
       "time": "20:00",
-      "price": null,
+      "price": 768,
       "price_max": null,
-      "price_source": "",
+      "price_source": "MeetFactory – předprodej bez poplatků",
       "ticket_url": "https://www.ticketmaster.cz/event/almost-monday-tickets/1364774667?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -6771,7 +6776,12 @@
       "tm_price_checked_at": "2026-12-28",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "meet_checked_at": "2026-12-28",
+      "price_from": false,
+      "price_note": "předprodej + poplatky",
+      "price_url": "https://www.meetfactory.cz/cs/program/detail/live-nation-almost-monday",
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "discover-friends-4b14c5cac177618cdeec",
@@ -6928,7 +6938,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/08/o2u-1322x623-1.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-28T01:07:29Z",
       "sales_phase_source": "O2 official",
@@ -6946,9 +6956,9 @@
       "lng": 14.49352,
       "date": "2027-02-13",
       "time": "19:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1090,
+      "price_max": 2290,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/harry-potter-and-the-goblet-of-fireTM-in-concert-tickets/1355948543?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -6958,7 +6968,10 @@
       "tm_price_checked_at": "2026-12-28",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "price_url": "https://www.o2universum.cz/events/harry-potter-a-ohnivy-pohar-in-concert/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "discover-deertone-d082298185a3f0a1a8c3",
@@ -7100,7 +7113,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/08/o2u-1322x623-1.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-27T20:43:21Z",
       "sales_phase_source": "O2 official",
@@ -7118,9 +7131,9 @@
       "lng": 14.49352,
       "date": "2027-02-14",
       "time": "13:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1090,
+      "price_max": 2290,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/harry-potter-and-the-goblet-of-fireTM-in-concert-tickets/98846152?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -7130,7 +7143,10 @@
       "tm_price_checked_at": "2026-12-28",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "price_url": "https://www.o2universum.cz/events/harry-potter-a-ohnivy-pohar-in-concert/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vj_oYr8",
@@ -7555,9 +7571,9 @@
       "lng": 14.40828,
       "date": "2027-02-16",
       "time": "20:00",
-      "price": null,
+      "price": 550,
       "price_max": null,
-      "price_source": "",
+      "price_source": "MeetFactory – předprodej bez poplatků",
       "ticket_url": "https://www.ticketmaster.cz/event/look-mum-no-computer-tickets/527282533?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -7567,7 +7583,12 @@
       "tm_price_checked_at": "2026-12-28",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "meet_checked_at": "2026-12-28",
+      "price_from": false,
+      "price_note": "předprodej + poplatky",
+      "price_url": "https://www.meetfactory.cz/cs/program/detail/live-nation-look-mum-no-computer",
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "discover-friends-0f42f4afa33ab2025702",
@@ -7677,9 +7698,9 @@
       "lng": 14.40828,
       "date": "2027-02-17",
       "time": "20:00",
-      "price": null,
+      "price": 550,
       "price_max": null,
-      "price_source": "",
+      "price_source": "MeetFactory – předprodej bez poplatků",
       "ticket_url": "https://www.ticketmaster.cz/event/amble-tickets/982576413?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -7689,7 +7710,12 @@
       "tm_price_checked_at": "2026-12-28",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "meet_checked_at": "2026-12-28",
+      "price_from": false,
+      "price_note": "předprodej + poplatky",
+      "price_url": "https://www.meetfactory.cz/cs/program/detail/live-nation-amble",
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "discover-kabinet-f13834451e0a173cae2f",
@@ -8579,9 +8605,9 @@
       "lng": 14.40828,
       "date": "2027-02-24",
       "time": "20:00",
-      "price": null,
+      "price": 650,
       "price_max": null,
-      "price_source": "",
+      "price_source": "MeetFactory – předprodej bez poplatků",
       "ticket_url": "https://www.ticketmaster.cz/event/jacob-banks-tickets/1926632596?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-26",
@@ -8591,7 +8617,12 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-28"
+      "tm_price_checked_at": "2026-12-28",
+      "meet_checked_at": "2026-12-28",
+      "price_from": false,
+      "price_note": "předprodej + poplatky",
+      "price_url": "https://www.meetfactory.cz/cs/program/detail/live-nation-jacob-banks",
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "discover-friends-2475e763f1b2df270a49",
@@ -9684,10 +9715,11 @@
       "image_credit": "Ticketmaster / pořadatel",
       "tm_price_checked_at": "2026-10-16",
       "price_from": true,
-      "price_checked_at": "2026-10-17",
+      "price_checked_at": "2026-12-26",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "price_url": "https://www.o2universum.cz/events/james-blunt-airplane-mode/"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1k8_bbp8",
@@ -10572,9 +10604,9 @@
       "lng": 14.49352,
       "date": "2027-03-13",
       "time": "20:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 999,
+      "price_max": 1899,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/kali-tickets/99894593?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -10584,7 +10616,10 @@
       "tm_price_checked_at": "2026-12-28",
       "sales_phase_checked_at": "2026-12-27T17:11:59+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "price_url": "https://www.o2universum.cz/events/kali-20-let-na-scene/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16v3kqvuY",
@@ -10632,7 +10667,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/10/kali-peterpan-1322x623-compressed.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-28T01:07:29Z",
       "sales_phase_source": "O2 official",
@@ -13416,7 +13451,8 @@
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-11-25",
       "price_from": true,
-      "price_checked_at": "2026-11-26"
+      "price_checked_at": "2026-12-24",
+      "price_url": "https://www.o2arena.cz/events/chase-atlantic-dont-look-down-tour/"
     },
     {
       "id": "o2-auto-chase-atlantic-dont-look-down-tour-2027-04-20",
@@ -13655,7 +13691,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/09/annak2027-o2universum-1322x623-2termin.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-27T20:43:21Z",
       "sales_phase_source": "O2 official",
@@ -13673,9 +13709,9 @@
       "lng": 14.49352,
       "date": "2027-04-23",
       "time": "20:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 990,
+      "price_max": 4990,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/anna-k-tickets/908229667?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -13689,7 +13725,10 @@
       "public_price_attempts": {
         "https://goout.net/cs/anna-k/szxakqy/": "2026-12-25",
         "https://goout.net/cs/anna-k/szvakqy/": "2026-12-20"
-      }
+      },
+      "price_url": "https://www.o2universum.cz/events/anna-k-cesky-narodni-symfonicky-orchestr/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kjNQAu0",
@@ -13866,7 +13905,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/09/annak2027-o2universum-1322x623-2termin.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-27T16:12:15Z",
       "sales_phase_source": "O2 official",
@@ -13884,9 +13923,9 @@
       "lng": 14.49352,
       "date": "2027-04-24",
       "time": "20:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 990,
+      "price_max": 4990,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/anna-k-tickets/1527172144?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -13900,7 +13939,10 @@
       "public_price_attempts": {
         "https://goout.net/cs/anna-k/szxakqy/": "2026-12-25",
         "https://goout.net/cs/anna-k/szvakqy/": "2026-12-20"
-      }
+      },
+      "price_url": "https://www.o2universum.cz/events/anna-k-cesky-narodni-symfonicky-orchestr/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kAS1Kvf",
@@ -14348,9 +14390,9 @@
       "lng": 14.49377,
       "date": "2027-05-02",
       "time": "19:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1890,
+      "price_max": 14840,
+      "price_source": "O2 arena – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/sabaton-tickets/335964319?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -14360,7 +14402,10 @@
       "tm_price_checked_at": "2026-12-27",
       "sales_phase_checked_at": "2026-12-27T17:12:00+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "price_url": "https://www.o2arena.cz/events/sabaton-the-legendary-tour-part-2-europe-2027/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "o2-sabaton",
@@ -14382,7 +14427,7 @@
       "description": "Potvrzený koncert v oficiálním programu O2 areny. Pro aktuální cenu a dostupnost vstupenek otevři zdroj pořadatele.",
       "image_url": "https://www.o2arena.cz/wp-content/webp-express/webp-images/uploads/2026/06/o2a-sabaton27-1322x623px.jpg.webp",
       "image_credit": "O2 arena / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase_checked_at": "2026-12-27T16:12:15Z",
       "sales_phase_source": "O2 official",
@@ -14639,7 +14684,7 @@
       "description": "Akce z programu O2 arena. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2arena.cz/wp-content/uploads/2026/11/andre-rieu-o2-2027-1322x623-1.jpg",
       "image_credit": "O2 arena / pořadatel",
-      "price_checked_at": "2026-12-24",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-27T20:43:21Z",
@@ -14735,9 +14780,9 @@
       "lng": 14.49377,
       "date": "2027-05-08",
       "time": "19:30",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 2890,
+      "price_max": 5290,
+      "price_source": "O2 arena – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/andre-rieu-in-prague-2027-tickets/394134735?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -14750,7 +14795,10 @@
       "sales_phase": "on_sale",
       "public_price_attempts": {
         "https://goout.net/cs/andre-rieu-in-prague-2027/szwjkqy/": "2026-12-26"
-      }
+      },
+      "price_url": "https://www.o2arena.cz/events/andre-rieu-in-prague-2027-with-his-johann-strauss-orchestra/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vGzjfvN",
@@ -14798,7 +14846,7 @@
       "description": "Potvrzený koncert v oficiálním programu O2 areny. Pro aktuální cenu a dostupnost vstupenek otevři zdroj pořadatele.",
       "image_url": "https://www.o2arena.cz/wp-content/webp-express/webp-images/uploads/2026/05/andre-rieu-o2-2027-1322x623-1.jpg.webp",
       "image_credit": "O2 arena / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase_checked_at": "2026-12-28T01:07:29Z",
       "sales_phase_source": "O2 official",
@@ -14939,7 +14987,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/11/lac27-1322x623-tch.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-23",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-28T01:07:29Z",
       "sales_phase_source": "O2 official",
@@ -14957,9 +15005,9 @@
       "lng": 14.49352,
       "date": "2027-05-11",
       "time": "19:30",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1118,
+      "price_max": 1993,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/swan-lake-tickets/1376608618?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-11-20",
@@ -14972,7 +15020,10 @@
       "tm_price_checked_at": "2026-12-27",
       "public_price_attempts": {
         "https://goout.net/cs/labuti-jezero-balet-a-orchestr/szkespy/": "2026-12-21"
-      }
+      },
+      "price_url": "https://www.o2universum.cz/events/labuti-jezero-balet-a-orchestr/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16v4NG44N",
@@ -15100,9 +15151,9 @@
       "lng": 14.49352,
       "date": "2027-05-13",
       "time": "20:30",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 790,
+      "price_max": 1190,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/skwor-tickets/208124711?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -15112,7 +15163,10 @@
       "tm_price_checked_at": "2026-12-27",
       "sales_phase_checked_at": "2026-12-27T17:12:00+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "price_url": "https://www.o2universum.cz/events/skwor-na-hrane-tour/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kOUAe-O",
@@ -15160,7 +15214,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/08/1322x623.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-28T01:07:29Z",
       "sales_phase_source": "O2 official",
@@ -15580,9 +15634,9 @@
       "lng": 14.49377,
       "date": "2027-05-19",
       "time": "19:30",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1712,
+      "price_max": 2892,
+      "price_source": "O2 arena – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/sombr-you-are-the-reason-tour-prague-tickets/1878337017?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -15595,7 +15649,10 @@
       "sales_phase": "on_sale",
       "public_price_attempts": {
         "https://goout.net/cs/sombr/szjkimy/": "2026-12-20"
-      }
+      },
+      "price_url": "https://www.o2arena.cz/events/sombr/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "o2-sombr",
@@ -15617,7 +15674,7 @@
       "description": "Potvrzený koncert v oficiálním programu O2 areny. Pro aktuální cenu a dostupnost vstupenek otevři zdroj pořadatele.",
       "image_url": "https://www.o2arena.cz/wp-content/webp-express/webp-images/uploads/2026/09/1322x623-sombr.jpg.webp",
       "image_credit": "O2 arena / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase_checked_at": "2026-12-27T16:12:15Z",
       "sales_phase_source": "O2 official",
@@ -17525,9 +17582,9 @@
       "lng": 14.49377,
       "date": "2027-10-01",
       "time": "20:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1290,
+      "price_max": 4990,
+      "price_source": "O2 arena – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/ben-cristovao-2027-tickets/1734414699?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -17540,7 +17597,10 @@
       "sales_phase": "on_sale",
       "public_price_attempts": {
         "https://goout.net/cs/ben-cristovao/szcnhny/": "2026-12-14"
-      }
+      },
+      "price_url": "https://www.o2arena.cz/events/ben-cristovao-2027-big-bang/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16ev_j_F9",
@@ -17588,7 +17648,7 @@
       "description": "Potvrzený koncert v oficiálním programu O2 areny. Pro aktuální cenu a dostupnost vstupenek otevři zdroj pořadatele.",
       "image_url": "https://www.o2arena.cz/wp-content/webp-express/webp-images/uploads/2026/04/o2-fb-aplikace-1080x1080px.jpg.webp",
       "image_credit": "O2 arena / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase_checked_at": "2026-12-27T16:12:15Z",
       "sales_phase_source": "O2 official",
@@ -17632,9 +17692,9 @@
       "lng": 14.49377,
       "date": "2027-10-02",
       "time": "20:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1190,
+      "price_max": 4990,
+      "price_source": "O2 arena – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/ben-cristovao-2027-tickets/1917128315?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -17647,7 +17707,10 @@
       "sales_phase": "on_sale",
       "public_price_attempts": {
         "https://goout.net/cs/ben-cristovao/szcnhny/": "2026-12-14"
-      }
+      },
+      "price_url": "https://www.o2arena.cz/events/ben-cristovao-2027-big-bang-2/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "o2-ben2",
@@ -17669,7 +17732,7 @@
       "description": "Potvrzený koncert v oficiálním programu O2 areny. Pro aktuální cenu a dostupnost vstupenek otevři zdroj pořadatele.",
       "image_url": "https://www.o2arena.cz/wp-content/webp-express/webp-images/uploads/2026/10/o2-o2-fb-aplikace-1080x1080px-1.jpg.webp",
       "image_credit": "O2 arena / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase_checked_at": "2026-12-28T01:07:29Z",
       "sales_phase_source": "O2 official",
@@ -18338,7 +18401,8 @@
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-11-09",
       "price_from": true,
-      "price_checked_at": "2026-11-09"
+      "price_checked_at": "2026-12-28",
+      "price_url": "https://www.o2arena.cz/events/powerwolf-moral-madness-world-tour/"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1k-NPA74",
@@ -18592,9 +18656,9 @@
       "lng": 14.49352,
       "date": "2027-11-27",
       "time": "19:30",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 890,
+      "price_max": 1190,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/poletime--20-years-in-the-air-tickets/1349538671?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-12-11",
@@ -18612,7 +18676,10 @@
         "https://goout.net/cs/michal-horak-and-poletime-nerad-ti-to-rikam-ale-mame-tour/szbwmpy/": "2026-12-19",
         "https://goout.net/cs/poletime-20-let-ve-vzduchu/szoasqy/": "2026-12-19"
       },
-      "tm_price_checked_at": "2026-12-26"
+      "tm_price_checked_at": "2026-12-26",
+      "price_url": "https://www.o2universum.cz/events/poletime-20-let-ve-vzduchu-krest-noveho-alba/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "o2-universum-auto-poletime-20-let-ve-vzduchu-krest-noveho-alba-2027-11-27",
@@ -18634,7 +18701,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/12/poletime-o2-1322x623-1.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-25",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-28T08:08:15Z",
       "sales_phase_source": "O2 official",
@@ -19256,9 +19323,9 @@
       "lng": 14.49352,
       "date": "2027-12-16",
       "time": "20:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1090,
+      "price_max": 1590,
+      "price_source": "O2 universum – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/wohnout--vypsana-fixa--arch-friends-tickets/1434786268?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-12-20",
@@ -19274,7 +19341,10 @@
         "https://goout.net/cs/vypsana-fixa+wohnout+visaci-zamek+ine-kafe+vopecburti+doctor-p-p/szqtnoy/": "2026-12-20",
         "https://goout.net/cs/vypsana-fixa-ideal-tour-2026/szacjhy/": "2026-12-20",
         "https://goout.net/cs/vypsana-fixa-ideal-tour-2026/szbcjhy/": "2026-12-20"
-      }
+      },
+      "price_url": "https://www.o2universum.cz/events/wohnout-vypsana-fixa-uhlavni-pratele/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "o2-universum-auto-wohnout-vypsana-fixa-uhlavni-pratele-2027-12-16",
@@ -19296,7 +19366,7 @@
       "description": "Akce z programu O2 universum. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2universum.cz/wp-content/uploads/2026/12/vfw-up-2027-1322x623-1.jpg",
       "image_credit": "O2 universum / pořadatel",
-      "price_checked_at": "2026-12-27",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
       "sales_phase_checked_at": "2026-12-27T16:12:15Z",
       "sales_phase_source": "O2 official",
@@ -19312,7 +19382,7 @@
       "address": "Českomoravská 2345/17a, Praha 9",
       "date": "2027-12-18",
       "time": "19:00",
-      "price": 1490,
+      "price": 1090,
       "price_max": 3190,
       "lat": 50.10475,
       "lng": 14.49362,
@@ -19324,7 +19394,9 @@
       "image_credit": "O2 arena / pořadatel",
       "sales_phase_checked_at": "2026-12-27T20:43:21Z",
       "sales_phase_source": "O2 official",
-      "sales_phase": "on_sale"
+      "sales_phase": "on_sale",
+      "price_source": "O2 arena",
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kkbQF14",
@@ -19338,9 +19410,9 @@
       "lng": 14.49377,
       "date": "2027-12-18",
       "time": "19:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1090,
+      "price_max": 3190,
+      "price_source": "O2 arena – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/4-tenori-10-years-on-the-scene-tickets/198688295?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-16",
@@ -19353,7 +19425,10 @@
       "sales_phase": "on_sale",
       "public_price_attempts": {
         "https://goout.net/cs/novorocni-koncert/szfcony/": "2026-12-26"
-      }
+      },
+      "price_url": "https://www.o2arena.cz/events/4-tenori-10-let-na-scene/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vfO437F",
@@ -19993,9 +20068,9 @@
       "lng": 14.49377,
       "date": "2028-10-21",
       "time": "20:00",
-      "price": null,
-      "price_max": null,
-      "price_source": "",
+      "price": 1790,
+      "price_max": 3490,
+      "price_source": "O2 arena – oficiální program (stejná akce)",
       "ticket_url": "https://www.ticketmaster.cz/event/refew-tickets/364238372?language=en-us",
       "source": "Ticketmaster Discovery API",
       "verified_at": "2026-10-30",
@@ -20008,7 +20083,10 @@
       "tm_price_checked_at": "2026-12-27",
       "public_price_attempts": {
         "https://goout.net/cs/refew/szmvtoy/": "2026-12-22"
-      }
+      },
+      "price_url": "https://www.o2arena.cz/events/refew-2028/",
+      "price_from": true,
+      "price_checked_at": "2026-12-28"
     },
     {
       "id": "o2-auto-refew-2028-2028-10-21",
@@ -20030,7 +20108,7 @@
       "description": "Akce z programu O2 arena. Aktuální ceny ověřuj u pořadatele.",
       "image_url": "https://www.o2arena.cz/wp-content/uploads/2026/10/1322x623-4.jpg",
       "image_credit": "O2 arena / pořadatel",
-      "price_checked_at": "2026-12-26",
+      "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase_checked_at": "2026-12-28T08:08:15Z",
       "sales_phase_source": "O2 official",

@@ -484,6 +484,8 @@ function pageHome(){
 function showDetails(id){
   const e=getEvents().find(x=>x.id===id);if(!e)return;
   const fav=favorites.has(id),price=priceLabel(e),av=compactAvailability(e),desc=meaningfulDescription(e);
+  const priceSource=e.price!=null&&safeHttpUrl(e.price_url)&&e.price_url!==e.ticket_url
+    ? ' · <a target="_blank" rel="noopener noreferrer" href="'+esc(safeHttpUrl(e.price_url))+'">Zdroj ceny</a>':'';
   const summary=[e.source?'Zdroj: '+esc(eventSource(e)):'Vlastní záznam',e.verified_at?'Ověřeno '+fmtDate(e.verified_at):''].filter(Boolean).join(' · ');
   el('modalRoot').innerHTML=`<div class="overlay" role="presentation" data-close="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
     <div class="modal-art">${eventPoster(e,true)}<button class="modal-close" data-close="true" aria-label="Zavřít">${icon('cross')}</button></div>
@@ -495,7 +497,7 @@ function showDetails(id){
       <div class="modal-info">
         <div class="info-item">${icon('calendar')}<div><small>Kdy</small><b>${fmtDate(e.date)}${e.time?' · '+esc(e.time):''}</b></div></div>
         <div class="info-item">${icon('pin')}<div><small>Kde</small><b>${esc(e.venue)} · ${esc(e.city)}</b></div></div>
-        <div class="info-item">${icon('ticket')}<div><small>Cena</small><b>${price}${e.price_max!=null&&e.price_max>e.price?' – '+money(e.price_max):''}</b></div></div>
+        <div class="info-item">${icon('ticket')}<div><small>Cena</small><b>${price}${e.price_max!=null&&e.price_max>e.price?' – '+money(e.price_max):''}</b>${priceSource}</div></div>
       </div>
       ${desc?`<p class="modal-desc">${esc(desc)}</p>`:''}
       <div class="modal-actions">${safeHttpUrl(e.ticket_url)?`<a class="btn btn-primary" href="${esc(safeHttpUrl(e.ticket_url))}" target="_blank" rel="noopener noreferrer">${icon('ticket')} Vstupenky / info ${icon('arrow','sm')}</a>`:`<button type="button" disabled class="btn btn-outline">Odkaz není k dispozici</button>`}

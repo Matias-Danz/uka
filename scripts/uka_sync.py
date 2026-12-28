@@ -13,6 +13,10 @@ while removing dependencies on the old auxiliary files.
 from __future__ import annotations
 import argparse
 import sys
+if __package__:
+    from . import venue_prices
+else:
+    import venue_prices
 
 
 # ========================================================================
@@ -321,6 +325,7 @@ def _build_importer():
                 if event.get("price") is None or event.get("price_source") == spec["venue"]:
                     price = event_price(detail_html)
                     event["price_checked_at"] = today
+                    event["o2_price_confirmed"] = price is not None
                     if price is not None:
                         event["price"], event["price_max"] = price
                         event["price_source"] = spec["venue"]
@@ -663,7 +668,7 @@ def _build_importer():
         """Fill missing Ticketmaster prices and explain *why* a price stayed empty."""
         from collections import Counter
         candidates = [e for e in events
-                      if (str(e.get("id", "")).startswith("ticketmaster-")
+                      if (venue_prices.concert(e)
                           and e.get("date", "") >= today
                           and tm_price_check_due(e, today))]
         candidates.sort(key=lambda e: (e.get("price") is not None, e.get("date", "9999")))
@@ -693,7 +698,7 @@ def _build_importer():
                     if was_missing:
                         filled += 1
             time.sleep(0.25)
-        missing_total = sum(1 for e in events if str(e.get("id", "")).startswith("ticketmaster-") and e.get("price") is None)
+        missing_total = sum(1 for e in events if venue_prices.concert(e) and e.get("price") is None)
         print(f"TM CENY: prověřeno {checked}, nově doplněno {filled}, z veřejné stránky {page_filled}, "
               f"zbývá bez ceny {missing_total}, celkem čeká na další kontrolu {max(0,len(candidates)-checked)}")
         # Public log contains no keys, full event URLs, cookies, or private data.
@@ -908,7 +913,7 @@ def _build_importer():
             print('TM inventory: není zapnuté (vyžaduje samostatně schválený API přístup)')
             return
         eligible = [e for e in events
-                    if str(e.get('id', '')).startswith('ticketmaster-')
+                    if venue_prices.concert(e)
                     and str(e.get('date', '')) >= today
                     and (e.get('price') is None or e.get('price_source') in
                          ('Ticketmaster', 'Ticketmaster (stránka)', 'Ticketmaster Inventory Status API'))]
@@ -1048,6 +1053,7 @@ def _build_importer():
             print(f"NO CHANGES: {len(events)} upcoming events")
         return 0
     # Small pure helpers are exposed for offline regression testing.
+    main.event_price = event_price
     main.tm_page_price = tm_page_price
     main.tm_sale_phase = tm_sale_phase
     main.tm_price = tm_price
@@ -1069,7 +1075,6 @@ def _build_tickets():
     """
 
     import json
-    from difflib import SequenceMatcher
     import math
     import os
     import re
@@ -1335,7 +1340,7 @@ def _build_tickets():
         if not api_key:
             print('TM Discovery: chybí API klíč, fáze prodeje se nedá ověřit')
             return 0
-        eligible = [e for e in events if str(e.get('id', '')).startswith('ticketmaster-')
+        eligible = [e for e in events if venue_prices.concert(e)
                     and stale(e.get('sales_phase_checked_at'), 18, now)]
         eligible.sort(key=lambda e: (e.get('sales_phase_checked_at') or '', e.get('date', '9999')))
         checked_count=phases=prices=0
@@ -1423,11 +1428,11 @@ def _build_tickets():
         if not key:
             print('TM Inventory: schválený API klíč CHYBÍ; ceny zbývajících kategorií a dostupnost nelze ověřit.')
             return 0
-        valid = [e for e in events if str(e.get('id', '')).startswith('ticketmaster-')
+        valid = [e for e in events if venue_prices.concert(e)
                  and (e.get('ticket_status_source') not in AUTO_SOURCES or
                       stale(e.get('ticket_status_verified_at'), 10, now))]
         # Iterate stale statuses first, then oldest checks; keep 350 events within 24h at 30/h.
-        valid.sort(key=lambda e: (e.get('ticket_status_verified_at') or '', e.get('date', '9999')))
+        valid.sort(key=lambda e: (e.get('inventory_checked_at') or '', e.get('date', '9999')))
         checked_count=updated=prices=0
         started = time.monotonic()
         for event in valid[:INVENTORY_LIMIT]:
@@ -1475,56 +1480,6 @@ def _build_tickets():
 
 
 
-    def normalize_name(value):
-        import unicodedata
-        x = unicodedata.normalize('NFKD', str(value or '').casefold())
-        return re.sub(r'[^a-z0-9]+', '', ''.join(c for c in x if not unicodedata.combining(c)))
-
-
-    def matching_o2_show(a, b):
-        # Must match the SAME date + venue; skip ticket extras (Fast Track, parking ...).
-        if a.get('date') != b.get('date') or a.get('date') is None:
-            return False
-        if normalize_name(a.get('venue')) != normalize_name(b.get('venue')):
-            return False
-        if not valid_o2_url(b.get('ticket_url', '')):
-            return False
-        if re.search(r'fast\s*track|early\s*entry|upgrade|parking|meet\s*&\s*greet|vip',
-                     str(a.get('title', '')), flags=re.I):
-            return False
-        na, nb = normalize_name(a.get('title')), normalize_name(b.get('title'))
-        if not na or not nb:
-            return False
-        if na == nb:
-            return True
-        short, long = sorted((na, nb), key=len)
-        if len(short) >= 8 and short in long and len(short) / len(long) >= 0.23:
-            return True
-        return min(len(na), len(nb)) >= 10 and SequenceMatcher(None,na,nb).ratio() > .87
-
-
-    def crossfill_official_prices(events, checked):
-        """Free fallback: official O2 ticket prices for matching Ticketmaster records.
-
-        It never assumes similar concerts at different venues/dates are the same.
-        """
-        official=[e for e in events if valid_o2_url(e.get('ticket_url', ''))
-                  and isinstance(e.get('price'), (int,float)) and e['price'] >= 0]
-        changes=0
-        for event in events:
-            if not str(event.get('id','')).startswith('ticketmaster-') or event.get('price') is not None:
-                continue
-            matches=[x for x in official if matching_o2_show(event,x)]
-            if len(matches)!=1:
-                continue  # avoid ambiguity and cross-venue duplicates
-            other=matches[0]
-            event.update({'price':other['price'], 'price_max':other.get('price_max'),
-                          'price_source':str(other.get('source') or 'O2 official')+' (stejná akce)',
-                          'price_from':True,'price_checked_at':checked[:10]})
-            changes+=1
-        print(f'CENY O2 → Ticketmaster: {changes} bezpecne sparovanych cen')
-        return changes
-
     def sync(events, now=None, tm_key='', inv_key=''):
         now = now or NOW()
         checked = timestamp(now)
@@ -1533,7 +1488,8 @@ def _build_tickets():
             print(f'Dostupnost: {cleared} zastaralých stavů změněno na neověřeno')
         enrich_tm_details(events, tm_key, checked, now)
         enrich_o2(events, checked, now)
-        crossfill_official_prices(events, checked)
+        venue_prices.crossfill_o2(events, checked)
+        venue_prices.refresh_meet(events, checked, SESSION, UA)
         enrich_inventory(events, inv_key, checked, now)
         return events
 
@@ -2745,10 +2701,12 @@ def _check_local_project():
         print(f'UKA CHYBA: chybí knihovna {exc.name}; zkontroluj requirements.txt.', file=sys.stderr)
         return 1
     unknown = sum(event.get('price') is None for event in items)
-    tm_unknown = sum(str(event.get('id', '')).startswith('ticketmaster-')
+    tm_unknown = sum(venue_prices.concert(event)
                      and event.get('price') is None for event in items)
+    extras = sum(str(e.get('id','')).startswith('ticketmaster-') and venue_prices.addon(e)
+                 and e.get('price') is None for e in items)
     print('UKA KONTROLA: JSON v pořádku; requests a beautifulsoup4 nainstalované.')
-    print(f'UKA KONTROLA: akcí {len(items)}, cen neuvedeno {unknown}, z toho Ticketmaster {tm_unknown}.')
+    print(f'UKA KONTROLA: akcí {len(items)}, cen neuvedeno {unknown}, z toho Ticketmaster {tm_unknown} akcí a {extras} doplňků.')
     print('UKA KONTROLA: neprovádí síťové požadavky ani nemění soubory.')
     return 0
 
