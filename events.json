@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-30T00:41:44+00:00",
+  "updated_at": "2026-12-30T07:58:27+00:00",
   "events": [
-    {
-      "id": "discover-friends-366368375aef5085ee6c",
-      "title": "Last karaoke of 26’ w/Terka & Kub!tch",
-      "date": "2026-12-29",
-      "time": "21:00",
-      "venue": "Friends Club & Bar",
-      "city": "Praha",
-      "category": "klub",
-      "price": null,
-      "source": "friends",
-      "ticket_url": "https://friendsclub.cz/program/2026-12-29-last-karaoke-of-26-w-terka-kub-tch",
-      "address": "Bartolomějská 11 110 00 Praha 1",
-      "end_at": "2026-12-30T06:00:00+01:00",
-      "verified_at": "2026-12-29",
-      "lat": 50.0832,
-      "lng": 14.4172
-    },
     {
       "id": "discover-trhypraha-092e7b86ed5ae133fc50",
       "title": "Pěvecké vystoupení Ivety Jónové",
@@ -111,7 +94,7 @@
       "ticket_url": "https://friendsclub.cz/program/2026-12-30-connection-party-by-joanne",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2026-12-31T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -332,7 +315,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/mars-3112-jhvduw.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:32+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:57+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -391,7 +374,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/ice-mexftl.jpeg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:47+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:30+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -444,7 +427,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/nye-2026-udalost-bivtep.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:35+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:57:02+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -476,7 +459,7 @@
       "ticket_url": "https://friendsclub.cz/program/2026-12-31-nye-party-in-friends-club",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-01T07:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -503,7 +486,7 @@
       "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
       "sales_phase": "closed",
-      "sales_phase_checked_at": "2026-12-29T10:59:55Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official"
     },
     {
@@ -622,7 +605,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/nye-202616-x-9-1-gemfmo.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:36+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:57:03+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -720,6 +703,24 @@
       "public_price_attempts": {
         "https://goout.net/cs/ivan-hlas-trio-silvestr-v-besede/szldboy/": "2026-12-28"
       }
+    },
+    {
+      "id": "discover-deertone-abe80d9c702192452007",
+      "title": "Silvestr 2026 | NEW YEAR'S PARTY",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "venue": "Typos music club",
+      "city": "Brno",
+      "category": "klub",
+      "price": 200.0,
+      "source": "DEERTONE – Brno",
+      "ticket_url": "https://deertone.cz/akce/silvestr-2026-new-years-party-brno",
+      "address": "Běhounská 22",
+      "price_max": 200.0,
+      "price_from": false,
+      "verified_at": "2026-12-30",
+      "lat": 49.1971964,
+      "lng": 16.6091164
     },
     {
       "id": "discover-trhypraha-fed96abc511c991ab03c",
@@ -869,7 +870,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-01-homosexual-activities-new-year-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-02T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -903,7 +904,7 @@
       "address": "Masarykova 32, Brno",
       "lat": 49.1918,
       "lng": 16.6107,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-trhypraha-788e7b4d51dd2356ae2c",
@@ -969,7 +970,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-02-oldies-party",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-03T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1041,24 +1042,6 @@
       "verified_at": "2026-12-30"
     },
     {
-      "id": "discover-deertone-6ec847aa4f9b76912ab1",
-      "title": "Nový rok se Sinatrou",
-      "date": "2027-01-03",
-      "time": "17:00",
-      "venue": "Besední dům",
-      "city": "Brno",
-      "category": "koncert",
-      "price": 590.0,
-      "source": "DEERTONE – Brno",
-      "ticket_url": "https://deertone.cz/akce/novy-rok-se-sinatrou-brno",
-      "address": "Husova 534",
-      "price_max": 590.0,
-      "price_from": false,
-      "verified_at": "2026-12-30",
-      "lat": 49.1960746,
-      "lng": 16.603976399999965
-    },
-    {
       "id": "discover-mestohudby-32508f67af3d40c4aac4",
       "title": "Louskáček",
       "date": "2027-01-03",
@@ -1106,7 +1089,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-03-dua-lipa-new-year-s-sunday-party",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-04T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1186,10 +1169,10 @@
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
-      "end_at": "2027-01-05T06:00:00+01:00",
+      "end_at": "2027-01-05T05:00:00+01:00",
       "price_free_verified": true,
       "price_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1286,7 +1269,7 @@
       "ticket_url": "https://www.artbar.club/events/b-movies-night-19",
       "address": "Štefánikova 836/1, 602 00 Brno-střed-Veveří, Česko",
       "end_at": "2027-01-05T23:50:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 49.2078207,
       "lng": 16.6037757
     },
@@ -1319,7 +1302,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-05-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-06T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1353,7 +1336,7 @@
       "address": "Masarykova 32, Brno",
       "lat": 49.1918,
       "lng": 16.6107,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-mestohudby-dc5cb4dcddab40d31e08",
@@ -1422,7 +1405,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-06-connection-party-by-kimberly",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-07T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1456,7 +1439,7 @@
       "lat": 49.19269,
       "lng": 16.56484,
       "price_url": "https://www.melodka.cz/program/akce/07-01-2027-sfregio-301-grand-prix",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-6bccfa696177be3e0831",
@@ -1471,7 +1454,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-07-drag-travesti-show-by-lucy-miss-cute-t",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-08T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1505,7 +1488,7 @@
       "address": "Masarykova 32, Brno",
       "lat": 49.1918,
       "lng": 16.6107,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-mestohudby-cc79af772167d19c39be",
@@ -1572,7 +1555,7 @@
       "lat": 49.19269,
       "lng": 16.56484,
       "price_url": "https://www.melodka.cz/program/akce/08-01-2027-kill-the-night-trigonum-mortis-phylactery",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-fleda-9f8f0419fc230f1ad7da",
@@ -1589,7 +1572,7 @@
       "lng": 16.60327,
       "price_note": "předprodej",
       "price_url": "https://www.fleda.cz/program/dive-1-ve-fraktalu-lelee-si-beach-bum-cz-tba",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-03e2fefeb1e24547db29",
@@ -1653,7 +1636,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-08-vagus-dynasty-william-valerian-nadnarodni-divadlo",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/willam-valerian-and-nadnarodni-divadlo+vagus-dynasty/sznoiqy/": "2026-12-28"
       },
@@ -1676,7 +1659,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-08-let-s-feel-bonita",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-09T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1710,7 +1693,7 @@
       "address": "Masarykova 32, Brno",
       "lat": 49.1918,
       "lng": 16.6107,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-mestohudby-4257717a4a365c08eb7e",
@@ -1762,7 +1745,7 @@
       "price_max": 300,
       "price_from": true,
       "price_url": "https://www.melodka.cz/program/akce/09-01-2027-laments-and-whispers-insinistra-inverne",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-7bae853adcdee0470578",
@@ -1793,7 +1776,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-09-voodoo-garden-zemetras-stoner-toad",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/voodoo-garden+zemetras+stoner-toad/szjepqy/": "2026-12-28"
       },
@@ -1843,7 +1826,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-09-oldies-party-dj-dominique-mc-kub-tch",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-10T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1887,7 +1870,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/img-6883-tzqoof.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:34+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:57:01+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -1922,7 +1905,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-10-sunday-chill",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-11T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -1955,7 +1938,7 @@
       "ticket_url": "https://www.melodka.cz/program/akce/11-01-2027-free-night-nisa-carne-disonant-dandy-s-com",
       "lat": 49.19269,
       "lng": 16.56484,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vPdk9-Z",
@@ -2024,10 +2007,10 @@
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
       "address": "Bartolomějská 11 110 00 Praha 1",
-      "end_at": "2027-01-12T06:00:00+01:00",
+      "end_at": "2027-01-12T05:00:00+01:00",
       "price_free_verified": true,
       "price_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -2080,7 +2063,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-2d0b3273cdc5a5b78e6a",
@@ -2095,7 +2078,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-12-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-13T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -2129,7 +2112,7 @@
       "address": "Masarykova 32, Brno",
       "lat": 49.1918,
       "lng": 16.6107,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-mestohudby-286a2580a738a16cbc95",
@@ -2160,7 +2143,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-13-fru-fru-krest",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "end_at": "2027-01-13T22:00:00+01:00",
       "public_price_attempts": {
         "https://goout.net/cs/fru-fru-krest-alba/szoyfqy/": "2026-12-28"
@@ -2184,7 +2167,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-13-connection-party-by-lavri-gina",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-14T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -2249,7 +2232,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-14-dirty-chicken-mama-krest",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-ea3cd95d5f2a26d7bbf1",
@@ -2264,7 +2247,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-14-drag-travesti-show-by-lavri-gina-nad-zda-diason",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-15T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -2298,7 +2281,7 @@
       "address": "Masarykova 32, Brno",
       "lat": 49.1918,
       "lng": 16.6107,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-3e7d56187add4a5a8bea",
@@ -2379,7 +2362,7 @@
       "ticket_url": "https://www.melodka.cz/program/akce/15-01-2027-nesvilsky-kruzek-vzpominka-na-boba",
       "lat": 49.19269,
       "lng": 16.56484,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-ponava-fd0e87bc4d6a1fc5b975",
@@ -2431,7 +2414,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-15-esazlesa-hoste",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/esazlesa+snackthief/szjemqy/": "2026-12-28"
       },
@@ -2454,7 +2437,7 @@
       "ticket_url": "https://www.artbar.club/events/tekno-fusion-4",
       "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
       "end_at": "2027-01-16T04:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 49.2078207,
       "lng": 16.6037757
     },
@@ -2471,7 +2454,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-15-hot-navigaytion",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-16T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -2550,7 +2533,7 @@
       "address": "Masarykova 32, Brno",
       "lat": 49.1918,
       "lng": 16.6107,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-mestohudby-c656716b13f91bb097c9",
@@ -2726,7 +2709,7 @@
       "price_max": 350,
       "price_from": true,
       "price_url": "https://www.melodka.cz/program/akce/16-01-2027-galavecer-brnenskych-muzikantu-2027",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "eventlook-black-out-hpeventz-figfhj",
@@ -2768,7 +2751,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-16-chorchestr-30funkyyears-after-dj-matsuwa",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/chorchestr+dj-matsuwa+ministerstvo-obrany/szllnpy/": "2026-12-28"
       },
@@ -2791,7 +2774,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-16-lady-gaga-megastar-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-17T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -2892,7 +2875,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-17-sunday-chill-s-kub-tchem",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-18T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -2945,7 +2928,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-957a378bde8ffa2d7d6a",
@@ -2959,10 +2942,10 @@
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
-      "end_at": "2027-01-19T06:00:00+01:00",
+      "end_at": "2027-01-19T05:00:00+01:00",
       "price_free_verified": true,
       "price_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -3050,7 +3033,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-ponava-ddf9c10414c0f443a42b",
@@ -3082,7 +3065,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-19-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-20T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -3118,7 +3101,7 @@
       "price_max": 300,
       "price_from": true,
       "price_url": "https://www.melodka.cz/program/akce/20-01-2027-symposion-i-hlavni-host-tomas-vrtek",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-mestohudby-854e17c361427870067a",
@@ -3191,7 +3174,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-20-connection-party-by-dominique-cd",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-21T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -3341,7 +3324,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-d1b8e5d04ed861999829",
@@ -3356,7 +3339,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-21-travesti-drag-show-crazy-goddess-vlasta-cassiopeia",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-22T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -3566,7 +3549,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-22-rabies-krest-krang-cf98-pl",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/rabies-whatever-ok-album-release-party+krang+cf98-pl/szxhvqy/": "2026-12-29"
       },
@@ -3641,7 +3624,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-22-masquerade-party",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-23T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -3848,7 +3831,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-23-futile-mourning-krest-mura",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "end_at": "2027-01-23T22:00:00+01:00",
       "public_price_attempts": {
         "https://goout.net/cs/futile-mourning-krest-alba+mura+rmut/szueuoy/": "2026-12-29"
@@ -3874,7 +3857,7 @@
       "lng": 16.60327,
       "price_note": "předprodej",
       "price_url": "https://www.fleda.cz/program/insania-krest-alba-zputnik",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-587fe87cbfb602f5231e",
@@ -3889,7 +3872,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-23-oldies-party",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-24T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -4009,7 +3992,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-24-sunday-chill",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-25T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -4083,10 +4066,10 @@
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
-      "end_at": "2027-01-26T06:00:00+01:00",
+      "end_at": "2027-01-26T05:00:00+01:00",
       "price_free_verified": true,
       "price_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -4155,7 +4138,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-26-mina-hess-daydreaming-vernisaz",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-mestohudby-e27d0330663675d512b2",
@@ -4186,7 +4169,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-26-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-27T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -4235,7 +4218,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-27-connection-party-by-miss-cute-t",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-28T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -4337,7 +4320,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-28-propadleek",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "end_at": "2027-01-28T22:00:00+01:00"
     },
     {
@@ -4364,7 +4347,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/lriukonec-pololeti-28-01-eventlook-16-x-9-p-2-batoh-na-parketuv-01-zaampu.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:51+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:38+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -4391,7 +4374,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/lriukonec-semestru-28-01-eventlook-16-x-9-u-2-poslucharnav-01-rmjgtl.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:51+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:38+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -4407,7 +4390,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-28-travesti-drag-show-crazy-goddess-vlasta-joanne",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-29T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -4680,7 +4663,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-29-rnz-fobia-kid",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/rnz+fobia-kid/szheoqy/": "2026-12-29"
       },
@@ -4723,7 +4706,7 @@
       "price_from": false,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-gabby-04ab514627bb2928e471",
@@ -4982,7 +4965,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-30-edge-of-illusion-they-rise-pyromann-tight-trail",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/edge-of-illusion+as-they-rise+pyromann+tight-trail/szclhqy/": "2026-12-29"
       },
@@ -5021,7 +5004,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-30-the-ultimate-popstar-mix-2000s",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-01-31T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -5080,7 +5063,7 @@
       "ticket_url": "https://www.artbar.club/events/bianca-cristovao-stand-up",
       "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
       "end_at": "2027-01-31T23:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 49.2078207,
       "lng": 16.6037757
     },
@@ -5167,7 +5150,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-01-31-sunday-chill",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-01T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -5211,7 +5194,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/mala-carodejnice-zrkgut.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:56+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:50+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -5227,7 +5210,7 @@
       "ticket_url": "https://www.artbar.club/events/bianca-cristovao-stand-up-1",
       "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
       "end_at": "2027-02-01T23:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 49.2078207,
       "lng": 16.6037757
     },
@@ -5287,7 +5270,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-02-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-03T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -5379,7 +5362,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/nebezpecna-komedia-egewib.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:31+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:56+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -5413,7 +5396,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-04-kubelici-vylet",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/kubelici+vylet/szkuspy/": "2026-12-29"
       },
@@ -5603,7 +5586,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/b-822-aa-2-e-ea-8-e-47-f-7-a-42-a-69812151-afc-4-hgquzc.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:28+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:52+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -5653,7 +5636,7 @@
       "lng": 16.60327,
       "price_note": "předprodej",
       "price_url": "https://www.fleda.cz/program/2490-campaign-for-musical-destruction-2027-napalm-death-mise",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-gabby-b91c543f5e54726b54c7",
@@ -5695,7 +5678,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/kubula-a-kuba-kubikula-mtegkw.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:52+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:39+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -5762,7 +5745,7 @@
       "lng": 16.60327,
       "price_note": "předprodej",
       "price_url": "https://www.fleda.cz/program/maniak",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-de0a2d622e412adc51ac",
@@ -5795,7 +5778,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-06-stamgasti-krest-desky",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-996859191be1c1dba915",
@@ -5810,7 +5793,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-06-oldies-party",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-07T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -5895,7 +5878,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-07-sunday-chill",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-08T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -6072,7 +6055,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-09-kvietah-a-vcely",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/kvietah-a-vcely/szeixmy/": "2026-12-29"
       },
@@ -6095,7 +6078,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-09-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-10T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -6213,7 +6196,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-10-top-dream-company",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/top-dream-company-opet-v-brne/szdkfqy/": "2026-12-29"
       },
@@ -6297,7 +6280,7 @@
       "lng": 16.60327,
       "price_note": "předprodej",
       "price_url": "https://www.fleda.cz/program/2336-vltava-sto-let-s-vami",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-141819a03d3c32bb23a5",
@@ -6312,7 +6295,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-11-drag-travesti-show-by-nad-zda-diason-miss-cute-t",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-12T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -6372,7 +6355,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/4-bb-55620-04-a-3-40-cc-8-d-7-e-65-b-2-bd-919-e-20-tlsmye.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:30+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:54+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -6422,7 +6405,7 @@
       "ticket_url": "https://www.fleda.cz/program/helenine-oci",
       "lat": 49.20987,
       "lng": 16.60327,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/helenine-oci/szmkjny/": "2026-12-29"
       }
@@ -6456,7 +6439,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-12-vec-kriss-krimm-zverina",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/tour-jubilantom-2027-vec+kriss-krimm-and-zverina/szavopy/": "2026-12-29",
         "https://goout.net/cs/tour-jubilantom-2027-vec+kriss-krimm-and-zverina/szyuopy/": "2026-12-29"
@@ -6511,7 +6494,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-12-match-me-if-you-can",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-13T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -6601,7 +6584,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-13-pushteek-fest",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16evexZbk",
@@ -6655,7 +6638,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-29T10:59:55Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -7022,7 +7005,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-85f16f5f6f4b390c005b",
@@ -7037,7 +7020,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-14-sunday-chill-s-kub-tchem-forever-alone-party",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-15T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -7203,7 +7186,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/kniha-dzungli-maugliho-posledni-boj-dskqdk.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:50+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:37+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -7318,7 +7301,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-16-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-17T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -7380,7 +7363,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/jak-zil-jules-verne-taupmm.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:49+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:34+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -7445,7 +7428,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-17-iggy-mayerov-teige",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/iggy-mayerov+teige/szdxnoy/": "2026-12-29"
       },
@@ -7497,7 +7480,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-17-connection-party-by-dominique-cd",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-18T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -7541,7 +7524,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/pasted-2026-10-29-at-95116-am-wihqdp.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:27+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:51+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -7599,7 +7582,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-18-prago-union-live-band",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/prago-union-and-live-band/szbwvny/": "2026-12-29"
       },
@@ -7626,7 +7609,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-friends-b98ef108077ca180aa90",
@@ -7641,7 +7624,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-18-drag-travesti-show-by-vlasta-wild-cassiopeia",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-19T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -7692,7 +7675,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-19-the-creaks-show",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/the-creaks-show-vol-2/szfyhny/": "2026-12-29"
       },
@@ -7806,7 +7789,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-19-hot-navigaytion",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-20T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -7866,7 +7849,7 @@
       "ticket_url": "https://www.artbar.club/events/npank-tour-brno-artbar",
       "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
       "end_at": "2027-02-20T23:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 49.2078207,
       "lng": 16.6037757,
       "price_max": 200.0,
@@ -7905,7 +7888,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "eventlook-smack-one-fleda-brno-2002-ndiofo",
@@ -8014,7 +7997,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-21-sunday-tech-house-ride",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-22T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -8110,10 +8093,10 @@
       "source": "friends",
       "ticket_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
       "address": "Bartolomějská 11 110 00 Praha 1",
-      "end_at": "2027-02-23T06:00:00+01:00",
+      "end_at": "2027-02-23T05:00:00+01:00",
       "price_free_verified": true,
       "price_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -8198,7 +8181,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-23-karaoke-night",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-24T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -8286,7 +8269,7 @@
       "lng": 16.60327,
       "price_note": "předprodej",
       "price_url": "https://www.fleda.cz/program/nezhasneme-or-beneficni-vecer-pro-ukrajinu",
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "o2-electric",
@@ -8376,7 +8359,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-24-connection-party-by-kimberly",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-25T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -8409,7 +8392,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-25-drag-travesti-show-by-vlasta-wild-joanne",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-26T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -8468,7 +8451,7 @@
       "ticket_url": "https://www.melodka.cz/program/akce/26-02-2027-melodka-slavi-narozeniny",
       "lat": 49.19269,
       "lng": 16.56484,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/zimerstav-slavi-narozeniny/szjfuoy/": "2026-12-29"
       }
@@ -8751,7 +8734,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-27-yonaka-uk",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/yonaka/sztlmpy/": "2026-12-29"
       },
@@ -8778,7 +8761,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-1b116acb529f2abbccd1",
@@ -8867,7 +8850,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-02-27-topstar-night-pussycat-dolls",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-02-28T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -9048,7 +9031,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-02-buzzkull",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/buzz-kull+future-faces/szileqy/": "2026-12-29"
       },
@@ -9155,7 +9138,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-03-noha",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/noha/szfuspy/": "2026-12-29"
       },
@@ -9257,7 +9240,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-04-colour-haze-d-smokemaster-d",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/colour-haze+smokemaster/szxfroy/": "2026-12-29"
       },
@@ -9284,7 +9267,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-61e12d1c148ce6738c0d",
@@ -9575,7 +9558,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-26",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-29T10:59:55Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -9621,7 +9604,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/bccc-7-c-6-a-71-ba-4-fc-4-8-ba-0-f-0-a-791-b-1-f-083-fbfmth.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:30+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:55+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -9885,7 +9868,7 @@
       "ticket_url": "https://www.artbar.club/events/pondelnici-acoustic-street-comedy",
       "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
       "end_at": "2027-03-10T22:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 49.2078207,
       "lng": 16.6037757
     },
@@ -9902,7 +9885,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-10-mutanti-hledaj-vychodisko",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/monkey-business+mutanti-hledaj-vychodisko-and-berenika-kohoutova/szvusqy/": "2026-12-29",
         "https://goout.net/cs/monkey-business+mutanti-hledaj-vychodisko/szvusqy/": "2026-12-29",
@@ -9943,7 +9926,7 @@
       "ticket_url": "https://www.artbar.club/events/kocouri-pani-figgove-live",
       "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
       "end_at": "2027-03-11T21:30:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 49.2078207,
       "lng": 16.6037757
     },
@@ -10078,7 +10061,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-12-gothic-festival-brno-27",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "eventlook-maniak-live-liberec-vopxbc",
@@ -10104,7 +10087,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/chat-gpt-image-oct-20-2026-014715-am-xoivsw.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:29+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:53+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -10279,7 +10262,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-13-gothic-festival-brno-27",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-4f0c5f80fb06cb47e050",
@@ -10485,7 +10468,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-29T10:59:55Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -10554,7 +10537,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-14-gothic-festival-brno-27",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1kv-ayr7",
@@ -10657,7 +10640,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-15-zea",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vbPGFuV",
@@ -10756,7 +10739,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-17-marie-april",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/marie-april/szvwmpy/": "2026-12-29"
       },
@@ -10797,7 +10780,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-18-bigyuki-jpn",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/bigyuki/sztxnoy/": "2026-12-29"
       },
@@ -10952,7 +10935,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-19-fish-narc-usa-toner-usa",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/fish-narc+support-toner/szgsooy/": "2026-12-29",
         "https://goout.net/cs/fish-narc+toner/szbxaoy/": "2026-12-29"
@@ -10987,7 +10970,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/checkpoint-banner-ngfgfo.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:55+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:47+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -11214,7 +11197,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-21-zu",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1koNxpQp",
@@ -11309,7 +11292,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0ZaAJ5",
@@ -11472,7 +11455,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-25-tempers-usa",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/tempers/szweoqy/": "2026-12-29"
       },
@@ -11559,7 +11542,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/brno-fleda-mrlwpz.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:53+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:43+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -11627,7 +11610,7 @@
       "ticket_url": "https://friendsclub.cz/program/2027-03-26-gaga-takeover",
       "address": "Bartolomějská 11 110 00 Praha 1",
       "end_at": "2027-03-27T06:00:00+01:00",
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "lat": 50.0832,
       "lng": 14.4172
     },
@@ -11682,7 +11665,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/image-bhrouf.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:49+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:34+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -11832,7 +11815,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-31-juicebox-usa",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/juicebox/szjleqy/": "2026-12-29"
       },
@@ -12036,7 +12019,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/liberec-lipa-eventlook-hwaeyy.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:54+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:45+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -12074,7 +12057,7 @@
       "price_from": true,
       "lat": 49.20842,
       "lng": 16.60425,
-      "verified_at": "2026-12-29"
+      "verified_at": "2026-12-30"
     },
     {
       "id": "discover-deertone-ea29d0f64376c6b58ba0",
@@ -12116,7 +12099,7 @@
       "image_url": "https://s1.ticketm.net/dam/a/c2e/79f959d4-d6aa-40be-93c5-52ef3a5d4c2e_TABLET_LANDSCAPE_16_9.jpg",
       "image_credit": "Ticketmaster / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T11:59:49+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:55:54+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-29"
     },
@@ -12229,7 +12212,7 @@
       "image_credit": "Ticketmaster / pořadatel",
       "price_checked_at": "2026-12-26",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-29T10:59:55Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -12272,7 +12255,7 @@
       "ticket_url": "https://www.kabinetmuz.cz/program/2027-04-04-jozef-van-wissem",
       "lat": 49.19598,
       "lng": 16.6124,
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/jozef-van-wissem/szngiqy/": "2026-12-29"
       },
@@ -12487,7 +12470,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/ostrava-eventlook-voblvl.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:52+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:42+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -13046,7 +13029,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/karlovy-vary-eventlook-ezcoow.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:53+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:44+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -13131,7 +13114,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/facebook-udalost-aspxdf.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:48+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:32+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -13595,7 +13578,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/olomouc-eventlook-fibseq.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:54+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:46+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -14093,7 +14076,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/facebook-udalost-2-pkbggt.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:48+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:32+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -14120,7 +14103,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/pardubice-zluty-pes-xnioet.png",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:55+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:48+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -14781,7 +14764,7 @@
       "image_credit": "O2 arena / pořadatel",
       "price_checked_at": "2026-12-28",
       "price_source": "O2 arena",
-      "sales_phase_checked_at": "2026-12-29T10:59:55Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -14922,7 +14905,7 @@
       "image_credit": "O2 universum / pořadatel",
       "price_checked_at": "2026-12-28",
       "price_source": "O2 universum",
-      "sales_phase_checked_at": "2026-12-29T10:59:55Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -15928,7 +15911,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/open-air-radegastovna-psh-majk-tdc-2027-banner-event-pqweao.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T19:51:37+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:57:04+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -16360,7 +16343,7 @@
       "image_url": "https://eventigo.s3-central.vshosting.cloud/production/event/hhz-27-pha-1920-x-1080-1-aaxtex.jpg",
       "image_credit": "Eventlook / pořadatel",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T12:00:47+01:00",
+      "sales_phase_checked_at": "2026-12-30T08:56:30+01:00",
       "sales_phase_source": "Eventlook – tlačítko nákupu (bez ověření volných míst)"
     },
     {
@@ -17292,7 +17275,7 @@
       "sales_phase_checked_at": "2026-12-29T19:51:05+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
       "public_price_attempts": {
-        "https://goout.net/cs/dayseeker+support-northlane+siamese/sznuuay/": "2026-12-23"
+        "https://goout.net/cs/dayseeker+support-northlane+siamese/sznuuay/": "2026-12-30"
       },
       "tm_price_checked_at": "2026-12-29"
     },
@@ -17456,7 +17439,7 @@
       "sales_phase_source": "Ticketmaster Discovery API",
       "tm_price_checked_at": "2026-12-30",
       "public_price_attempts": {
-        "https://goout.net/cs/cannibal-corpse+deicide+kataklysm/szcesqy/": "2026-12-22"
+        "https://goout.net/cs/cannibal-corpse+deicide+kataklysm/szcesqy/": "2026-12-30"
       }
     },
     {
@@ -17762,7 +17745,7 @@
       "sales_phase_source": "Ticketmaster Discovery API",
       "public_price_attempts": {
         "https://goout.net/cs/bratri-ebenove/szgjagy/": "2026-12-14",
-        "https://goout.net/cs/bratri-ebenove/szrisoy/": "2026-12-06",
+        "https://goout.net/cs/bratri-ebenove/szrisoy/": "2026-12-30",
         "https://goout.net/cs/bratri-ebenove-koncert-trikralovy/szfvkly/": "2026-12-24"
       },
       "tm_price_checked_at": "2026-12-30"
@@ -18171,10 +18154,10 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-29T19:51:05+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-28",
+      "tm_price_checked_at": "2026-12-30",
       "public_price_attempts": {
-        "https://goout.net/cs/turbo+kern/szlevmy/": "2026-12-21",
-        "https://goout.net/cs/turbo+kern/szmevmy/": "2026-12-21",
+        "https://goout.net/cs/turbo+kern/szlevmy/": "2026-12-30",
+        "https://goout.net/cs/turbo+kern/szmevmy/": "2026-12-30",
         "https://goout.net/cs/turbo/szqksoy/": "2026-12-21"
       }
     },
@@ -18255,7 +18238,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-29T19:51:05+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-28"
+      "tm_price_checked_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z1k7-PJvg",
@@ -18284,9 +18267,9 @@
       "public_price_attempts": {
         "https://goout.net/cs/lubos-pospisil-40-let-od-vydani-alba-a-nestrilejte-na-milence/szcmrmy/": "2026-12-23",
         "https://goout.net/cs/lubos-pospisil-a-5p-40-let-a-nestrilejte-na-milence/szxtioy/": "2026-12-16",
-        "https://goout.net/cs/lubos-pospisil-a-5p-tradicni-vanocni-koncert/sztidmy/": "2026-12-23"
+        "https://goout.net/cs/lubos-pospisil-a-5p-tradicni-vanocni-koncert/sztidmy/": "2026-12-30"
       },
-      "tm_price_checked_at": "2026-12-28"
+      "tm_price_checked_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vOF7IqS",
@@ -18315,7 +18298,7 @@
       "public_price_attempts": {
         "https://goout.net/cs/jack-and-the-weatherman/szcmgfy/": "2026-12-23"
       },
-      "tm_price_checked_at": "2026-12-28"
+      "tm_price_checked_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vf3jKAN",
@@ -18422,7 +18405,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-29T19:51:05+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-28",
+      "tm_price_checked_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/purple-disco-machine/szbwhqy/": "2026-12-26"
       }
@@ -18451,7 +18434,7 @@
       "sales_phase": "paused",
       "sales_phase_checked_at": "2026-12-30T00:39:15Z",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-28",
+      "tm_price_checked_at": "2026-12-30",
       "public_price_attempts": {
         "https://goout.net/cs/dub-fx-anniversary-tour-2027/szgssqy/": "2026-12-26"
       }
@@ -18480,7 +18463,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-29T19:51:05+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-28"
+      "tm_price_checked_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16v39xbG6",
@@ -18936,7 +18919,7 @@
       "sales_phase": "on_sale",
       "sales_phase_checked_at": "2026-12-29T19:51:06+01:00",
       "sales_phase_source": "Ticketmaster Discovery API",
-      "tm_price_checked_at": "2026-12-28"
+      "tm_price_checked_at": "2026-12-30"
     },
     {
       "id": "ticketmaster-Z698xZu0Z16vGEoP_k",
@@ -19337,7 +19320,7 @@
       "description": "Událost uvedená v oficiálním hudebním programu O2 areny. Aktuální cenu a vstupenky najdeš na webu haly.",
       "image_url": "https://cdn.static-assets.cz/20261012-180702/4-tenori-o2-1080x1080-1.jpg-4c1bca543a51.webp",
       "image_credit": "O2 arena / pořadatel",
-      "sales_phase_checked_at": "2026-12-29T02:25:34Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale",
       "price_source": "O2 arena",
@@ -19633,7 +19616,7 @@
       "price_checked_at": "2026-12-26",
       "price_source": "O2 universum",
       "sales_phase": "on_sale",
-      "sales_phase_checked_at": "2026-12-29T02:25:34Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official"
     },
     {
@@ -19656,7 +19639,7 @@
       "description": "Událost uvedená v oficiálním hudebním programu O2 areny. Aktuální cenu a vstupenky najdeš na webu haly.",
       "image_url": "https://cdn.static-assets.cz/20261012-180702/tm-o2-arena-1080x1080-1.jpg-3798c388caa1.webp",
       "image_credit": "O2 arena / pořadatel",
-      "sales_phase_checked_at": "2026-12-29T02:25:34Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale"
     },
@@ -19891,7 +19874,7 @@
       "image_credit": "O2 arena / pořadatel",
       "price_checked_at": "2026-12-30",
       "price_source": "O2 arena",
-      "sales_phase_checked_at": "2026-12-29T02:25:34Z",
+      "sales_phase_checked_at": "2026-12-30T07:55:59Z",
       "sales_phase_source": "O2 official",
       "sales_phase": "on_sale",
       "o2_price_confirmed": true
@@ -20089,7 +20072,7 @@
       "tm_price_checked_at": "2026-12-27"
     }
   ],
-  "eventlook_cursor": 30,
+  "eventlook_cursor": 65,
   "price_catalog_cache": {
     "version": 1,
     "entries": {
@@ -20225,8 +20208,8 @@
           "ABBA, Beatles a Queen klasicky",
           "abba beatles a queen klasicky"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/abba-beatles-a-queen-v-plzni/szhklmy/": {
         "names": [
@@ -20274,7 +20257,7 @@
           "acid row 15 let kapely"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-27"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/acoustic-needles/szjutmy/": {
         "names": [
@@ -21034,7 +21017,7 @@
           "atari terror krest alba believer"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-27"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/athena-chlebova+hihihahaholky/szurrqy/": {
         "names": [
@@ -21073,8 +21056,8 @@
           "August31 – křest Riders + Johanela",
           "august31 krest riders johanela"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/ave-maria-adventni-koncert/szidnqy/": {
         "names": [
@@ -21601,7 +21584,7 @@
           "Beth Hart",
           "beth hart"
         ],
-        "city": "Praha",
+        "city": "Česko",
         "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/beyond-creation+inferi+fractal-universe+fracturus/szsusqy/": {
@@ -21738,7 +21721,7 @@
           "bila nemoc"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-24"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/bile-vanoce-lucie-bile-s-kapelou/szfjtqy/": {
         "names": [
@@ -21754,7 +21737,7 @@
           "bile vanoce lucie bile s kapelou"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/bile-vanoce-lucie-bile-s-kapelou/szyotpy/": {
         "names": [
@@ -22257,8 +22240,8 @@
           "BraAgas 20 let + Krless + Řemdih",
           "braagas 20 let krless remdih"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/bragolin-and-carrellee/szvuimy/": {
         "names": [
@@ -22313,8 +22296,8 @@
           "Bratři Ebenové",
           "bratri ebenove"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-29"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/breezy-rodio-and-band/szrsqqy/": {
         "names": [
@@ -22489,8 +22472,8 @@
           "Byt číslo 4",
           "byt cislo 4"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/calling-all-captains+chief-state/szndhqy/": {
         "names": [
@@ -22626,7 +22609,7 @@
           "catch your breath support ocean sleeper elijah"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/cechomor-komorni-koncert-se-specialnim-hostem/szbsrqy/": {
         "names": [
@@ -22996,6 +22979,14 @@
         "city": "Praha",
         "last_seen": "2026-11-21"
       },
+      "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szphjny/": {
+        "names": [
+          "Classic Spectacular – Beethoven, Vivaldi, Smetana",
+          "classic spectacular beethoven vivaldi smetana"
+        ],
+        "city": "Praha",
+        "last_seen": "2026-12-30"
+      },
       "https://goout.net/cs/classic-spectacular-beethoven-vivaldi-smetana/szqfjny/": {
         "names": [
           "Classic Spectacular – Beethoven, Vivaldi, Smetana",
@@ -23083,6 +23074,14 @@
         ],
         "city": "Česko",
         "last_seen": "2026-12-19"
+      },
+      "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szavdey/": {
+        "names": [
+          "Classic Spectacular s varhany – Vivaldi, Mozart, Bach",
+          "classic spectacular s varhany vivaldi mozart bach"
+        ],
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/classic-spectacular-s-varhany-vivaldi-mozart-bach/szbudey/": {
         "names": [
@@ -23266,7 +23265,7 @@
           "collegium 1704 a pratele boure a vzdor"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-24"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/collegium-1704-a-pratele-fagot-v-dobre-spolecnosti/szgqaoy/": {
         "names": [
@@ -23290,7 +23289,7 @@
           "collegium 1704 a pratele hudebni pout do santiaga de compostela"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-25"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/collegium-1704-a-pratele-kdyz-se-rozedniva-v-ocistci/szdwsny/": {
         "names": [
@@ -23530,7 +23529,7 @@
           "dakoba dan kohout band"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/dalibor-janda-galakoncert-hurikan-365-dni/szaymly/": {
         "names": [
@@ -23594,7 +23593,7 @@
           "dan barta and iilustratosphere lash and grey"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-29"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/dan-barta-and-iilustratosphere+lash-and-grey/szypkjy/": {
         "names": [
@@ -23810,7 +23809,7 @@
           "debustrol 40 let"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-28"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/decipher/szlpjqy/": {
         "names": [
@@ -24195,7 +24194,7 @@
           "dusan hanzlik trio"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/dusan-hanzlik-trio/szswupy/": {
         "names": [
@@ -24475,7 +24474,7 @@
           "ella fitzgerald the voice of jazz forever resonating"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/ella-fitzgerald-the-voice-of-jazz-forever-resonating/szdttoy/": {
         "names": [
@@ -24674,7 +24673,7 @@
           "Ely Oaks",
           "ely oaks"
         ],
-        "city": "Česko",
+        "city": "Praha",
         "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/emauzsky-sbor-eso-a-quintetto-sempre/szoovoy/": {
@@ -24755,7 +24754,7 @@
           "eric clapton birthday concert"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/esazlesa+snackthief/szjemqy/": {
         "names": [
@@ -24889,8 +24888,8 @@
           "F4ir Enou6h + Headless Princess + Quarantines",
           "f4ir enou6h headless princess quarantines"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/face-tour-face-rybicky-48+host-koblizci/szbprfy/": {
         "names": [
@@ -25122,7 +25121,7 @@
           "festival spectaculare simon goff"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-12"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/festival-spectaculare-tropics-us+sarah-and-collin-us/szqxvoy/": {
         "names": [
@@ -25145,7 +25144,7 @@
           "Festival Tlak 2027",
           "festival tlak 2027"
         ],
-        "city": "Ostrava",
+        "city": "Česko",
         "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/festive-christmas-concert-in-smetana-hall/szlbehy/": {
@@ -26492,7 +26491,7 @@
           "heartnoize emma ruth rundle support cinder well"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-22"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/heartnoize-getdown-services/szevwly/": {
         "names": [
@@ -26507,8 +26506,8 @@
           "heartnoize: Gilla Band + support: Makeshift Art Bar",
           "heartnoize gilla band support makeshift art bar"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-29"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/heartnoize-lambrini-girls/szkbrmy/": {
         "names": [
@@ -26730,8 +26729,8 @@
         "names": [
           "Hm..."
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/hm/szjreqy/": {
         "names": [
@@ -26825,8 +26824,8 @@
           "HoŠi – Křest alba: Kytičky, zvířátka + host: Jana Rychterová",
           "hosi krest alba kyticky zviratka host jana rychterova"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/houba-and-jet8/szpjmpy/": {
         "names": [
@@ -27897,8 +27896,8 @@
           "Jazz dialogue: Jan Kyncl & Vojtěch Procházka",
           "jazz dialogue jan kyncl and vojtech prochazka"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/jazz-dialogue-libor-smoldas-and-petr-zelenka/szbevoy/": {
         "names": [
@@ -28866,7 +28865,7 @@
           "kollarovci"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/kollarovci/szoltpy/": {
         "names": [
@@ -29496,7 +29495,7 @@
           "kvety"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-12"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/kvietah-a-vcely/szeixmy/": {
         "names": [
@@ -29984,7 +29983,7 @@
           "libor smoldas and milan angelo novak"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/libor-smoldas-organ-trio/szmgqqy/": {
         "names": [
@@ -30263,7 +30262,7 @@
           "lucie bila recital"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/lucie-bila-recital/szdsroy/": {
         "names": [
@@ -30679,7 +30678,7 @@
           "maly princ recital"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-28"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/maly-princ-recital/szxjtny/": {
         "names": [
@@ -30942,7 +30941,7 @@
           "Martin Čepelík & Andrea Mineva",
           "martin cepelik and andrea mineva"
         ],
-        "city": "Praha",
+        "city": "Česko",
         "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/martin-hruby-s-dph/szdgqqy/": {
@@ -31319,7 +31318,7 @@
           "melrose avenue special guests arankai call me amour"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/meltt/szsivny/": {
         "names": [
@@ -31534,8 +31533,8 @@
           "Michal Pavlíček trio",
           "michal pavlicek trio"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/michal-pavlicek-trio/szxcsjy/": {
         "names": [
@@ -31718,8 +31717,8 @@
           "Mirek Kemel",
           "mirek kemel"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/mirek-kemel/szeouqy/": {
         "names": [
@@ -31894,8 +31893,8 @@
           "Mnozil Brass – Strau$$",
           "mnozil brass strauss"
         ],
-        "city": "Brno",
-        "last_seen": "2026-12-27"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/mnozil-brass/szickky/": {
         "names": [
@@ -32987,7 +32986,7 @@
           "Nora En Pure presents Purified",
           "nora en pure presents purified"
         ],
-        "city": "Praha",
+        "city": "Česko",
         "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/norska-zena+koncert-divadelnich-pisni/sztjtqy/": {
@@ -33075,8 +33074,8 @@
           "Novo-Dur",
           "novo dur"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/novo-dur/szpwupy/": {
         "names": [
@@ -33115,8 +33114,8 @@
           "Novoroční koncert: J. J. Ryba – Česká mše vánoční",
           "novorocni koncert j j ryba ceska mse vanocni"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-29"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/novorocni-koncert-moniky-absolonove-s-vlastni-bandem/sznwgiy/": {
         "names": [
@@ -33142,6 +33141,14 @@
         "city": "Česko",
         "last_seen": "2026-12-19"
       },
+      "https://goout.net/cs/novorocni-koncert/szgcony/": {
+        "names": [
+          "Novoroční koncert",
+          "novorocni koncert"
+        ],
+        "city": "Česko",
+        "last_seen": "2026-12-30"
+      },
       "https://goout.net/cs/novorocni-swingovy-koncert-hvezdy-swingu/szwwuky/": {
         "names": [
           "Novoroční swingový koncert – Hvězdy swingu",
@@ -33155,8 +33162,8 @@
           "Novoroční zpívání MUZIČKY a sboru CHORUS CAROLINUS",
           "novorocni zpivani muzicky a sboru chorus carolinus"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-28"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/novorocni-zpivani-muzicky-se-sborem-choru-carolinus/szgbpqy/": {
         "names": [
@@ -33803,7 +33810,7 @@
           "panoptiko nirvana tour 2027"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-04"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/panoptiko-nirvana-tour-2027/szeyhny/": {
         "names": [
@@ -33914,8 +33921,8 @@
           "Passenger",
           "passenger"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-29"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/pastyri-nespete-aneb-advent-s-prazskym-smisenym-sborem/szxtspy/": {
         "names": [
@@ -34226,8 +34233,8 @@
           "Piano Legends Unite: Chick Corea & Herbie Hancock & Oscar Peterson",
           "piano legends unite chick corea and herbie hancock and oscar peterson"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/piano-legends-unite-chick-corea-and-herbie-hancock-and-oscar-peterson/szwqgly/": {
         "names": [
@@ -34434,8 +34441,8 @@
           "Pocta Zuzaně Navarové",
           "pocta zuzane navarove"
         ],
-        "city": "Plzeň",
-        "last_seen": "2026-12-25"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/pocta-zuzane-navarove/szmnvny/": {
         "names": [
@@ -34482,8 +34489,8 @@
           "Pod světem",
           "pod svetem"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/poezie-vole-fest-4/szhufpy/": {
         "names": [
@@ -34650,8 +34657,8 @@
           "Prago Union & live band",
           "prago union and live band"
         ],
-        "city": "Brno",
-        "last_seen": "2026-12-27"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/prago-union-and-live-band/szjvmpy/": {
         "names": [
@@ -34875,7 +34882,7 @@
           "prague cello quartet"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-28"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/prague-cello-quartet/szsqrqy/": {
         "names": [
@@ -35570,8 +35577,8 @@
           "Radůza",
           "raduza"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-29"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/raduza/szugimy/": {
         "names": [
@@ -35915,7 +35922,7 @@
           "rock in hlinsko 2027"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-28"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/rock-in-jaromer-2027/szvcrmy/": {
         "names": [
@@ -36306,8 +36313,8 @@
           "Rozálie",
           "rozalie"
         ],
-        "city": "Plzeň",
-        "last_seen": "2026-12-27"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/ruby-haunt+support-honey-im-home/szxpely/": {
         "names": [
@@ -37026,8 +37033,8 @@
           "Slavné árie pro soprán a varhany",
           "slavne arie pro sopran a varhany"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/slavne-arie-pro-sopran-a-varhany/szvapqy/": {
         "names": [
@@ -37347,7 +37354,7 @@
           "sojuz soyuz by pl"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/solstafir+enslaved+gaahls-wyrd/szbjymy/": {
         "names": [
@@ -37474,8 +37481,8 @@
           "Special Christmas Evening: Famous Christmas Songs",
           "special christmas evening famous christmas songs"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-19"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/special-new-year-evening-hot-brazil-rhythms/szuktoy/": {
         "names": [
@@ -37811,7 +37818,7 @@
           "storm orchestra"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/stormin-/szjhroy/": {
         "names": [
@@ -37866,8 +37873,8 @@
           "Sudety Mystery Tour: Petr Linhart & Tomáš S. Polívka",
           "sudety mystery tour petr linhart and tomas s polivka"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/sudfest-2027/szeefpy/": {
         "names": [
@@ -37962,8 +37969,8 @@
           "Svatovítské varhanní večery 2027 – Pavel Svoboda",
           "svatovitske varhanni vecery 2027 pavel svoboda"
         ],
-        "city": "Praha",
-        "last_seen": "2026-12-29"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/svatovitske-varhanni-vecery-2027-robert-bennesh/szgcrqy/": {
         "names": [
@@ -38195,7 +38202,7 @@
           "swinging melodies a journey through unforgettable jazz performances"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/swinging-melodies-a-journey-through-unforgettable-jazz-performances/szhttoy/": {
         "names": [
@@ -38722,8 +38729,8 @@
           "The Billie Holiday Tribute: A Journey into the Jazz Era",
           "the billie holiday tribute a journey into the jazz era"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-27"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/the-billie-holiday-tribute-a-journey-into-the-jazz-era/szyttoy/": {
         "names": [
@@ -39874,8 +39881,8 @@
           "Tour Jubilantom 2027: Vec + Kriss Krimm & Zverina",
           "tour jubilantom 2027 vec kriss krimm and zverina"
         ],
-        "city": "Brno",
-        "last_seen": "2026-12-25"
+        "city": "Česko",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/toxic-paradise+kontua+phobia-journal-underlamp-metal-show/szlpvoy/": {
         "names": [
@@ -39938,8 +39945,8 @@
           "Trapist: Martin Brandlmayr, Martin Siewert, Joe Williamson",
           "trapist martin brandlmayr martin siewert joe williamson"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/trautenberk+tlusta-berta+host-hejtman/szbefpy/": {
         "names": [
@@ -40027,7 +40034,7 @@
           "tri sestry moravian rapschody"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-28"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/tri-sestry-moravian-rapschody/szlrkqy/": {
         "names": [
@@ -40210,8 +40217,8 @@
           "Trio Vibrafonissimo – Summit",
           "trio vibrafonissimo summit"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/trojity-zasah-minitour-2027-witch-hammer+promile+ybca/szwfoqy/": {
         "names": [
@@ -40411,7 +40418,7 @@
           "unpeople support native james"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-23"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/unplugged-4/szjhdmy/": {
         "names": [
@@ -40882,8 +40889,8 @@
           "Vánoční klasika a koledy z celého světa",
           "vanocni klasika a koledy z celeho sveta"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-19"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/vanocni-koledy-a-znama-klasika/szbduny/": {
         "names": [
@@ -41395,8 +41402,8 @@
           "Varhan's Groovy Jamm",
           "varhans groovy jamm"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-29"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/vasehrani-z-duse/szgwfqy/": {
         "names": [
@@ -41947,7 +41954,7 @@
           "Vojtěch Dyk & D.Y.K.",
           "vojtech dyk and dyk"
         ],
-        "city": "Česko",
+        "city": "Praha",
         "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/vojtech-dyk-and-dyk/szmmroy/": {
@@ -42108,7 +42115,7 @@
           "vypsana fixa ideal tour 2027"
         ],
         "city": "Česko",
-        "last_seen": "2026-12-26"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/vypsana-fixa-ideal-tour-2027/szilkqy/": {
         "names": [
@@ -42188,7 +42195,7 @@
           "wabi 80"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-23"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/waiata-a-d-generation/szimdoy/": {
         "names": [
@@ -42356,7 +42363,7 @@
           "winter oi is coming"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-25"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/winter-prague-gothic-treffen/szgdgly/": {
         "names": [
@@ -42492,7 +42499,7 @@
           "xiii stoleti special guest rhombus"
         ],
         "city": "Praha",
-        "last_seen": "2026-12-24"
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/xiii-stoleti-open-air/szajuoy/": {
         "names": [
@@ -42515,8 +42522,8 @@
           "XXII. Prague Gothic Treffen",
           "xxii prague gothic treffen"
         ],
-        "city": "Česko",
-        "last_seen": "2026-12-28"
+        "city": "Praha",
+        "last_seen": "2026-12-30"
       },
       "https://goout.net/cs/yalla-miku/szxjsqy/": {
         "names": [
@@ -42872,7 +42879,7 @@
           "ticket_url": "https://www.artbar.club/events/b-movies-night-19",
           "address": "Štefánikova 836/1, 602 00 Brno-střed-Veveří, Česko",
           "end_at": "2027-01-05T23:50:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-artbar-165f8b2bf79130b5568e",
@@ -42887,7 +42894,7 @@
           "ticket_url": "https://www.artbar.club/events/bianca-cristovao-stand-up",
           "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
           "end_at": "2027-01-31T23:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-artbar-8261244b793a578d4da3",
@@ -42902,7 +42909,7 @@
           "ticket_url": "https://www.artbar.club/events/bianca-cristovao-stand-up-1",
           "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
           "end_at": "2027-02-01T23:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-artbar-e57654de56b9ede8f1c8",
@@ -42917,7 +42924,7 @@
           "ticket_url": "https://www.artbar.club/events/kocouri-pani-figgove-live",
           "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
           "end_at": "2027-03-11T21:30:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-artbar-472e9c21643404f88425",
@@ -42932,7 +42939,7 @@
           "ticket_url": "https://www.artbar.club/events/npank-tour-brno-artbar",
           "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
           "end_at": "2027-02-20T23:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-artbar-aaa1d1b2398702b793c1",
@@ -42947,7 +42954,7 @@
           "ticket_url": "https://www.artbar.club/events/pondelnici-acoustic-street-comedy",
           "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
           "end_at": "2027-03-10T22:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-artbar-fc3ca9e189822c593350",
@@ -42962,17 +42969,17 @@
           "ticket_url": "https://www.artbar.club/events/tekno-fusion-4",
           "address": "Štefánikova 836/1, 602 00 Brno-střed, Czechia",
           "end_at": "2027-01-16T04:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "brnenskevanoce": {
       "events": [],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "brnofestivaly": {
@@ -43043,7 +43050,7 @@
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "brnokoncerty": {
@@ -43061,22 +43068,6 @@
           "ticket_url": "https://deertone.cz/akce/novorocni-koncert-andrea-kalivodova-brno",
           "address": "Husova 534",
           "price_max": 890.0,
-          "price_from": false,
-          "verified_at": "2026-12-30"
-        },
-        {
-          "id": "discover-deertone-6ec847aa4f9b76912ab1",
-          "title": "Nový rok se Sinatrou",
-          "date": "2027-01-03",
-          "time": "17:00",
-          "venue": "Besední dům",
-          "city": "Brno",
-          "category": "koncert",
-          "price": 590.0,
-          "source": "DEERTONE – Brno",
-          "ticket_url": "https://deertone.cz/akce/novy-rok-se-sinatrou-brno",
-          "address": "Husova 534",
-          "price_max": 590.0,
           "price_from": false,
           "verified_at": "2026-12-30"
         },
@@ -44826,7 +44817,7 @@
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "brnoparty": {
@@ -44892,6 +44883,22 @@
           "ticket_url": "https://deertone.cz/akce/nye-marathon-2026-exit-brno-brno",
           "address": "Nám. Svobody 17",
           "price_max": 275.0,
+          "price_from": false,
+          "verified_at": "2026-12-30"
+        },
+        {
+          "id": "discover-deertone-abe80d9c702192452007",
+          "title": "Silvestr 2026 | NEW YEAR'S PARTY",
+          "date": "2026-12-31",
+          "time": "22:00",
+          "venue": "Typos music club",
+          "city": "Brno",
+          "category": "klub",
+          "price": 200.0,
+          "source": "DEERTONE – Brno",
+          "ticket_url": "https://deertone.cz/akce/silvestr-2026-new-years-party-brno",
+          "address": "Běhounská 22",
+          "price_max": 200.0,
           "price_from": false,
           "verified_at": "2026-12-30"
         },
@@ -45105,7 +45112,7 @@
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "brnoplesy": {
@@ -45464,7 +45471,7 @@
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "endless": {
@@ -45483,7 +45490,7 @@
           "address": "Masarykova 32, Brno",
           "lat": 49.1918,
           "lng": 16.6107,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-endless-5893dd7f3123a3f94f9b",
@@ -45499,7 +45506,7 @@
           "address": "Masarykova 32, Brno",
           "lat": 49.1918,
           "lng": 16.6107,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-endless-8ac4cbd05fab6f1b67d8",
@@ -45515,7 +45522,7 @@
           "address": "Masarykova 32, Brno",
           "lat": 49.1918,
           "lng": 16.6107,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-endless-1e9474cba006244f3d99",
@@ -45531,7 +45538,7 @@
           "address": "Masarykova 32, Brno",
           "lat": 49.1918,
           "lng": 16.6107,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-endless-38a9848c86b967edb953",
@@ -45547,7 +45554,7 @@
           "address": "Masarykova 32, Brno",
           "lat": 49.1918,
           "lng": 16.6107,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-endless-df7c078ef396cb600f50",
@@ -45563,7 +45570,7 @@
           "address": "Masarykova 32, Brno",
           "lat": 49.1918,
           "lng": 16.6107,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-endless-8bb9135f003cbed942d4",
@@ -45579,7 +45586,7 @@
           "address": "Masarykova 32, Brno",
           "lat": 49.1918,
           "lng": 16.6107,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         }
       ],
       "venues": {
@@ -45588,7 +45595,7 @@
           "lng": 16.6107
         }
       },
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "fleda": {
@@ -45608,7 +45615,7 @@
           "lng": 16.60327,
           "price_note": "předprodej",
           "price_url": "https://www.fleda.cz/program/maniak",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-fleda-9ce892b4a27ad227c247",
@@ -45625,7 +45632,7 @@
           "lng": 16.60327,
           "price_note": "předprodej",
           "price_url": "https://www.fleda.cz/program/2336-vltava-sto-let-s-vami",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-fleda-9f8f0419fc230f1ad7da",
@@ -45642,7 +45649,7 @@
           "lng": 16.60327,
           "price_note": "předprodej",
           "price_url": "https://www.fleda.cz/program/dive-1-ve-fraktalu-lelee-si-beach-bum-cz-tba",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-fleda-ca1780389a872acd812f",
@@ -45659,7 +45666,7 @@
           "lng": 16.60327,
           "price_note": "předprodej",
           "price_url": "https://www.fleda.cz/program/insania-krest-alba-zputnik",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-fleda-cbf4a69d569aa58f7d21",
@@ -45676,7 +45683,7 @@
           "lng": 16.60327,
           "price_note": "předprodej",
           "price_url": "https://www.fleda.cz/program/2490-campaign-for-musical-destruction-2027-napalm-death-mise",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-fleda-d8fde3fb9d753dc0169d",
@@ -45691,7 +45698,7 @@
           "ticket_url": "https://www.fleda.cz/program/helenine-oci",
           "lat": 49.20987,
           "lng": 16.60327,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-fleda-e95e91ab93025c6c7a2d",
@@ -45708,7 +45715,7 @@
           "lng": 16.60327,
           "price_note": "předprodej",
           "price_url": "https://www.fleda.cz/program/nezhasneme-or-beneficni-vecer-pro-ukrajinu",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         }
       ],
       "venues": {
@@ -45717,26 +45724,11 @@
           "lng": 16.60327
         }
       },
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "friends": {
       "events": [
-        {
-          "id": "discover-friends-366368375aef5085ee6c",
-          "title": "Last karaoke of 26’ w/Terka & Kub!tch",
-          "date": "2026-12-29",
-          "time": "21:00",
-          "venue": "Friends Club & Bar",
-          "city": "Praha",
-          "category": "klub",
-          "price": null,
-          "source": "friends",
-          "ticket_url": "https://friendsclub.cz/program/2026-12-29-last-karaoke-of-26-w-terka-kub-tch",
-          "address": "Bartolomějská 11 110 00 Praha 1",
-          "end_at": "2026-12-30T06:00:00+01:00",
-          "verified_at": "2026-12-29"
-        },
         {
           "id": "discover-friends-68b816b66b6720e97861",
           "title": "Connection party by Joanne",
@@ -45750,7 +45742,7 @@
           "ticket_url": "https://friendsclub.cz/program/2026-12-30-connection-party-by-joanne",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2026-12-31T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-ad372ab004070439c594",
@@ -45765,7 +45757,7 @@
           "ticket_url": "https://friendsclub.cz/program/2026-12-31-nye-party-in-friends-club",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-01T07:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-ddcfffc4031c93bfb66c",
@@ -45780,7 +45772,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-01-homosexual-activities-new-year-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-02T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-a0e9a23c3412598daddf",
@@ -45795,7 +45787,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-02-oldies-party",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-03T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-88cddadcf580b6e9eeeb",
@@ -45810,7 +45802,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-03-dua-lipa-new-year-s-sunday-party",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-04T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-94b1dcda3bf5561e9a4d",
@@ -45824,10 +45816,10 @@
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
-          "end_at": "2027-01-05T06:00:00+01:00",
+          "end_at": "2027-01-05T05:00:00+01:00",
           "price_free_verified": true,
           "price_url": "https://friendsclub.cz/program/2027-01-04-pop-paradise-vodka-edition",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-88a65d87eb932519884e",
@@ -45842,7 +45834,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-05-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-06T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-ca364e84fd8321260cab",
@@ -45857,7 +45849,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-06-connection-party-by-kimberly",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-07T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-6bccfa696177be3e0831",
@@ -45872,7 +45864,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-07-drag-travesti-show-by-lucy-miss-cute-t",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-08T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-e35c19d0bad97ca65000",
@@ -45887,7 +45879,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-08-let-s-feel-bonita",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-09T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-989014e49e98245a7948",
@@ -45902,7 +45894,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-09-oldies-party-dj-dominique-mc-kub-tch",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-10T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-624c7459bf36f4a5fc63",
@@ -45917,7 +45909,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-10-sunday-chill",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-11T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-67f529f1c9f20a671dc8",
@@ -45931,10 +45923,10 @@
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
           "address": "Bartolomějská 11 110 00 Praha 1",
-          "end_at": "2027-01-12T06:00:00+01:00",
+          "end_at": "2027-01-12T05:00:00+01:00",
           "price_free_verified": true,
           "price_url": "https://friendsclub.cz/program/2027-01-11-pop-paradise-vodka-edition-adela-takeover",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-2d0b3273cdc5a5b78e6a",
@@ -45949,7 +45941,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-12-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-13T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-e03c0bb7c5c288f20860",
@@ -45964,7 +45956,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-13-connection-party-by-lavri-gina",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-14T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-ea3cd95d5f2a26d7bbf1",
@@ -45979,7 +45971,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-14-drag-travesti-show-by-lavri-gina-nad-zda-diason",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-15T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-187a4d800208f2c38f30",
@@ -45994,7 +45986,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-15-hot-navigaytion",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-16T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-653e20b047ca95682db9",
@@ -46009,7 +46001,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-16-lady-gaga-megastar-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-17T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-96f21852fd487141ad2b",
@@ -46024,7 +46016,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-17-sunday-chill-s-kub-tchem",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-18T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-957a378bde8ffa2d7d6a",
@@ -46038,10 +46030,10 @@
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
-          "end_at": "2027-01-19T06:00:00+01:00",
+          "end_at": "2027-01-19T05:00:00+01:00",
           "price_free_verified": true,
           "price_url": "https://friendsclub.cz/program/2027-01-18-pop-paradise-vodka-edition",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-cb7278999c16919c2e01",
@@ -46056,7 +46048,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-19-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-20T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-9b67ba21261b4bb5c42c",
@@ -46071,7 +46063,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-20-connection-party-by-dominique-cd",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-21T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-d1b8e5d04ed861999829",
@@ -46086,7 +46078,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-21-travesti-drag-show-crazy-goddess-vlasta-cassiopeia",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-22T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-919a5e380fe1ef7bfb4f",
@@ -46101,7 +46093,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-22-masquerade-party",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-23T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-587fe87cbfb602f5231e",
@@ -46116,7 +46108,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-23-oldies-party",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-24T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-f4e76ee1f26a6aba7c8f",
@@ -46131,7 +46123,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-24-sunday-chill",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-25T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-57a51e4448f8746e5677",
@@ -46145,10 +46137,10 @@
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
-          "end_at": "2027-01-26T06:00:00+01:00",
+          "end_at": "2027-01-26T05:00:00+01:00",
           "price_free_verified": true,
           "price_url": "https://friendsclub.cz/program/2027-01-25-pop-paradise-vodka-edition",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-c4031e2edf8daa0f68fe",
@@ -46163,7 +46155,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-26-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-27T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-54556a4e05cd164275ab",
@@ -46178,7 +46170,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-27-connection-party-by-miss-cute-t",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-28T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-86fd7bae3a3def6986bd",
@@ -46193,7 +46185,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-28-travesti-drag-show-crazy-goddess-vlasta-joanne",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-29T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-959c66e7ab7ae247414a",
@@ -46208,7 +46200,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-30-the-ultimate-popstar-mix-2000s",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-01-31T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-94f33e66cee485ccef8a",
@@ -46223,7 +46215,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-01-31-sunday-chill",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-01T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-720bc97c55da662ca8a3",
@@ -46238,7 +46230,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-02-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-03T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-996859191be1c1dba915",
@@ -46253,7 +46245,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-06-oldies-party",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-07T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-da1fa7e72e9471f1c526",
@@ -46268,7 +46260,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-07-sunday-chill",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-08T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-d13081204fa86216ea1e",
@@ -46283,7 +46275,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-09-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-10T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-141819a03d3c32bb23a5",
@@ -46298,7 +46290,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-11-drag-travesti-show-by-nad-zda-diason-miss-cute-t",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-12T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-4b14c5cac177618cdeec",
@@ -46313,7 +46305,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-12-match-me-if-you-can",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-13T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-85f16f5f6f4b390c005b",
@@ -46328,7 +46320,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-14-sunday-chill-s-kub-tchem-forever-alone-party",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-15T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-0f42f4afa33ab2025702",
@@ -46343,7 +46335,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-16-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-17T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-72833cf2e8da05b4135b",
@@ -46358,7 +46350,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-17-connection-party-by-dominique-cd",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-18T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-b98ef108077ca180aa90",
@@ -46373,7 +46365,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-18-drag-travesti-show-by-vlasta-wild-cassiopeia",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-19T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-ece81356a745d0e2cf99",
@@ -46388,7 +46380,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-19-hot-navigaytion",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-20T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-0be7feee30699f7e8632",
@@ -46403,7 +46395,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-21-sunday-tech-house-ride",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-22T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-f436ce7ffe7679d62d17",
@@ -46417,10 +46409,10 @@
           "source": "friends",
           "ticket_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
           "address": "Bartolomějská 11 110 00 Praha 1",
-          "end_at": "2027-02-23T06:00:00+01:00",
+          "end_at": "2027-02-23T05:00:00+01:00",
           "price_free_verified": true,
           "price_url": "https://friendsclub.cz/program/2027-02-22-pop-paradise-vodka-edition",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-0c02606ccf0e630bbe3c",
@@ -46435,7 +46427,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-23-karaoke-night",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-24T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-2475e763f1b2df270a49",
@@ -46450,7 +46442,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-24-connection-party-by-kimberly",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-25T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-792fbd360b5599c53caa",
@@ -46465,7 +46457,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-25-drag-travesti-show-by-vlasta-wild-joanne",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-26T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-1776ba31b75754f27723",
@@ -46480,7 +46472,7 @@
           "ticket_url": "https://friendsclub.cz/program/2027-02-27-topstar-night-pussycat-dolls",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-02-28T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-friends-72eceea70a5badb09658",
@@ -46495,11 +46487,11 @@
           "ticket_url": "https://friendsclub.cz/program/2027-03-26-gaga-takeover",
           "address": "Bartolomějská 11 110 00 Praha 1",
           "end_at": "2027-03-27T06:00:00+01:00",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "gabby": {
@@ -47388,13 +47380,13 @@
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "hody": {
       "events": [],
       "venues": {},
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "kabinet": {
@@ -47412,7 +47404,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-08-vagus-dynasty-william-valerian-nadnarodni-divadlo",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-05ec6b29d4b04e80fe2d",
@@ -47427,7 +47419,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-19-the-creaks-show",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-135fd92293bc6efc4474",
@@ -47442,7 +47434,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-12-gothic-festival-brno-27",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-18c44e5f070557f23f46",
@@ -47457,7 +47449,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-18-bigyuki-jpn",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-1b4b939452d4559196a3",
@@ -47472,7 +47464,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-25-tempers-usa",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-2501b9e3cfd5d92bfb26",
@@ -47487,7 +47479,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-27-yonaka-uk",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-309ab7aad8908bf3982e",
@@ -47502,7 +47494,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-30-edge-of-illusion-they-rise-pyromann-tight-trail",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-3ab74a25810f93717950",
@@ -47517,7 +47509,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-09-kvietah-a-vcely",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-3e713894557291e83f6d",
@@ -47532,7 +47524,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-23-futile-mourning-krest-mura",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-46a732d686e62e572b0e",
@@ -47547,7 +47539,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-16-chorchestr-30funkyyears-after-dj-matsuwa",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-4b751fe1e1850c2559f2",
@@ -47562,7 +47554,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-17-marie-april",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-4cc20653c7c6719c0072",
@@ -47577,7 +47569,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-06-stamgasti-krest-desky",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-5368ded41c27021fc41e",
@@ -47592,7 +47584,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-03-noha",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-669d6cee0332772ed748",
@@ -47607,7 +47599,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-13-gothic-festival-brno-27",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-684f0776dca4b9576ffe",
@@ -47622,7 +47614,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-14-dirty-chicken-mama-krest",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-6972d3837125b5ed4ad9",
@@ -47637,7 +47629,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-31-juicebox-usa",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-697e908a098ae434f5c5",
@@ -47652,7 +47644,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-12-vec-kriss-krimm-zverina",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-6aa4da64a4a60dc8289d",
@@ -47667,7 +47659,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-19-fish-narc-usa-toner-usa",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-6ebbca07b8c92e17f410",
@@ -47682,7 +47674,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-15-esazlesa-hoste",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-74d6c625b3578d9306e3",
@@ -47697,7 +47689,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-18-prago-union-live-band",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-7eadba896eb590d721f8",
@@ -47712,7 +47704,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-13-pushteek-fest",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-993ba7fdd0dd48ad696c",
@@ -47727,7 +47719,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-13-fru-fru-krest",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-a535eef78a6a8a5b4121",
@@ -47742,7 +47734,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-10-mutanti-hledaj-vychodisko",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-ad129fc6860fda946c64",
@@ -47757,7 +47749,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-22-rabies-krest-krang-cf98-pl",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-c623d6a10889e9973697",
@@ -47772,7 +47764,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-26-mina-hess-daydreaming-vernisaz",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-d042729afc46c37f44d5",
@@ -47787,7 +47779,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-29-rnz-fobia-kid",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-d04c8943d27cfe13459c",
@@ -47802,7 +47794,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-10-top-dream-company",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-d7c6868b289db8b2e902",
@@ -47817,7 +47809,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-09-voodoo-garden-zemetras-stoner-toad",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-eb785fc9242a80b367ff",
@@ -47832,7 +47824,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-21-zu",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-ec0f29e91d21056a4ad9",
@@ -47847,7 +47839,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-02-buzzkull",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-ed95e56e89968d75025d",
@@ -47862,7 +47854,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-01-28-propadleek",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-ede88a494622ad5880c4",
@@ -47877,7 +47869,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-04-04-jozef-van-wissem",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-ee8d1420031b930b1800",
@@ -47892,7 +47884,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-04-colour-haze-d-smokemaster-d",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-f10514eb6cadfa4c5b2e",
@@ -47907,7 +47899,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-15-zea",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-f13834451e0a173cae2f",
@@ -47922,7 +47914,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-17-iggy-mayerov-teige",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-f453c7f34d5bd62c7cae",
@@ -47937,7 +47929,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-03-14-gothic-festival-brno-27",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-kabinet-f617514981563691f140",
@@ -47952,7 +47944,7 @@
           "ticket_url": "https://www.kabinetmuz.cz/program/2027-02-04-kubelici-vylet",
           "lat": 49.19598,
           "lng": 16.6124,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         }
       ],
       "venues": {
@@ -47961,7 +47953,7 @@
           "lng": 16.6124
         }
       },
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "melodka": {
@@ -47982,7 +47974,7 @@
           "price_max": 300,
           "price_from": true,
           "price_url": "https://www.melodka.cz/program/akce/09-01-2027-laments-and-whispers-insinistra-inverne",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-melodka-10cd233ebabc98aab1e0",
@@ -47997,7 +47989,7 @@
           "ticket_url": "https://www.melodka.cz/program/akce/15-01-2027-nesvilsky-kruzek-vzpominka-na-boba",
           "lat": 49.19269,
           "lng": 16.56484,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-melodka-3179501662c96d6607bc",
@@ -48013,7 +48005,7 @@
           "lat": 49.19269,
           "lng": 16.56484,
           "price_url": "https://www.melodka.cz/program/akce/07-01-2027-sfregio-301-grand-prix",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-melodka-31ebac3e5314fcc65d31",
@@ -48028,7 +48020,7 @@
           "ticket_url": "https://www.melodka.cz/program/akce/11-01-2027-free-night-nisa-carne-disonant-dandy-s-com",
           "lat": 49.19269,
           "lng": 16.56484,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-melodka-3534b2e6610dbe6ba18c",
@@ -48043,7 +48035,7 @@
           "ticket_url": "https://www.melodka.cz/program/akce/26-02-2027-melodka-slavi-narozeniny",
           "lat": 49.19269,
           "lng": 16.56484,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-melodka-68f69418c8617600af99",
@@ -48059,7 +48051,7 @@
           "lat": 49.19269,
           "lng": 16.56484,
           "price_url": "https://www.melodka.cz/program/akce/08-01-2027-kill-the-night-trigonum-mortis-phylactery",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-melodka-b404a07271122a4a672f",
@@ -48077,7 +48069,7 @@
           "price_max": 300,
           "price_from": true,
           "price_url": "https://www.melodka.cz/program/akce/20-01-2027-symposion-i-hlavni-host-tomas-vrtek",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-melodka-e28a526c7c23ed9e4c94",
@@ -48095,7 +48087,7 @@
           "price_max": 350,
           "price_from": true,
           "price_url": "https://www.melodka.cz/program/akce/16-01-2027-galavecer-brnenskych-muzikantu-2027",
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         }
       ],
       "venues": {
@@ -48104,7 +48096,7 @@
           "lng": 16.56484
         }
       },
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "mestohudby": {
@@ -49080,7 +49072,7 @@
           "lng": 16.60947980000003
         }
       },
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "metro": {
@@ -49092,7 +49084,9 @@
         }
       },
       "checked_at": "2026-12-30T01:38:44+01:00",
-      "status": "ok"
+      "status": "error",
+      "last_attempt": "2026-12-30T08:55:16+01:00",
+      "error": "HTTPSConnectionPool(host='www.metromusic.cz', port=443): Max retries exceeded with url: /program/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.metromusic.cz', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "pekarna": {
       "events": [
@@ -49113,7 +49107,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-18f964201ae3ff99bb78",
@@ -49132,7 +49126,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-19af28a542f843d28d58",
@@ -49151,7 +49145,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-30ad35abc6806748fd71",
@@ -49170,7 +49164,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-84025f90dc9ed130640d",
@@ -49189,7 +49183,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-870b01e5b51fff9ac0ea",
@@ -49208,7 +49202,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-8c6ab6d1949ab5d3b205",
@@ -49227,7 +49221,7 @@
           "price_from": false,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-918427ce9bd9f35f9c48",
@@ -49246,7 +49240,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-a78d4e05bbd6cb33c64e",
@@ -49265,7 +49259,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-cccd500a4945dddfc82c",
@@ -49284,7 +49278,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-ef26981ce5d1ef5f745c",
@@ -49303,7 +49297,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         },
         {
           "id": "discover-pekarna-fd77cb9712e5766f2711",
@@ -49322,7 +49316,7 @@
           "price_from": true,
           "lat": 49.20842,
           "lng": 16.60425,
-          "verified_at": "2026-12-29"
+          "verified_at": "2026-12-30"
         }
       ],
       "venues": {
@@ -49331,7 +49325,7 @@
           "lng": 16.60425
         }
       },
-      "checked_at": "2026-12-29T19:50:37+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "ponava": {
@@ -49443,13 +49437,13 @@
         }
       ],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "queens": {
       "events": [],
       "venues": {},
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     },
     "trhypraha": {
@@ -49960,7 +49954,7 @@
           "lng": 14.4243
         }
       },
-      "checked_at": "2026-12-30T01:38:44+01:00",
+      "checked_at": "2026-12-30T08:55:16+01:00",
       "status": "ok"
     }
   }
